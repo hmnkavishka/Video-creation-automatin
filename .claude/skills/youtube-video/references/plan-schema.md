@@ -74,22 +74,43 @@ Scenes are made contiguous by the validator (each `end` = next `start`), so you 
   ideas, `counter` for numbers, `x-mark`/`check` for lists of rules.
 - Twist moment: `flash` or `shake` + `boom`/`sting`, a mood change, maybe `red`.
 
-## thumbnails.json
+## thumbnails.json — channel thumbnail style (REQUIRED look)
 
-Array of 3 ThumbSpec objects (1280×720 still; scene drawn in 1920×1080 coords):
+Every thumbnail must look like `thumbnail-reference.webp` (in this folder — open it before
+writing thumbnails.json). The `Thumbnail` component in `remotion/src/Thumbnail.tsx` already draws
+the style; you only choose the words, the scene and the character.
+
+**The look**
+- Huge, chunky, slightly tilted text (Montserrat Black) in **2–4 stacked lines**, white with
+  **one yellow line**, thick dark outline + drop shadow, yellow burst lines beside it.
+- Text on the LEFT (~55% of the width), big character close-up on the RIGHT.
+- The background room/scene is softly blurred; a warm lamp (or neon) glow behind.
+- The character is sharp, very large and cropped at the bottom: `scale` 2.6–2.8, `y` 1.25–1.3,
+  `x` 0.75–0.8, with a strong readable expression (shocked / scared / sleepy / angry), plus the
+  video's signature details (beard, nest, props…).
+- No boring layouts: never small text, never plain single-line labels, never a tiny character.
+
+**The words**
+- Use the title's hook phrase (it's fine to repeat the title's key words): 2–5 words.
+- Break into lines yourself: `\n` = new line, `*…*` = the yellow line. Put the number or the
+  most surprising word on the yellow line. Keep each line ≤ 9 characters when possible.
 
 ```json
 [
-  { "setting": "kitchen", "time": "night", "text": "NOBODY REMEMBERS", "textPos": "left",
-    "accent": "#ffcf4a",
-    "characters": [ { "id": "you", "x": 0.72, "y": 0.98, "scale": 2.0, "mood": "shocked" } ] },
-  { "setting": "void", "text": "DAY 1", "textPos": "right", "accent": "#ff4d4d",
-    "characters": [ { "id": "you", "x": 0.3, "y": 0.98, "scale": 2.1, "mood": "scared" },
-                    { "id": "mom", "x": 0.62, "y": 0.9, "scale": 1.4, "dim": true } ] },
-  { "setting": "street", "text": "WHO ARE YOU?", "textPos": "top",
-    "characters": [ { "id": "dad", "x": 0.5, "y": 1.0, "scale": 2.2, "mood": "angry" } ],
-    "props": [ { "type": "question", "x": 0.85, "y": 0.6, "scale": 1.4 } ] }
+  { "setting": "bedroom", "time": "night", "text": "JUST\n*5 MORE*\nMINUTES", "textPos": "left",
+    "props": [ { "type": "lamp", "x": 0.545, "y": 0.6 }, { "type": "vines", "x": 0.605, "y": 0.155, "scale": 0.72 } ],
+    "characters": [ { "id": "you", "x": 0.77, "y": 1.27, "scale": 2.75, "mood": "shocked", "hairLong": 1, "beard": 0.75, "nest": true } ] },
+  { "setting": "future-city", "text": "*100 YEARS*\nLATER", "textPos": "left", "accent": "#7fe8ff",
+    "characters": [ { "id": "robot", "x": 0.7, "y": 1.08, "scale": 1.75, "facing": -1, "mood": "shocked" },
+                    { "id": "you", "x": 0.9, "y": 1.27, "scale": 2.4, "mood": "shocked" } ] },
+  { "setting": "bedroom", "time": "night", "text": "SNOOZE\n*AGAIN?*", "textPos": "left",
+    "props": [ { "type": "lamp", "x": 0.545, "y": 0.6 } ],
+    "frontProps": [ { "type": "alarm", "x": 0.58, "y": 0.97, "scale": 1.4 } ],
+    "characters": [ { "id": "you", "x": 0.79, "y": 1.27, "scale": 2.75, "mood": "sleepy" } ] }
 ]
 ```
-Rules: ≤ 3 words, never just repeat the title, one giant readable face with a clear emotion,
-text on the side opposite the face, strong accent glow.
+Fields: `props` are drawn in the blurred background, `frontProps` sharp in front; `accent` = glow
+color (default warm lamp); `blur` (default 6); `burst: false` hides the yellow lines.
+Make 3 different concepts (different moment / emotion / words) so YouTube can A/B test them.
+After rendering, LOOK at all 3 PNGs: text must be readable at phone size, never covering the face,
+burst not clipped, character's face big and clear. Fix and re-render if not.

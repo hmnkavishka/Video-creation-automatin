@@ -109,8 +109,11 @@ Read `references/youtube-metadata.md`.
 - 5 titles that follow the outlier patterns from brief.md; score each (vidIQ score if available,
   else your 0–100 estimate with a one-line reason). Keep the user's title as option 1 unless a
   variant is clearly stronger — recommend one.
-- `thumbnails.json`: 3 different concepts (array of ThumbSpec, see plan-schema.md), each
-  built from a character/moment in the video, ≤ 3 words of text that do NOT repeat the title,
+- `thumbnails.json`: 3 different concepts in the **channel thumbnail style** — read the
+  "thumbnails.json" section of plan-schema.md and look at `references/thumbnail-reference.webp`
+  first. Huge tilted 2–4-line text (one yellow line) from the title's hook on the left, big sharp
+  close-up character on the right, blurred background. Never a plain/boring layout. Each concept
+  built from a character/moment in the video,
   one strong emotion, high contrast. Then `tools/render.sh <slug> --thumbs` and look at all 3 PNGs;
   fix and re-render any that are weak (text unreadable at small size, face not visible).
 - Description: first 2 lines = hook (shown above the fold), then a 2–3 sentence summary,

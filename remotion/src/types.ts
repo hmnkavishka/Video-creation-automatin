@@ -120,11 +120,16 @@ export type Plan = {
 export type ThumbSpec = {
   setting: Setting;
   time?: "night" | "day" | "dusk";
-  text: string; // max 3 words
+  // 2–4 stacked lines of the title's hook. "JUST\n*5 MORE*\nMINUTES": \n = new line,
+  // *…* = yellow line. Plain text is split automatically (the number line goes yellow).
+  text: string;
   textColor?: string;
-  accent?: string;
-  textPos?: "left" | "right" | "top";
-  characters?: CharacterSpec[];
-  props?: PropSpec[];
+  accent?: string; // lamp/glow color behind the scene
+  textPos?: "left" | "right" | "top"; // "top" is treated as "left"
+  characters?: CharacterSpec[]; // sharp foreground close-up (scale ~1.9–2.4, y ~1.05)
+  props?: PropSpec[]; // background props (blurred with the room)
+  frontProps?: PropSpec[]; // props drawn sharp in front (e.g. vines framing the head)
+  blur?: number; // background blur in px (default 6)
+  burst?: boolean; // yellow action lines next to the text (default true)
   castColors?: Plan["castColors"];
 };

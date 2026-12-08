@@ -58,6 +58,13 @@ pieces; don't invent a new look per video. Re-run `/channel-setup` to change any
 - SFX on the exact word: whoosh (new place), pop (text), tick (time), heartbeat (tension),
   boom/sting (twist), cash (money), door, ding/chime (good news). ~1 per 2–3 shots.
 
+## Thumbnails
+- Always the channel style shown in `.claude/skills/youtube-video/references/thumbnail-reference.webp`:
+  huge chunky tilted text in 2–4 stacked lines (white + one yellow line, thick dark outline,
+  yellow burst lines) on the left; a big, sharp, bottom-cropped character close-up with a strong
+  expression on the right; softly blurred background with a warm glow.
+- Text = the title's hook (2–5 words), e.g. `JUST / 5 MORE / MINUTES`. No boring layouts.
+
 ## Never
 - Copy another channel's scripts, characters, art or thumbnails.
 - Put text over a face or inside the caption area (y > 0.82).

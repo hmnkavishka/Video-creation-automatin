@@ -13,7 +13,7 @@ Write `videos/<slug>/youtube.md` exactly in this shape so it can be pasted into 
 **Recommended:** #1
 
 ## Thumbnails
-- thumbnails/thumbnail-1.png — "NOBODY REMEMBERS" — shocked close-up in the dark kitchen (recommended)
+- thumbnails/thumbnail-1.png — "NOBODY / *REMEMBERS*" — shocked close-up in the dark kitchen (recommended)
 - thumbnails/thumbnail-2.png — ...
 - thumbnails/thumbnail-3.png — ...
 Tip: upload all 3 to YouTube's "Test & compare" (thumbnail A/B test).

@@ -1,0 +1,118 @@
+import type { CastColor } from "./style";
+// Shared data contract between Claude (who writes plan.json / thumbnails.json)
+// and Remotion (who renders them). Keep this in sync with
+// .claude/skills/youtube-video/references/plan-schema.md
+
+export type Mood = "neutral" | "happy" | "sad" | "scared" | "shocked" | "angry" | "thinking" | "sleeping";
+export type Action = "idle" | "walk" | "jump" | "shake" | "wave" | "fall" | "turn" | "lie";
+
+export type Setting =
+  | "kitchen"
+  | "bedroom"
+  | "livingroom"
+  | "street"
+  | "office"
+  | "classroom"
+  | "sky"
+  | "space"
+  | "void"
+  | "forest";
+
+export type PropType =
+  | "lamp"
+  | "tv"
+  | "phone"
+  | "clock"
+  | "dog"
+  | "cat"
+  | "heart"
+  | "question"
+  | "exclamation"
+  | "money"
+  | "door"
+  | "bed"
+  | "tree"
+  | "car"
+  | "globe"
+  | "lightbulb"
+  | "skull"
+  | "calendar"
+  | "arrow-up"
+  | "arrow-down"
+  | "x-mark"
+  | "check";
+
+export type CharacterSpec = {
+  id: string; // must match a key in castColors (or be any string -> default colors)
+  x: number; // 0..1 horizontal position (center of feet)
+  toX?: number; // for action "walk": where they end
+  y?: number; // 0..1 ground line (default = floor line)
+  scale?: number; // 1 = normal
+  mood?: Mood;
+  action?: Action;
+  facing?: 1 | -1;
+  dim?: boolean; // silhouette (stays dark against a light)
+};
+
+export type PropSpec = {
+  type: PropType;
+  x: number;
+  y: number;
+  scale?: number;
+  glow?: boolean;
+  at?: number; // absolute seconds when it pops in (default: scene start)
+};
+
+export type TextSpec = {
+  text: string;
+  at?: number; // absolute seconds when it appears (default: scene start)
+  style?: "speech" | "title" | "big" | "label" | "counter";
+  x?: number; // 0..1
+  y?: number; // 0..1
+  color?: string;
+  to?: number; // for "counter": animate number from text -> to
+};
+
+export type SfxSpec = { name: string; at: number; volume?: number };
+
+export type Scene = {
+  start: number; // seconds
+  end: number; // seconds
+  setting: Setting;
+  time?: "night" | "day" | "dusk";
+  camera?: { zoomFrom?: number; zoomTo?: number; panX?: number; panY?: number };
+  characters?: CharacterSpec[];
+  props?: PropSpec[];
+  text?: TextSpec[];
+  sfx?: SfxSpec[];
+  effects?: ("shake" | "flash" | "dim" | "red" | "blur-in")[];
+  note?: string; // the sentence this scene illustrates (ignored by renderer, useful for review)
+};
+
+export type Word = { word: string; start: number; end: number };
+
+export type Plan = {
+  title: string;
+  format?: "landscape" | "vertical"; // vertical = 1080x1920 for TikTok/Shorts/Reels
+  hook?: string; // vertical: short text pinned at the top (default: title)
+  fps?: number;
+  duration: number; // seconds (>= last word end)
+  audio: string; // path inside remotion/public, e.g. "v/my-slug/voiceover.mp3"
+  music?: { src: string; volume?: number };
+  captions?: boolean;
+  castColors?: Record<string, CastColor>;
+  scenes: Scene[];
+  words?: Word[]; // merged in by tools/render.sh from words.json
+};
+
+export type ThumbSpec = {
+  setting: Setting;
+  time?: "night" | "day" | "dusk";
+  text: string; // max 3 words
+  textColor?: string;
+  accent?: string;
+  textPos?: "left" | "right" | "top";
+  characters?: CharacterSpec[];
+  props?: PropSpec[];
+  castColors?: Plan["castColors"];
+};

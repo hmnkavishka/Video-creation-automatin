@@ -1,0 +1,11 @@
+.env
+remotion/node_modules/
+remotion/public/v/
+videos/*/.props.json
+videos/*/checks/
+videos/_logs/
+
+# rendered videos are big: download them from the chat instead
+*.mp4
+faceless-channel.zip
+__pycache__/

@@ -1,0 +1,10 @@
+[
+  { "setting": "bedroom", "time": "night", "text": "3 AM FOREVER", "textPos": "left", "accent": "#ffcf4a",
+    "characters": [ { "id": "you", "x": 0.74, "y": 1.0, "scale": 2.1, "mood": "shocked" } ],
+    "props": [ { "type": "clock", "x": 0.4, "y": 0.62, "scale": 1.1 } ] },
+  { "setting": "street", "time": "night", "text": "ALL ALONE", "textPos": "right", "accent": "#7f9fe0",
+    "characters": [ { "id": "you", "x": 0.28, "y": 1.0, "scale": 2.1, "mood": "sad" } ] },
+  { "setting": "void", "text": "SLEEP: 0", "textPos": "right", "accent": "#ff4d4d",
+    "characters": [ { "id": "you", "x": 0.27, "y": 1.0, "scale": 2.1, "mood": "happy" } ],
+    "props": [ { "type": "x-mark", "x": 0.75, "y": 0.95, "scale": 1.3 } ] }
+]

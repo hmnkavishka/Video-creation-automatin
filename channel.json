@@ -1,0 +1,15 @@
+{
+  "channel_name": "My Faceless Channel",
+  "format": "\"what if\" stories told to the viewer in second person, animated",
+  "minutes": 3,
+  "wpm": 150,
+  "tts_provider": "elevenlabs",
+  "style": "Blue Hour",
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "eleven_model": "eleven_multilingual_v2",
+  "reference_channel": "",
+  "music": true,
+  "captions": true,
+  "voxcpm_model": "openbmb/VoxCPM2",
+  "voxcpm_voice": ""
+}

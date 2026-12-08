@@ -1,0 +1,795 @@
+{
+ "title": "What If You Never Needed Sleep Again?",
+ "duration": 56.42,
+ "audio": "",
+ "captions": true,
+ "music": {
+  "src": "sfx/ambient.mp3",
+  "volume": 0.08
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "note": "It's 3 a.m.",
+   "setting": "void",
+   "props": [
+    {
+     "type": "clock",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 1.6
+    }
+   ],
+   "text": [
+    {
+     "text": "3:00 AM",
+     "at": 0.3,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.05
+    },
+    {
+     "name": "tick",
+     "at": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 1.05
+    }
+   ],
+   "end": 1.596
+  },
+  {
+   "start": 1.596,
+   "note": "You're wide awake.",
+   "setting": "bedroom",
+   "camera": {
+    "zoomFrom": 1.05,
+    "zoomTo": 1.12
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.45,
+     "mood": "shocked",
+     "scale": 1.1
+    }
+   ],
+   "props": [
+    {
+     "type": "lamp",
+     "x": 0.72,
+     "y": 0.66,
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 1.6,
+     "volume": 0.4
+    }
+   ],
+   "end": 3.097
+  },
+  {
+   "start": 3.097,
+   "note": "And you feel amazing.",
+   "setting": "bedroom",
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.45,
+     "mood": "happy",
+     "action": "jump"
+    }
+   ],
+   "props": [
+    {
+     "type": "lamp",
+     "x": 0.72,
+     "y": 0.66,
+     "glow": true
+    }
+   ],
+   "text": [
+    {
+     "text": "amazing!",
+     "at": 4.1,
+     "style": "speech",
+     "x": 0.45,
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "chime",
+     "at": 4.0,
+     "volume": 0.4
+    }
+   ],
+   "end": 4.891
+  },
+  {
+   "start": 4.891,
+   "note": "Last night, you never went to bed.",
+   "setting": "bedroom",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.75,
+     "mood": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "x-mark",
+     "x": 0.3,
+     "y": 0.68,
+     "at": 6.4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "error",
+     "at": 6.4,
+     "volume": 0.35
+    }
+   ],
+   "end": 7.679
+  },
+  {
+   "start": 7.679,
+   "note": "Your body simply stopped needing sleep.",
+   "setting": "void",
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.08
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "mood": "thinking"
+    }
+   ],
+   "text": [
+    {
+     "text": "SLEEP: 0",
+     "at": 8.8,
+     "style": "big",
+     "x": 0.66,
+     "y": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "name": "boom",
+     "at": 8.8,
+     "volume": 0.4
+    }
+   ],
+   "end": 10.524
+  },
+  {
+   "start": 10.524,
+   "note": "Most people spend about a third of their lives asleep.",
+   "setting": "sky",
+   "time": "night",
+   "characters": [
+    {
+     "id": "mom",
+     "x": 0.25,
+     "mood": "neutral"
+    },
+    {
+     "id": "dad",
+     "x": 0.45,
+     "mood": "neutral"
+    },
+    {
+     "id": "stranger",
+     "x": 0.65,
+     "mood": "neutral"
+    }
+   ],
+   "text": [
+    {
+     "text": "1/3 of life",
+     "at": 12.2,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.18
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 10.5,
+     "volume": 0.4
+    }
+   ],
+   "end": 14.054
+  },
+  {
+   "start": 14.054,
+   "note": "You just got all of it back.",
+   "setting": "void",
+   "props": [
+    {
+     "type": "calendar",
+     "x": 0.25,
+     "y": 0.6,
+     "scale": 1.2
+    }
+   ],
+   "text": [
+    {
+     "text": "+26 YEARS",
+     "at": 14.8,
+     "style": "big",
+     "x": 0.62,
+     "y": 0.42,
+     "color": "#ffcf4a"
+    }
+   ],
+   "effects": [
+    "flash"
+   ],
+   "sfx": [
+    {
+     "name": "riser",
+     "at": 14.05,
+     "volume": 0.35
+    },
+    {
+     "name": "ding",
+     "at": 14.8,
+     "volume": 0.4
+    }
+   ],
+   "end": 16.21
+  },
+  {
+   "start": 16.21,
+   "note": "Day one, you finish every task on your list.",
+   "setting": "office",
+   "time": "day",
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06,
+    "panX": 0.02
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "check",
+     "x": 0.78,
+     "y": 0.4,
+     "at": 18.0
+    }
+   ],
+   "text": [
+    {
+     "text": "DAY 1",
+     "at": 16.21,
+     "style": "label",
+     "x": 0.14,
+     "y": 0.14
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 18.0,
+     "volume": 0.4
+    }
+   ],
+   "end": 19.417
+  },
+  {
+   "start": 19.417,
+   "note": "Then you start a new list.",
+   "setting": "office",
+   "time": "day",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    {
+     "type": "lightbulb",
+     "x": 0.5,
+     "y": 0.32,
+     "at": 20.3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "click",
+     "at": 20.3
+    }
+   ],
+   "end": 21.445
+  },
+  {
+   "start": 21.445,
+   "note": "Week one, you learn to cook, to code, to play the piano.",
+   "setting": "kitchen",
+   "time": "day",
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    }
+   ],
+   "text": [
+    {
+     "text": "WEEK 1",
+     "at": 21.445,
+     "style": "label",
+     "x": 0.14,
+     "y": 0.14
+    },
+    {
+     "text": "cook \u2713",
+     "at": 22.9,
+     "style": "speech",
+     "x": 0.75,
+     "y": 0.2
+    },
+    {
+     "text": "code \u2713",
+     "at": 23.5,
+     "style": "speech",
+     "x": 0.75,
+     "y": 0.31
+    },
+    {
+     "text": "piano \u2713",
+     "at": 24.4,
+     "style": "speech",
+     "x": 0.75,
+     "y": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 22.9,
+     "volume": 0.3
+    },
+    {
+     "name": "pop",
+     "at": 23.5,
+     "volume": 0.3
+    },
+    {
+     "name": "pop",
+     "at": 24.4,
+     "volume": 0.3
+    }
+   ],
+   "end": 25.634
+  },
+  {
+   "start": 25.634,
+   "note": "The clock keeps ticking.",
+   "setting": "void",
+   "props": [
+    {
+     "type": "clock",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 1.8
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 25.7
+    },
+    {
+     "name": "tick",
+     "at": 26.2
+    },
+    {
+     "name": "tick",
+     "at": 26.7
+    },
+    {
+     "name": "tick",
+     "at": 27.2
+    }
+   ],
+   "end": 27.659
+  },
+  {
+   "start": 27.659,
+   "note": "You keep going.",
+   "setting": "street",
+   "time": "day",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.1,
+     "toX": 0.8,
+     "action": "walk",
+     "mood": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh",
+     "at": 27.7,
+     "volume": 0.35
+    }
+   ],
+   "end": 29.19
+  },
+  {
+   "start": 29.19,
+   "note": "But at night, the house goes quiet.",
+   "setting": "livingroom",
+   "time": "night",
+   "camera": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.0
+   },
+   "props": [
+    {
+     "type": "lamp",
+     "x": 0.86,
+     "y": 0.6
+    }
+   ],
+   "effects": [
+    "blur-in"
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 29.2,
+     "volume": 0.3
+    }
+   ],
+   "end": 31.94
+  },
+  {
+   "start": 31.94,
+   "note": "Your mom is asleep.",
+   "setting": "bedroom",
+   "props": [],
+   "text": [
+    {
+     "text": "zzz",
+     "at": 32.3,
+     "style": "speech",
+     "x": 0.2,
+     "y": 0.4
+    }
+   ],
+   "end": 33.585,
+   "characters": [
+    {
+     "id": "mom",
+     "x": 0.44,
+     "y": 0.6,
+     "action": "lie",
+     "mood": "sleeping"
+    }
+   ]
+  },
+  {
+   "start": 33.585,
+   "note": "Your dad is asleep.",
+   "setting": "bedroom",
+   "camera": {
+    "zoomFrom": 1.05,
+    "zoomTo": 1.1,
+    "panX": -0.02
+   },
+   "props": [],
+   "text": [
+    {
+     "text": "zzz",
+     "at": 33.9,
+     "style": "speech",
+     "x": 0.2,
+     "y": 0.4
+    }
+   ],
+   "end": 35.255,
+   "characters": [
+    {
+     "id": "dad",
+     "x": 0.44,
+     "y": 0.6,
+     "action": "lie",
+     "mood": "sleeping"
+    }
+   ]
+  },
+  {
+   "start": 35.255,
+   "note": "Your phone stays silent.",
+   "setting": "void",
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.1
+   },
+   "props": [
+    {
+     "type": "phone",
+     "x": 0.5,
+     "y": 0.68,
+     "scale": 1.6,
+     "glow": true
+    }
+   ],
+   "text": [
+    {
+     "text": "0 messages",
+     "at": 36.2,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.18
+    }
+   ],
+   "end": 37.275
+  },
+  {
+   "start": 37.275,
+   "note": "You walk the empty street under the lamps.",
+   "setting": "street",
+   "time": "night",
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05,
+    "panX": 0.03
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.2,
+     "toX": 0.6,
+     "action": "walk",
+     "mood": "sad"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 37.3,
+     "volume": 0.3
+    }
+   ],
+   "end": 40.226
+  },
+  {
+   "start": 40.226,
+   "note": "Every window is dark.",
+   "setting": "street",
+   "time": "night",
+   "camera": {
+    "zoomFrom": 1.15,
+    "zoomTo": 1.2
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.6,
+     "mood": "sad",
+     "dim": true
+    }
+   ],
+   "end": 42.096
+  },
+  {
+   "start": 42.096,
+   "note": "That's when it hits you.",
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "shocked"
+    }
+   ],
+   "effects": [
+    "flash",
+    "shake"
+   ],
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 42.1,
+     "volume": 0.45
+    },
+    {
+     "name": "heartbeat",
+     "at": 42.6,
+     "volume": 0.5
+    }
+   ],
+   "end": 43.862
+  },
+  {
+   "start": 43.862,
+   "note": "You didn't get more time with the people you love.",
+   "setting": "kitchen",
+   "time": "day",
+   "characters": [
+    {
+     "id": "mom",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "id": "dad",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "id": "you",
+     "x": 0.75,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "heart",
+     "x": 0.55,
+     "y": 0.3,
+     "at": 45.5
+    }
+   ],
+   "end": 46.949
+  },
+  {
+   "start": 46.949,
+   "note": "You got more time without them.",
+   "setting": "kitchen",
+   "time": "night",
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.75,
+     "mood": "sad"
+    }
+   ],
+   "text": [
+    {
+     "text": "WITHOUT THEM",
+     "at": 48.2,
+     "style": "title",
+     "x": 0.4,
+     "y": 0.2,
+     "color": "#ff4d4d"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "boom",
+     "at": 48.2,
+     "volume": 0.35
+    }
+   ],
+   "end": 49.238
+  },
+  {
+   "start": 49.238,
+   "note": "So tonight, you lie down anyway.",
+   "setting": "bedroom",
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.08
+   },
+   "props": [
+    {
+     "type": "lamp",
+     "x": 0.75,
+     "y": 0.66
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.62,
+     "mood": "neutral"
+    }
+   ],
+   "end": 51.737
+  },
+  {
+   "start": 51.737,
+   "note": "Not to sleep.",
+   "setting": "bedroom",
+   "camera": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.15
+   },
+   "props": [],
+   "text": [
+    {
+     "text": "not to sleep",
+     "at": 51.8,
+     "style": "speech",
+     "x": 0.3,
+     "y": 0.3
+    }
+   ],
+   "end": 53.213,
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.44,
+     "y": 0.6,
+     "action": "lie",
+     "mood": "neutral"
+    }
+   ]
+  },
+  {
+   "start": 53.213,
+   "note": "Just to be in the dark with everyone else.",
+   "setting": "street",
+   "time": "night",
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.12,
+    "panY": -0.03
+   },
+   "effects": [
+    "blur-in"
+   ],
+   "sfx": [
+    {
+     "name": "chime",
+     "at": 54.6,
+     "volume": 0.3
+    }
+   ],
+   "end": 56.42,
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "mood": "happy",
+     "dim": true
+    }
+   ]
+  }
+ ]
+}

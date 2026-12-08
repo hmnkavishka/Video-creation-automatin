@@ -1,0 +1,722 @@
+[
+{
+"word": "It's",
+"start": 0.05,
+"end": 0.497
+},
+{
+"word": "3",
+"start": 0.536,
+"end": 0.715
+},
+{
+"word": "a.m.",
+"start": 0.73,
+"end": 1.177
+},
+{
+"word": "You're",
+"start": 1.596,
+"end": 1.976
+},
+{
+"word": "wide",
+"start": 2.009,
+"end": 2.28
+},
+{
+"word": "awake.",
+"start": 2.304,
+"end": 2.684
+},
+{
+"word": "And",
+"start": 3.097,
+"end": 3.333
+},
+{
+"word": "you",
+"start": 3.354,
+"end": 3.591
+},
+{
+"word": "feel",
+"start": 3.611,
+"end": 3.907
+},
+{
+"word": "amazing.",
+"start": 3.932,
+"end": 4.464
+},
+{
+"word": "Last",
+"start": 4.891,
+"end": 5.207
+},
+{
+"word": "night,",
+"start": 5.235,
+"end": 5.678
+},
+{
+"word": "you",
+"start": 5.716,
+"end": 5.97
+},
+{
+"word": "never",
+"start": 5.992,
+"end": 6.372
+},
+{
+"word": "went",
+"start": 6.405,
+"end": 6.721
+},
+{
+"word": "to",
+"start": 6.749,
+"end": 6.939
+},
+{
+"word": "bed.",
+"start": 6.955,
+"end": 7.272
+},
+{
+"word": "Your",
+"start": 7.679,
+"end": 7.963
+},
+{
+"word": "body",
+"start": 7.987,
+"end": 8.271
+},
+{
+"word": "simply",
+"start": 8.295,
+"end": 8.692
+},
+{
+"word": "stopped",
+"start": 8.727,
+"end": 9.18
+},
+{
+"word": "needing",
+"start": 9.22,
+"end": 9.673
+},
+{
+"word": "sleep.",
+"start": 9.713,
+"end": 10.11
+},
+{
+"word": "Most",
+"start": 10.524,
+"end": 10.788
+},
+{
+"word": "people",
+"start": 10.811,
+"end": 11.18
+},
+{
+"word": "spend",
+"start": 11.212,
+"end": 11.528
+},
+{
+"word": "about",
+"start": 11.555,
+"end": 11.871
+},
+{
+"word": "a",
+"start": 11.899,
+"end": 12.004
+},
+{
+"word": "third",
+"start": 12.013,
+"end": 12.33
+},
+{
+"word": "of",
+"start": 12.357,
+"end": 12.515
+},
+{
+"word": "their",
+"start": 12.529,
+"end": 12.845
+},
+{
+"word": "lives",
+"start": 12.873,
+"end": 13.189
+},
+{
+"word": "asleep.",
+"start": 13.216,
+"end": 13.638
+},
+{
+"word": "You",
+"start": 14.054,
+"end": 14.28
+},
+{
+"word": "just",
+"start": 14.299,
+"end": 14.581
+},
+{
+"word": "got",
+"start": 14.605,
+"end": 14.831
+},
+{
+"word": "all",
+"start": 14.85,
+"end": 15.075
+},
+{
+"word": "of",
+"start": 15.095,
+"end": 15.264
+},
+{
+"word": "it",
+"start": 15.279,
+"end": 15.448
+},
+{
+"word": "back.",
+"start": 15.462,
+"end": 15.8
+},
+{
+"word": "Day",
+"start": 16.21,
+"end": 16.441
+},
+{
+"word": "one,",
+"start": 16.461,
+"end": 16.75
+},
+{
+"word": "you",
+"start": 16.775,
+"end": 17.006
+},
+{
+"word": "finish",
+"start": 17.026,
+"end": 17.431
+},
+{
+"word": "every",
+"start": 17.466,
+"end": 17.813
+},
+{
+"word": "task",
+"start": 17.843,
+"end": 18.132
+},
+{
+"word": "on",
+"start": 18.157,
+"end": 18.331
+},
+{
+"word": "your",
+"start": 18.346,
+"end": 18.635
+},
+{
+"word": "list.",
+"start": 18.66,
+"end": 19.007
+},
+{
+"word": "Then",
+"start": 19.417,
+"end": 19.698
+},
+{
+"word": "you",
+"start": 19.722,
+"end": 19.947
+},
+{
+"word": "start",
+"start": 19.966,
+"end": 20.303
+},
+{
+"word": "a",
+"start": 20.332,
+"end": 20.445
+},
+{
+"word": "new",
+"start": 20.454,
+"end": 20.679
+},
+{
+"word": "list.",
+"start": 20.699,
+"end": 21.036
+},
+{
+"word": "Week",
+"start": 21.445,
+"end": 21.752
+},
+{
+"word": "one,",
+"start": 21.779,
+"end": 22.086
+},
+{
+"word": "you",
+"start": 22.113,
+"end": 22.359
+},
+{
+"word": "learn",
+"start": 22.381,
+"end": 22.749
+},
+{
+"word": "to",
+"start": 22.782,
+"end": 22.966
+},
+{
+"word": "cook,",
+"start": 22.982,
+"end": 23.351
+},
+{
+"word": "to",
+"start": 23.383,
+"end": 23.567
+},
+{
+"word": "code,",
+"start": 23.584,
+"end": 23.952
+},
+{
+"word": "to",
+"start": 23.985,
+"end": 24.169
+},
+{
+"word": "play",
+"start": 24.185,
+"end": 24.492
+},
+{
+"word": "the",
+"start": 24.519,
+"end": 24.765
+},
+{
+"word": "piano.",
+"start": 24.787,
+"end": 25.217
+},
+{
+"word": "The",
+"start": 25.634,
+"end": 25.877
+},
+{
+"word": "clock",
+"start": 25.898,
+"end": 26.261
+},
+{
+"word": "keeps",
+"start": 26.292,
+"end": 26.656
+},
+{
+"word": "ticking.",
+"start": 26.687,
+"end": 27.232
+},
+{
+"word": "You",
+"start": 27.659,
+"end": 27.924
+},
+{
+"word": "keep",
+"start": 27.947,
+"end": 28.278
+},
+{
+"word": "going.",
+"start": 28.307,
+"end": 28.77
+},
+{
+"word": "But",
+"start": 29.19,
+"end": 29.432
+},
+{
+"word": "at",
+"start": 29.454,
+"end": 29.635
+},
+{
+"word": "night,",
+"start": 29.651,
+"end": 30.075
+},
+{
+"word": "the",
+"start": 30.112,
+"end": 30.354
+},
+{
+"word": "house",
+"start": 30.375,
+"end": 30.739
+},
+{
+"word": "goes",
+"start": 30.77,
+"end": 31.073
+},
+{
+"word": "quiet.",
+"start": 31.1,
+"end": 31.524
+},
+{
+"word": "Your",
+"start": 31.94,
+"end": 32.231
+},
+{
+"word": "mom",
+"start": 32.257,
+"end": 32.489
+},
+{
+"word": "is",
+"start": 32.51,
+"end": 32.684
+},
+{
+"word": "asleep.",
+"start": 32.699,
+"end": 33.165
+},
+{
+"word": "Your",
+"start": 33.585,
+"end": 33.882
+},
+{
+"word": "dad",
+"start": 33.908,
+"end": 34.145
+},
+{
+"word": "is",
+"start": 34.166,
+"end": 34.344
+},
+{
+"word": "asleep.",
+"start": 34.359,
+"end": 34.834
+},
+{
+"word": "Your",
+"start": 35.255,
+"end": 35.557
+},
+{
+"word": "phone",
+"start": 35.583,
+"end": 35.945
+},
+{
+"word": "stays",
+"start": 35.977,
+"end": 36.339
+},
+{
+"word": "silent.",
+"start": 36.371,
+"end": 36.853
+},
+{
+"word": "You",
+"start": 37.275,
+"end": 37.495
+},
+{
+"word": "walk",
+"start": 37.514,
+"end": 37.79
+},
+{
+"word": "the",
+"start": 37.813,
+"end": 38.033
+},
+{
+"word": "empty",
+"start": 38.053,
+"end": 38.383
+},
+{
+"word": "street",
+"start": 38.411,
+"end": 38.796
+},
+{
+"word": "under",
+"start": 38.83,
+"end": 39.16
+},
+{
+"word": "the",
+"start": 39.189,
+"end": 39.409
+},
+{
+"word": "lamps.",
+"start": 39.428,
+"end": 39.813
+},
+{
+"word": "Every",
+"start": 40.226,
+"end": 40.6
+},
+{
+"word": "window",
+"start": 40.633,
+"end": 41.069
+},
+{
+"word": "is",
+"start": 41.107,
+"end": 41.294
+},
+{
+"word": "dark.",
+"start": 41.31,
+"end": 41.684
+},
+{
+"word": "That's",
+"start": 42.096,
+"end": 42.453
+},
+{
+"word": "when",
+"start": 42.484,
+"end": 42.74
+},
+{
+"word": "it",
+"start": 42.762,
+"end": 42.915
+},
+{
+"word": "hits",
+"start": 42.928,
+"end": 43.183
+},
+{
+"word": "you.",
+"start": 43.205,
+"end": 43.46
+},
+{
+"word": "You",
+"start": 43.862,
+"end": 44.058
+},
+{
+"word": "didn't",
+"start": 44.075,
+"end": 44.416
+},
+{
+"word": "get",
+"start": 44.446,
+"end": 44.641
+},
+{
+"word": "more",
+"start": 44.658,
+"end": 44.903
+},
+{
+"word": "time",
+"start": 44.924,
+"end": 45.168
+},
+{
+"word": "with",
+"start": 45.189,
+"end": 45.433
+},
+{
+"word": "the",
+"start": 45.454,
+"end": 45.65
+},
+{
+"word": "people",
+"start": 45.667,
+"end": 46.008
+},
+{
+"word": "you",
+"start": 46.038,
+"end": 46.233
+},
+{
+"word": "love.",
+"start": 46.25,
+"end": 46.543
+},
+{
+"word": "You",
+"start": 46.949,
+"end": 47.168
+},
+{
+"word": "got",
+"start": 47.187,
+"end": 47.407
+},
+{
+"word": "more",
+"start": 47.426,
+"end": 47.7
+},
+{
+"word": "time",
+"start": 47.724,
+"end": 47.999
+},
+{
+"word": "without",
+"start": 48.023,
+"end": 48.462
+},
+{
+"word": "them.",
+"start": 48.5,
+"end": 48.829
+},
+{
+"word": "So",
+"start": 49.238,
+"end": 49.415
+},
+{
+"word": "tonight,",
+"start": 49.43,
+"end": 49.962
+},
+{
+"word": "you",
+"start": 50.008,
+"end": 50.245
+},
+{
+"word": "lie",
+"start": 50.265,
+"end": 50.501
+},
+{
+"word": "down",
+"start": 50.522,
+"end": 50.817
+},
+{
+"word": "anyway.",
+"start": 50.843,
+"end": 51.316
+},
+{
+"word": "Not",
+"start": 51.737,
+"end": 52.025
+},
+{
+"word": "to",
+"start": 52.05,
+"end": 52.266
+},
+{
+"word": "sleep.",
+"start": 52.285,
+"end": 52.789
+},
+{
+"word": "Just",
+"start": 53.213,
+"end": 53.473
+},
+{
+"word": "to",
+"start": 53.496,
+"end": 53.653
+},
+{
+"word": "be",
+"start": 53.666,
+"end": 53.823
+},
+{
+"word": "in",
+"start": 53.836,
+"end": 53.993
+},
+{
+"word": "the",
+"start": 54.007,
+"end": 54.215
+},
+{
+"word": "dark",
+"start": 54.234,
+"end": 54.494
+},
+{
+"word": "with",
+"start": 54.517,
+"end": 54.778
+},
+{
+"word": "everyone",
+"start": 54.801,
+"end": 55.27
+},
+{
+"word": "else.",
+"start": 55.311,
+"end": 55.624
+}
+]

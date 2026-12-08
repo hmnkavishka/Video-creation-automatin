@@ -3,8 +3,8 @@ import type { CastColor } from "./style";
 // and Remotion (who renders them). Keep this in sync with
 // .claude/skills/youtube-video/references/plan-schema.md
 
-export type Mood = "neutral" | "happy" | "sad" | "scared" | "shocked" | "angry" | "thinking" | "sleeping";
-export type Action = "idle" | "walk" | "jump" | "shake" | "wave" | "fall" | "turn" | "lie";
+export type Mood = "neutral" | "happy" | "sad" | "scared" | "shocked" | "angry" | "thinking" | "sleeping" | "sleepy";
+export type Action = "idle" | "walk" | "jump" | "shake" | "wave" | "fall" | "turn" | "lie" | "reach" | "snooze";
 
 export type Setting =
   | "kitchen"
@@ -16,7 +16,8 @@ export type Setting =
   | "sky"
   | "space"
   | "void"
-  | "forest";
+  | "forest"
+  | "future-city";
 
 export type PropType =
   | "lamp"
@@ -40,7 +41,12 @@ export type PropType =
   | "arrow-up"
   | "arrow-down"
   | "x-mark"
-  | "check";
+  | "check"
+  | "alarm"
+  | "web"
+  | "vines"
+  | "flying-car"
+  | "bird";
 
 export type CharacterSpec = {
   id: string; // must match a key in castColors (or be any string -> default colors)
@@ -52,6 +58,9 @@ export type CharacterSpec = {
   action?: Action;
   facing?: 1 | -1;
   dim?: boolean; // silhouette (stays dark against a light)
+  hairLong?: number; // 0..1 grown-out hair (1 = past the shoulders, covering the face edges)
+  beard?: number; // 0..1 beard length (1 = reaches the floor and pools there)
+  nest?: boolean; // bird's nest with a bird on the head
 };
 
 export type PropSpec = {
@@ -61,6 +70,9 @@ export type PropSpec = {
   scale?: number;
   glow?: boolean;
   at?: number; // absolute seconds when it pops in (default: scene start)
+  drift?: number; // horizontal movement, fraction of frame width per second (flying cars etc.)
+  spin?: number; // clock: hand speed multiplier (e.g. 40 = time flying by)
+  flip?: boolean; // mirror horizontally
 };
 
 export type TextSpec = {
@@ -85,7 +97,7 @@ export type Scene = {
   props?: PropSpec[];
   text?: TextSpec[];
   sfx?: SfxSpec[];
-  effects?: ("shake" | "flash" | "dim" | "red" | "blur-in")[];
+  effects?: ("shake" | "flash" | "dim" | "red" | "blur-in" | "dusty" | "timelapse")[];
   note?: string; // the sentence this scene illustrates (ignored by renderer, useful for review)
 };
 

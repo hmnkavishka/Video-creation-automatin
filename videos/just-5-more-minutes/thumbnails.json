@@ -1,0 +1,11 @@
+[
+  { "setting": "bedroom", "time": "night", "text": "100 YEARS LATER", "textPos": "left", "accent": "#ffcf4a",
+    "characters": [ { "id": "you", "x": 0.74, "y": 1.02, "scale": 1.9, "mood": "shocked", "hairLong": 1, "beard": 0.7, "nest": true } ],
+    "props": [ { "type": "vines", "x": 0.605, "y": 0.155, "scale": 0.72 } ] },
+  { "setting": "future-city", "text": "NEW BOSS", "textPos": "left", "accent": "#7fe8ff",
+    "characters": [ { "id": "robot", "x": 0.62, "y": 1.0, "scale": 1.7, "facing": -1, "mood": "happy" },
+                    { "id": "you", "x": 0.86, "y": 1.04, "scale": 1.6, "mood": "shocked", "hairLong": 1, "beard": 0.7, "nest": true } ] },
+  { "setting": "bedroom", "time": "night", "text": "SNOOZE AGAIN?", "textPos": "right", "accent": "#ff4d4d",
+    "characters": [ { "id": "you", "x": 0.3, "y": 1.02, "scale": 1.9, "mood": "sleepy", "hairLong": 0.75 } ],
+    "props": [ { "type": "alarm", "x": 0.62, "y": 0.95, "scale": 1.2 } ] }
+]

@@ -43,6 +43,61 @@ const Stars: React.FC<{ n?: number }> = ({ n = 70 }) => {
   );
 };
 
+const FutureCity: React.FC = () => {
+  const frame = useCurrentFrame();
+  const towers = [
+    [0, 180, 260], [230, 90, 200], [410, 260, 240], [640, 40, 180], [800, 150, 280],
+    [1060, 60, 210], [1250, 220, 230], [1460, 20, 190], [1630, 140, 300],
+  ];
+  const lanes = [
+    { y: 230, speed: 9, color: "#e0473f", dir: 1 },
+    { y: 330, speed: 6, color: "#ffcf4a", dir: -1 },
+    { y: 450, speed: 12, color: "#5cbf6a", dir: 1 },
+  ];
+  return (
+    <g>
+      <defs>
+        <linearGradient id="fsky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#1a1446" />
+          <stop offset="0.6" stopColor="#4a2a7a" />
+          <stop offset="1" stopColor="#c04a8a" />
+        </linearGradient>
+      </defs>
+      <rect x={0} y={0} width={W} height={H} fill="url(#fsky)" />
+      <Stars n={40} />
+      {towers.map(([x, top, w], i) => (
+        <g key={i}>
+          <rect x={x} y={top + 120} width={w} height={H} rx={i % 3 === 0 ? 40 : 6} fill={i % 2 ? "#221c48" : "#2c2458"} />
+          {new Array(10).fill(0).map((_, j) => (
+            <rect key={j} x={x + 24 + (j % 3) * (w / 3.4)} y={top + 170 + Math.floor(j / 3) * 70} width={w / 6} height={22} rx={4}
+              fill={(i + j) % 4 === 0 ? "#ff5ac8" : (i + j) % 3 === 0 ? "#7fe8ff" : "#3a3270"} opacity={0.9} />
+          ))}
+          {i % 3 === 1 && <rect x={x + w / 2 - 3} y={top + 40} width={6} height={80} fill="#7fe8ff" />}
+        </g>
+      ))}
+      {/* hologram billboard */}
+      <rect x={880} y={300} width={220} height={120} rx={10} fill="#7fe8ff" opacity={0.25 + 0.1 * Math.sin(frame / 6)} />
+      <text x={990} y={378} textAnchor="middle" fontSize={56} fontFamily="Anton, Impact" fill="#7fe8ff" opacity={0.8}>2126</text>
+      {/* flying traffic lanes */}
+      {lanes.map((l, i) =>
+        [0, 1, 2].map((k) => {
+          const x = ((frame * l.speed + k * 760 + i * 300) % (W + 400)) - 200;
+          const cx = l.dir === 1 ? x : W - x;
+          return (
+            <g key={`${i}-${k}`} transform={`translate(${cx} ${l.y + Math.sin(frame / 10 + k) * 6}) scale(${0.45 * l.dir} 0.45)`}>
+              <ellipse cx={0} cy={14} rx={130} ry={18} fill="#7fe8ff" opacity={0.35} />
+              <path d="M -150 -20 Q -150 -60 -90 -64 L 80 -64 Q 150 -60 160 -20 Q 160 0 140 0 L -130 0 Q -150 0 -150 -20 Z" fill={l.color} />
+              <path d="M -70 -64 Q -50 -110 10 -110 Q 70 -110 90 -64 Z" fill="#9fdcff" />
+            </g>
+          );
+        }),
+      )}
+      <rect x={0} y={floorY} width={W} height={H - floorY} fill="#15102e" />
+      <rect x={0} y={floorY} width={W} height={6} fill="#ff5ac8" opacity={0.6} />
+    </g>
+  );
+};
+
 export const Room: React.FC<{ setting: Setting; time?: string }> = ({ setting, time = "night" }) => {
   const day = time === "day";
   const wallTop = day ? P.dayWall : P.wallTop;
@@ -203,6 +258,8 @@ export const Room: React.FC<{ setting: Setting; time?: string }> = ({ setting, t
           <path d="M 1150 650 q 120 -60 220 10 q 60 50 160 10 q 80 -20 120 40 l 0 200 l -500 0 Z" fill="#3f8f5a" opacity={0.85} />
         </g>
       );
+    case "future-city":
+      return <FutureCity />;
     case "void":
     default:
       return (

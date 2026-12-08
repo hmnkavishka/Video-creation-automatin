@@ -19,6 +19,7 @@ const builtInLights: Record<string, [number, number, number, string][]> = {
   forest: [],
   space: [],
   void: [],
+  "future-city": [[990, 360, 420, "cool"]],
 };
 
 const propLight: Record<string, string> = { lamp: "warm", tv: "cool", phone: "cool", lightbulb: "warm" };
@@ -96,6 +97,22 @@ export const SceneView: React.FC<{ scene: Scene; plan: Plan; hideText?: boolean 
         <OnScreenText key={i} spec={t} appearFrame={Math.round((t.at ?? scene.start) * fps)} endFrame={endF} />
       ))}
 
+      {effects.includes("dusty") && (
+        <>
+          <AbsoluteFill style={{ backgroundColor: "#9a8a6a", opacity: 0.32, mixBlendMode: "multiply" }} />
+          <AbsoluteFill style={{ backgroundColor: "#c8b896", opacity: 0.12 }} />
+          <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
+            {new Array(60).fill(0).map((_, i) => {
+              const x = (i * 173 + frame * (0.3 + (i % 4) * 0.15)) % W;
+              const y = (i * 89 + Math.sin(frame / 25 + i) * 40 + frame * 0.2) % H;
+              return <circle key={i} cx={x} cy={y} r={i % 3 ? 2.5 : 4} fill="#f4ead2" opacity={0.35} />;
+            })}
+          </svg>
+        </>
+      )}
+      {effects.includes("timelapse") && (
+        <AbsoluteFill style={{ backgroundColor: Math.sin(local * 0.9) > 0 ? "#fff4d8" : "#0a0e20", opacity: interpolate(local, [0, len * 0.8, len], [0.35, 0.35, 0], { extrapolateRight: "clamp" }) }} />
+      )}
       {effects.includes("red") && <AbsoluteFill style={{ backgroundColor: "#ff2a2a", opacity: 0.18, mixBlendMode: "multiply" }} />}
       {effects.includes("dim") && <AbsoluteFill style={{ backgroundColor: "#000", opacity: 0.45 }} />}
       {effects.includes("flash") && (

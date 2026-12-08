@@ -1,0 +1,2845 @@
+{
+ "title": "When You Say \"Just 5 More Minutes\"",
+ "duration": 161.65,
+ "audio": "",
+ "captions": true,
+ "music": {
+  "src": "sfx/ambient.mp3",
+  "volume": 0.07
+ },
+ "scenes": [
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "alarm",
+     "x": 0.08,
+     "y": 0.5,
+     "scale": 0.6,
+     "at": 0.0
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.44,
+     "y": 0.6,
+     "action": "lie",
+     "mood": "sleeping"
+    }
+   ],
+   "text": [
+    {
+     "text": "BEEP BEEP BEEP",
+     "at": 0.0,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.2,
+     "color": "#ff4d4d"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "alarm",
+     "at": 0.0,
+     "volume": 0.35
+    }
+   ],
+   "start": 0.0,
+   "note": "Beep. Beep. Beep.",
+   "end": 2.206
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "alarm",
+     "x": 0.5,
+     "y": 0.68,
+     "scale": 1.1,
+     "at": 0
+    }
+   ],
+   "text": [
+    {
+     "text": "7:00 AM",
+     "at": 3.622,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.22
+    }
+   ],
+   "start": 2.206,
+   "note": "Your alarm is screaming.",
+   "end": 5.108
+  },
+  {
+   "setting": "office",
+   "characters": [
+    {
+     "id": "boss",
+     "x": 0.5,
+     "mood": "angry"
+    }
+   ],
+   "text": [
+    {
+     "text": "WORK: 8:00",
+     "at": 5.108,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.18
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 5.108
+    }
+   ],
+   "start": 5.108,
+   "note": "Work starts at eight.",
+   "end": 6.734
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "alarm",
+     "x": 0.08,
+     "y": 0.5,
+     "scale": 0.6,
+     "at": 0
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.1,
+    "panX": -0.03
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.44,
+     "y": 0.6,
+     "action": "snooze",
+     "mood": "sleeping"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 7.581,
+     "volume": 0.6
+    }
+   ],
+   "start": 6.734,
+   "note": "You reach out, slap the snooze button, and whisper the most dangerous words in the world.",
+   "end": 11.401
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "sleeping"
+    }
+   ],
+   "text": [
+    {
+     "text": "\"just 5 more minutes\"",
+     "at": 11.401,
+     "style": "speech",
+     "x": 0.5,
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 11.401,
+     "volume": 0.3
+    }
+   ],
+   "start": 11.401,
+   "note": "\"Just five more minutes.\"",
+   "end": 13.224
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "alarm",
+     "x": 0.08,
+     "y": 0.5,
+     "scale": 0.6,
+     "at": 0
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.44,
+     "y": 0.6,
+     "action": "lie",
+     "mood": "sleeping"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "snore",
+     "at": 13.224,
+     "volume": 0.3
+    }
+   ],
+   "text": [
+    {
+     "text": "zzz",
+     "at": 13.724,
+     "style": "speech",
+     "x": 0.18,
+     "y": 0.4
+    }
+   ],
+   "start": 13.224,
+   "note": "Your eyes close.",
+   "end": 14.907
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "lamp",
+     "x": 0.6,
+     "y": 0.66
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.0
+   },
+   "effects": [
+    "dim"
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.44,
+     "y": 0.6,
+     "action": "lie",
+     "mood": "sleeping"
+    }
+   ],
+   "start": 14.907,
+   "note": "The room goes quiet.",
+   "end": 16.323
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "clock",
+     "x": 0.7,
+     "y": 0.42,
+     "scale": 0.7,
+     "spin": 60
+    }
+   ],
+   "effects": [
+    "timelapse"
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.08
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.44,
+     "y": 0.6,
+     "action": "lie",
+     "mood": "sleeping"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "rewind",
+     "at": 16.323,
+     "volume": 0.3
+    }
+   ],
+   "start": 16.323,
+   "note": "The clock keeps ticking.",
+   "end": 18.111
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "alarm",
+     "x": 0.08,
+     "y": 0.5,
+     "scale": 0.6,
+     "at": 18.111
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.44,
+     "y": 0.6,
+     "action": "lie",
+     "mood": "sleeping",
+     "hairLong": 0.75
+    }
+   ],
+   "text": [
+    {
+     "text": "BEEP BEEP BEEP",
+     "at": 18.111,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.2,
+     "color": "#ff4d4d"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "alarm",
+     "at": 18.111,
+     "volume": 0.35
+    }
+   ],
+   "start": 18.111,
+   "note": "Beep. Beep. Beep.",
+   "end": 20.085
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.5,
+    "zoomTo": 1.6,
+    "panX": -0.08
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.44,
+     "y": 0.6,
+     "action": "lie",
+     "mood": "sleepy",
+     "hairLong": 0.75
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 20.085,
+     "volume": 0.3
+    }
+   ],
+   "start": 20.085,
+   "note": "You open one eye.",
+   "end": 21.501
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.5,
+    "zoomTo": 1.55,
+    "panX": -0.08
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.44,
+     "y": 0.6,
+     "action": "lie",
+     "mood": "shocked",
+     "hairLong": 0.75
+    }
+   ],
+   "sfx": [
+    {
+     "name": "riser",
+     "at": 21.501,
+     "volume": 0.3
+    }
+   ],
+   "start": 21.501,
+   "note": "Something feels wrong.",
+   "end": 23.289
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "shocked",
+     "hairLong": 0.75
+    }
+   ],
+   "text": [
+    {
+     "text": "LONG HAIR",
+     "at": 25.193,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.18
+    }
+   ],
+   "effects": [
+    "shake"
+   ],
+   "sfx": [
+    {
+     "name": "boom",
+     "at": 23.289,
+     "volume": 0.35
+    }
+   ],
+   "start": 23.289,
+   "note": "There's hair in your face.",
+   "end": 26.157
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "lamp",
+     "x": 0.72,
+     "y": 0.66
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "mood": "scared",
+     "hairLong": 0.75
+    }
+   ],
+   "text": [
+    {
+     "text": "...past your shoulders",
+     "at": 26.157,
+     "style": "speech",
+     "x": 0.5,
+     "y": 0.2
+    }
+   ],
+   "start": 26.157,
+   "note": "Hair down past your shoulders.",
+   "end": 28.351
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "lamp",
+     "x": 0.5,
+     "y": 0.75,
+     "scale": 1.5
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.1
+   },
+   "text": [
+    {
+     "text": "dust",
+     "at": 28.665,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.2
+    }
+   ],
+   "start": 28.351,
+   "note": "There's dust on the lamp.",
+   "end": 29.895
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06,
+    "panY": 0.03
+   },
+   "text": [
+    {
+     "text": "dust",
+     "at": 29.895,
+     "style": "label",
+     "x": 0.3,
+     "y": 0.6
+    }
+   ],
+   "start": 29.895,
+   "note": "Dust on the floor.",
+   "end": 31.172
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.2,
+    "zoomTo": 1.3
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "mood": "sad",
+     "hairLong": 0.75
+    }
+   ],
+   "text": [
+    {
+     "text": "dust on YOU",
+     "at": 31.172,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.16
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh",
+     "at": 31.172,
+     "volume": 0.3
+    }
+   ],
+   "start": 31.172,
+   "note": "Dust on you.",
+   "end": 32.821
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06,
+     "scale": 3.2
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.08
+   },
+   "text": [
+    {
+     "text": "a spider's home",
+     "at": 34.191,
+     "style": "label",
+     "x": 0.72,
+     "y": 0.3
+    }
+   ],
+   "start": 32.821,
+   "note": "A spider has built a whole home in the corner of your room.",
+   "end": 36.025
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06,
+     "scale": 3.2
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.08,
+    "zoomTo": 1.14
+   },
+   "text": [
+    {
+     "text": "pays rent",
+     "at": 38.126,
+     "style": "speech",
+     "x": 0.68,
+     "y": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 38.126,
+     "volume": 0.3
+    }
+   ],
+   "start": 36.025,
+   "note": "It looks settled.",
+   "end": 39.299
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.55,
+     "mood": "thinking",
+     "hairLong": 0.75
+    }
+   ],
+   "start": 39.299,
+   "note": "You stare at it for a second.",
+   "end": 41.319
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.55,
+     "mood": "neutral",
+     "hairLong": 0.75
+    }
+   ],
+   "start": 41.319,
+   "note": "Then you do the only reasonable thing.",
+   "end": 44.163
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "alarm",
+     "x": 0.08,
+     "y": 0.5,
+     "scale": 0.6,
+     "at": 42.663
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.16,
+    "panX": -0.03
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.44,
+     "y": 0.6,
+     "action": "snooze",
+     "mood": "sleeping",
+     "hairLong": 0.75
+    }
+   ],
+   "text": [
+    {
+     "text": "just 5 more minutes...",
+     "at": 44.163,
+     "style": "speech",
+     "x": 0.3,
+     "y": 0.25
+    }
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 44.163,
+     "volume": 0.5
+    },
+    {
+     "name": "snore",
+     "at": 45.363,
+     "volume": 0.25
+    }
+   ],
+   "start": 44.163,
+   "note": "\"Just five more minutes.\"",
+   "end": 46.126
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    },
+    {
+     "type": "alarm",
+     "x": 0.08,
+     "y": 0.5,
+     "scale": 0.6,
+     "at": 46.126
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.44,
+     "y": 0.6,
+     "action": "lie",
+     "mood": "sleeping",
+     "hairLong": 1,
+     "nest": true
+    }
+   ],
+   "text": [
+    {
+     "text": "BEEP BEEP BEEP",
+     "at": 46.126,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.2,
+     "color": "#ff4d4d"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "alarm",
+     "at": 46.126,
+     "volume": 0.35
+    }
+   ],
+   "start": 46.126,
+   "note": "Beep. Beep. Beep.",
+   "end": 49.167
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.44,
+     "y": 0.6,
+     "action": "lie",
+     "mood": "sleepy",
+     "hairLong": 1,
+     "nest": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 49.167,
+     "volume": 0.3
+    }
+   ],
+   "start": 49.167,
+   "note": "This time, there's a breeze.",
+   "end": 50.898
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72,
+     "at": 50.898
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.3,
+    "zoomTo": 1.4,
+    "panX": 0.2,
+    "panY": -0.12
+   },
+   "start": 50.898,
+   "note": "Green vines have pushed through the window.",
+   "end": 53.324
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.08
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.44,
+     "y": 0.6,
+     "action": "lie",
+     "mood": "sleepy",
+     "hairLong": 1,
+     "nest": true
+    }
+   ],
+   "start": 53.324,
+   "note": "They're curling across the wall like they own the place.",
+   "end": 56.25
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "sleepy",
+     "hairLong": 1
+    }
+   ],
+   "props": [
+    {
+     "type": "question",
+     "x": 0.75,
+     "y": 0.45
+    }
+   ],
+   "sfx": [
+    {
+     "name": "chirp",
+     "at": 56.85,
+     "volume": 0.4
+    }
+   ],
+   "start": 56.25,
+   "note": "And something on your head is moving.",
+   "end": 58.479
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "shocked",
+     "hairLong": 1,
+     "nest": true
+    }
+   ],
+   "effects": [
+    "flash"
+   ],
+   "text": [
+    {
+     "text": "A BIRD NEST",
+     "at": 60.162,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.16
+    }
+   ],
+   "sfx": [
+    {
+     "name": "chirp",
+     "at": 58.479,
+     "volume": 0.45
+    },
+    {
+     "name": "pop",
+     "at": 60.162,
+     "volume": 0.3
+    }
+   ],
+   "start": 58.479,
+   "note": "A small blue bird has built a nest in your hair.",
+   "end": 61.637
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.3,
+    "zoomTo": 1.35,
+    "panY": -0.06
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "mood": "neutral",
+     "hairLong": 1,
+     "nest": true
+    }
+   ],
+   "start": 61.637,
+   "note": "It looks very comfortable.",
+   "end": 63.262
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.3,
+    "zoomTo": 1.38,
+    "panY": -0.06
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "mood": "sad",
+     "hairLong": 1,
+     "nest": true
+    }
+   ],
+   "text": [
+    {
+     "text": "furniture",
+     "at": 64.447,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.14
+    }
+   ],
+   "sfx": [
+    {
+     "name": "chirp",
+     "at": 64.447,
+     "volume": 0.35
+    }
+   ],
+   "start": 63.262,
+   "note": "It looks at you like you're the furniture.",
+   "end": 65.515
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.44,
+     "y": 0.6,
+     "action": "lie",
+     "mood": "happy",
+     "hairLong": 1,
+     "nest": true
+    }
+   ],
+   "text": [
+    {
+     "text": "so cozy",
+     "at": 66.27,
+     "style": "speech",
+     "x": 0.25,
+     "y": 0.35
+    }
+   ],
+   "start": 65.515,
+   "note": "Honestly?",
+   "end": 67.709
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    },
+    {
+     "type": "alarm",
+     "x": 0.08,
+     "y": 0.5,
+     "scale": 0.6,
+     "at": 66.209
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.16,
+    "panX": -0.03
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.44,
+     "y": 0.6,
+     "action": "snooze",
+     "mood": "sleeping",
+     "hairLong": 1,
+     "nest": true
+    }
+   ],
+   "text": [
+    {
+     "text": "just 5 more minutes...",
+     "at": 67.709,
+     "style": "speech",
+     "x": 0.3,
+     "y": 0.25
+    }
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 67.709,
+     "volume": 0.5
+    },
+    {
+     "name": "snore",
+     "at": 68.909,
+     "volume": 0.25
+    }
+   ],
+   "start": 67.709,
+   "note": "\"Just five more minutes.\"",
+   "end": 69.474
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    },
+    {
+     "type": "alarm",
+     "x": 0.08,
+     "y": 0.5,
+     "scale": 0.6,
+     "at": 69.474
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.44,
+     "y": 0.6,
+     "action": "lie",
+     "mood": "sleeping",
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "text": [
+    {
+     "text": "BEEP BEEP BEEP",
+     "at": 69.474,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.2,
+     "color": "#ff4d4d"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "alarm",
+     "at": 69.474,
+     "volume": 0.35
+    }
+   ],
+   "start": 69.474,
+   "note": "Beep. Beep. Beep.",
+   "end": 71.413
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.55,
+     "mood": "shocked",
+     "action": "shake",
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 73.096,
+     "volume": 0.35
+    }
+   ],
+   "start": 71.413,
+   "note": "You sit up, and something pulls on your chin.",
+   "end": 73.921
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "shocked",
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "effects": [
+    "shake"
+   ],
+   "text": [
+    {
+     "text": "BEARD",
+     "at": 74.35,
+     "style": "big",
+     "x": 0.78,
+     "y": 0.35
+    }
+   ],
+   "sfx": [
+    {
+     "name": "boom",
+     "at": 74.35,
+     "volume": 0.35
+    }
+   ],
+   "start": 73.921,
+   "note": "It's your beard.",
+   "end": 75.175
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.25,
+    "zoomTo": 1.0,
+    "panY": 0.04
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.55,
+     "mood": "scared",
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "text": [
+    {
+     "text": "all the way to the floor",
+     "at": 77.976,
+     "style": "speech",
+     "x": 0.55,
+     "y": 0.2
+    }
+   ],
+   "start": 75.175,
+   "note": "It goes down your chest, over the blanket, and all the way to the floor.",
+   "end": 79.725
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.55,
+     "mood": "thinking",
+     "facing": 1,
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "riser",
+     "at": 79.725,
+     "volume": 0.25
+    }
+   ],
+   "start": 79.725,
+   "note": "Outside, there's a strange humming sound.",
+   "end": 82.384
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.7,
+     "mood": "neutral",
+     "facing": 1,
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "start": 82.384,
+   "note": "You look out the window.",
+   "end": 83.684
+  },
+  {
+   "setting": "future-city",
+   "props": [
+    {
+     "type": "flying-car",
+     "x": -0.05,
+     "y": 0.55,
+     "scale": 1.2,
+     "drift": 0.18
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 83.684,
+     "volume": 0.4
+    }
+   ],
+   "start": 83.684,
+   "note": "Cars are passing by.",
+   "end": 85.252
+  },
+  {
+   "setting": "future-city",
+   "camera": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.15
+   },
+   "text": [
+    {
+     "text": "not driving.",
+     "at": 85.252,
+     "style": "speech",
+     "x": 0.3,
+     "y": 0.75
+    },
+    {
+     "text": "FLYING.",
+     "at": 86.169,
+     "style": "big",
+     "x": 0.55,
+     "y": 0.42
+    }
+   ],
+   "props": [
+    {
+     "type": "flying-car",
+     "x": 1.05,
+     "y": 0.62,
+     "scale": 1.3,
+     "drift": -0.2,
+     "flip": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "honk",
+     "at": 86.169,
+     "volume": 0.4
+    }
+   ],
+   "start": 85.252,
+   "note": "Not driving.",
+   "end": 87.295
+  },
+  {
+   "setting": "future-city",
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.08,
+    "panX": 0.04
+   },
+   "sfx": [
+    {
+     "name": "chime",
+     "at": 87.295,
+     "volume": 0.3
+    }
+   ],
+   "start": 87.295,
+   "note": "Giant towers glow pink and blue where the old houses used to be.",
+   "end": 91.498
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "shocked",
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "start": 91.498,
+   "note": "You blink twice.",
+   "end": 92.903
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "alarm",
+     "x": 0.3,
+     "y": 0.7,
+     "scale": 1.1,
+     "at": 0
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.1
+   },
+   "text": [
+    {
+     "text": "SNOOZE?",
+     "at": 93.503,
+     "style": "title",
+     "x": 0.68,
+     "y": 0.4
+    }
+   ],
+   "start": 92.903,
+   "note": "You look at the snooze button.",
+   "end": 94.54
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    },
+    {
+     "type": "question",
+     "x": 0.68,
+     "y": 0.4,
+     "at": 96.061
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.2,
+    "zoomTo": 1.35
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "mood": "thinking",
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "start": 94.54,
+   "note": "You think about it.",
+   "end": 97.849
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    },
+    {
+     "type": "door",
+     "x": 0.86,
+     "y": 0.78,
+     "scale": 1.0
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06,
+    "panX": 0.04
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.45,
+     "mood": "scared",
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "text": [
+    {
+     "text": "KNOCK KNOCK KNOCK",
+     "at": 97.849,
+     "style": "title",
+     "x": 0.68,
+     "y": 0.18
+    }
+   ],
+   "sfx": [
+    {
+     "name": "knock",
+     "at": 97.849,
+     "volume": 0.6
+    }
+   ],
+   "start": 97.849,
+   "note": "Knock. Knock. Knock.",
+   "end": 100.055
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    },
+    {
+     "type": "door",
+     "x": 0.86,
+     "y": 0.78
+    }
+   ],
+   "effects": [
+    "dusty",
+    "dim"
+   ],
+   "camera": {
+    "zoomFrom": 1.15,
+    "zoomTo": 1.25,
+    "panX": 0.15
+   },
+   "characters": [
+    {
+     "id": "robot",
+     "x": 0.86,
+     "dim": true,
+     "facing": -1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 100.055,
+     "volume": 0.5
+    }
+   ],
+   "start": 100.055,
+   "note": "Your bedroom door creaks open.",
+   "end": 102.144
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    },
+    {
+     "type": "door",
+     "x": 0.9,
+     "y": 0.78
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "characters": [
+    {
+     "id": "robot",
+     "x": 0.9,
+     "toX": 0.72,
+     "action": "walk",
+     "facing": -1
+    },
+    {
+     "id": "you",
+     "x": 0.38,
+     "mood": "shocked",
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "robot",
+     "at": 102.144,
+     "volume": 0.4
+    }
+   ],
+   "start": 102.144,
+   "note": "A shiny robot rolls into the room.",
+   "end": 104.362
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "robot",
+     "x": 0.5,
+     "y": 1.02,
+     "scale": 1.8,
+     "facing": -1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "robot",
+     "at": 104.762,
+     "volume": 0.35
+    }
+   ],
+   "start": 104.362,
+   "note": "Its eyes glow blue.",
+   "end": 106.312
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    },
+    {
+     "type": "door",
+     "x": 0.9,
+     "y": 0.78
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "characters": [
+    {
+     "id": "robot",
+     "x": 0.72,
+     "facing": -1,
+     "mood": "happy"
+    },
+    {
+     "id": "you",
+     "x": 0.38,
+     "mood": "neutral",
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "text": [
+    {
+     "text": "Good morning.",
+     "at": 106.312,
+     "style": "speech",
+     "x": 0.72,
+     "y": 0.2
+    }
+   ],
+   "start": 106.312,
+   "note": "\"Good morning,\" it says.",
+   "end": 108.031
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    },
+    {
+     "type": "door",
+     "x": 0.9,
+     "y": 0.78
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.05,
+    "zoomTo": 1.12
+   },
+   "characters": [
+    {
+     "id": "robot",
+     "x": 0.72,
+     "facing": -1
+    },
+    {
+     "id": "you",
+     "x": 0.38,
+     "mood": "shocked",
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "text": [
+    {
+     "text": "You slept 100 years.",
+     "at": 108.031,
+     "style": "speech",
+     "x": 0.7,
+     "y": 0.2
+    }
+   ],
+   "start": 108.031,
+   "note": "\"You have been asleep for one hundred years.\"",
+   "end": 111.084
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "100 YEARS",
+     "at": 111.084,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.45,
+     "color": "#ffcf4a"
+    }
+   ],
+   "effects": [
+    "flash",
+    "shake"
+   ],
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 111.084,
+     "volume": 0.45
+    }
+   ],
+   "start": 111.084,
+   "note": "One hundred years.",
+   "end": 112.396
+  },
+  {
+   "setting": "street",
+   "time": "dusk",
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "effects": [
+    "dim"
+   ],
+   "start": 112.396,
+   "note": "Every street you knew.",
+   "end": 113.94
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "phone",
+     "x": 0.5,
+     "y": 0.7,
+     "scale": 1.5,
+     "glow": true
+    }
+   ],
+   "effects": [
+    "dim"
+   ],
+   "start": 113.94,
+   "note": "Every song on your phone.",
+   "end": 115.543
+  },
+  {
+   "setting": "street",
+   "time": "dusk",
+   "characters": [
+    {
+     "id": "mom",
+     "x": 0.35,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "id": "friend",
+     "x": 0.6,
+     "mood": "happy",
+     "action": "wave"
+    }
+   ],
+   "text": [
+    {
+     "text": "see you tomorrow",
+     "at": 116.738,
+     "style": "speech",
+     "x": 0.48,
+     "y": 0.2
+    }
+   ],
+   "start": 115.543,
+   "note": "Every person who said \"see you tomorrow.\"",
+   "end": 118.248
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "GONE.",
+     "at": 118.248,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.45
+    }
+   ],
+   "sfx": [
+    {
+     "name": "boom",
+     "at": 118.248,
+     "volume": 0.35
+    }
+   ],
+   "start": 118.248,
+   "note": "Gone.",
+   "end": 119.757
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.3,
+    "zoomTo": 1.38
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "mood": "sad",
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "start": 119.757,
+   "note": "You take a deep breath.",
+   "end": 121.301
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.38,
+    "zoomTo": 1.5
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "mood": "thinking",
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 122.101,
+     "volume": 0.5
+    }
+   ],
+   "start": 121.301,
+   "note": "There is only one question that matters now.",
+   "end": 123.96
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "alarm",
+     "x": 0.5,
+     "y": 0.72,
+     "scale": 1.4,
+     "at": 123.96
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh",
+     "at": 123.96,
+     "volume": 0.3
+    }
+   ],
+   "start": 123.96,
+   "note": "You grab the alarm clock.",
+   "end": 125.538
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "alarm",
+     "x": 0.3,
+     "y": 0.72,
+     "scale": 1.1,
+     "at": 123.96
+    }
+   ],
+   "text": [
+    {
+     "text": "8:05 AM",
+     "at": 125.968,
+     "style": "big",
+     "x": 0.66,
+     "y": 0.42,
+     "color": "#ff4d4d"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 125.968
+    }
+   ],
+   "start": 125.538,
+   "note": "It says eight oh five.",
+   "end": 127.199
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "scared",
+     "action": "shake",
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "effects": [
+    "red",
+    "shake"
+   ],
+   "text": [
+    {
+     "text": "LATE!",
+     "at": 127.5,
+     "style": "big",
+     "x": 0.8,
+     "y": 0.35,
+     "color": "#ff4d4d"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "error",
+     "at": 127.5,
+     "volume": 0.4
+    }
+   ],
+   "start": 127.199,
+   "note": "You are late for work.",
+   "end": 128.708
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    },
+    {
+     "type": "door",
+     "x": 0.9,
+     "y": 0.78
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "characters": [
+    {
+     "id": "robot",
+     "x": 0.72,
+     "facing": -1,
+     "mood": "neutral",
+     "action": "turn"
+    },
+    {
+     "id": "you",
+     "x": 0.38,
+     "mood": "scared",
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "robot",
+     "at": 128.708,
+     "volume": 0.3
+    }
+   ],
+   "start": 128.708,
+   "note": "The robot tilts its head.",
+   "end": 130.333
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    },
+    {
+     "type": "door",
+     "x": 0.9,
+     "y": 0.78
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.2,
+    "zoomTo": 1.3
+   },
+   "characters": [
+    {
+     "id": "robot",
+     "x": 0.72,
+     "facing": -1,
+     "mood": "neutral",
+     "action": "turn"
+    },
+    {
+     "id": "you",
+     "x": 0.38,
+     "mood": "scared",
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "click",
+     "at": 130.833
+    }
+   ],
+   "start": 130.333,
+   "note": "It checks a little screen on its arm.",
+   "end": 132.528
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    },
+    {
+     "type": "door",
+     "x": 0.9,
+     "y": 0.78
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "characters": [
+    {
+     "id": "robot",
+     "x": 0.72,
+     "facing": -1,
+     "mood": "neutral"
+    },
+    {
+     "id": "you",
+     "x": 0.38,
+     "mood": "sad",
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "text": [
+    {
+     "text": "Correct.",
+     "at": 132.528,
+     "style": "speech",
+     "x": 0.72,
+     "y": 0.2
+    }
+   ],
+   "start": 132.528,
+   "note": "\"Correct,\" it says.",
+   "end": 134.118
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    },
+    {
+     "type": "door",
+     "x": 0.9,
+     "y": 0.78
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.05,
+    "zoomTo": 1.12
+   },
+   "characters": [
+    {
+     "id": "robot",
+     "x": 0.72,
+     "facing": -1,
+     "mood": "neutral"
+    },
+    {
+     "id": "you",
+     "x": 0.38,
+     "mood": "sad",
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "text": [
+    {
+     "text": "Late 100 years ago.",
+     "at": 134.118,
+     "style": "speech",
+     "x": 0.7,
+     "y": 0.18
+    },
+    {
+     "text": "Late today.",
+     "at": 136.057,
+     "style": "speech",
+     "x": 0.7,
+     "y": 0.3
+    }
+   ],
+   "start": 134.118,
+   "note": "\"You were late one hundred years ago.",
+   "end": 137.74
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    },
+    {
+     "type": "door",
+     "x": 0.9,
+     "y": 0.78
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "characters": [
+    {
+     "id": "robot",
+     "x": 0.72,
+     "facing": -1,
+     "mood": "neutral"
+    },
+    {
+     "id": "you",
+     "x": 0.38,
+     "mood": "thinking",
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "text": [
+    {
+     "text": "Wait... how do you know?",
+     "at": 137.74,
+     "style": "speech",
+     "x": 0.36,
+     "y": 0.18
+    }
+   ],
+   "start": 137.74,
+   "note": "\"Wait,\" you say.",
+   "end": 140.876
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    },
+    {
+     "type": "door",
+     "x": 0.9,
+     "y": 0.78
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.25,
+    "zoomTo": 1.4
+   },
+   "characters": [
+    {
+     "id": "robot",
+     "x": 0.72,
+     "facing": -1,
+     "mood": "neutral"
+    },
+    {
+     "id": "you",
+     "x": 0.38,
+     "mood": "scared",
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh",
+     "at": 141.67600000000002,
+     "volume": 0.3
+    }
+   ],
+   "start": 140.876,
+   "note": "The robot straightens its tiny red tie.",
+   "end": 143.778
+  },
+  {
+   "setting": "office",
+   "time": "night",
+   "characters": [
+    {
+     "id": "robot",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.6,
+     "mood": "happy",
+     "facing": -1
+    }
+   ],
+   "text": [
+    {
+     "text": "YOUR NEW BOSS",
+     "at": 144.558,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.16
+    }
+   ],
+   "effects": [
+    "flash"
+   ],
+   "sfx": [
+    {
+     "name": "boom",
+     "at": 144.858,
+     "volume": 0.45
+    },
+    {
+     "name": "sting",
+     "at": 144.858,
+     "volume": 0.3
+    }
+   ],
+   "start": 143.778,
+   "note": "\"Because I am your new boss.\"",
+   "end": 145.914
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    },
+    {
+     "type": "door",
+     "x": 0.9,
+     "y": 0.78
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.0
+   },
+   "characters": [
+    {
+     "id": "robot",
+     "x": 0.72,
+     "facing": -1,
+     "mood": "neutral"
+    },
+    {
+     "id": "you",
+     "x": 0.38,
+     "mood": "shocked",
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "start": 145.914,
+   "note": "Silence.",
+   "end": 147.099
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.4,
+    "zoomTo": 1.5,
+    "panY": -0.08
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "mood": "neutral",
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "chirp",
+     "at": 147.099,
+     "volume": 0.45
+    }
+   ],
+   "start": 147.099,
+   "note": "The bird chirps.",
+   "end": 148.248
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.3,
+    "zoomTo": 1.4,
+    "panX": 0.2,
+    "panY": -0.12
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "at": 148.248,
+     "volume": 0.25
+    }
+   ],
+   "start": 148.248,
+   "note": "The vines rustle.",
+   "end": 149.897
+  },
+  {
+   "setting": "future-city",
+   "props": [
+    {
+     "type": "flying-car",
+     "x": 1.1,
+     "y": 0.5,
+     "scale": 1.2,
+     "drift": -0.25,
+     "flip": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "honk",
+     "at": 151.742,
+     "volume": 0.45
+    }
+   ],
+   "start": 149.897,
+   "note": "Somewhere outside, a flying car honks.",
+   "end": 152.88
+  },
+  {
+   "setting": "bedroom",
+   "props": [
+    {
+     "type": "web",
+     "x": 0.0,
+     "y": 0.06
+    },
+    {
+     "type": "vines",
+     "x": 0.605,
+     "y": 0.155,
+     "scale": 0.72
+    },
+    {
+     "type": "alarm",
+     "x": 0.08,
+     "y": 0.5,
+     "scale": 0.6,
+     "at": 0
+    }
+   ],
+   "effects": [
+    "dusty"
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.12
+   },
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.44,
+     "y": 0.6,
+     "action": "lie",
+     "mood": "sleeping",
+     "hairLong": 1,
+     "nest": true,
+     "beard": 1
+    }
+   ],
+   "text": [
+    {
+     "text": "just 5 more minutes...",
+     "at": 156.921,
+     "style": "speech",
+     "x": 0.3,
+     "y": 0.25
+    }
+   ],
+   "sfx": [
+    {
+     "name": "snore",
+     "at": 158.615,
+     "volume": 0.3
+    }
+   ],
+   "start": 152.88,
+   "note": "You slowly lie back down, pull the blanket over your head, and whisper: \"Just five more minutes.\"",
+   "end": 158.753
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "THE END?",
+     "at": 158.853,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.45
+    }
+   ],
+   "sfx": [
+    {
+     "name": "alarm",
+     "at": 159.653,
+     "volume": 0.3
+    }
+   ],
+   "start": 158.753,
+   "note": "End card",
+   "end": 161.65
+  }
+ ]
+}

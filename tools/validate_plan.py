@@ -11,13 +11,13 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SETTINGS = {"kitchen", "bedroom", "livingroom", "street", "office", "classroom", "sky", "space", "void", "forest"}
+SETTINGS = {"kitchen", "bedroom", "livingroom", "street", "office", "classroom", "sky", "space", "void", "forest", "future-city"}
 PROPS = {"lamp", "tv", "phone", "clock", "dog", "cat", "heart", "question", "exclamation", "money", "door", "bed",
-         "tree", "car", "globe", "lightbulb", "skull", "calendar", "arrow-up", "arrow-down", "x-mark", "check"}
-MOODS = {"neutral", "happy", "sad", "scared", "shocked", "angry", "thinking", "sleeping"}
-ACTIONS = {"idle", "walk", "jump", "shake", "wave", "fall", "turn", "lie"}
+         "tree", "car", "globe", "lightbulb", "skull", "calendar", "arrow-up", "arrow-down", "x-mark", "check", "alarm", "web", "vines", "flying-car", "bird"}
+MOODS = {"neutral", "happy", "sad", "scared", "shocked", "angry", "thinking", "sleeping", "sleepy"}
+ACTIONS = {"idle", "walk", "jump", "shake", "wave", "fall", "turn", "lie", "reach", "snooze"}
 TEXT_STYLES = {"speech", "title", "big", "label", "counter"}
-EFFECTS = {"shake", "flash", "dim", "red", "blur-in"}
+EFFECTS = {"shake", "flash", "dim", "red", "blur-in", "dusty", "timelapse"}
 
 
 def main():

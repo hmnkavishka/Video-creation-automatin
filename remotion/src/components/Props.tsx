@@ -4,8 +4,80 @@ import { PropSpec } from "../types";
 import { H, palette as P, W } from "../style";
 
 // Simple flat icons, each drawn around (0,0) at roughly 160px tall.
-const Icon: React.FC<{ type: PropSpec["type"]; t: number }> = ({ type, t }) => {
+const Icon: React.FC<{ type: PropSpec["type"]; t: number; spin?: number }> = ({ type, t, spin = 1 }) => {
   switch (type) {
+    case "alarm": {
+      const ring = t < 60 ? Math.sin(t * 2.2) * 9 : 0; // rings for ~2 s after it appears
+      return (
+        <g transform={`rotate(${ring} 0 -80)`}>
+          <circle cx={-48} cy={-150} r={26} fill="#d9d9d9" />
+          <circle cx={48} cy={-150} r={26} fill="#d9d9d9" />
+          <rect x={-6} y={-178} width={12} height={20} fill="#9a9a9a" />
+          <path d="M -50 -20 L -70 8 M 50 -20 L 70 8" stroke="#2a2f3d" strokeWidth={10} strokeLinecap="round" />
+          <circle cx={0} cy={-80} r={78} fill="#e0473f" />
+          <circle cx={0} cy={-80} r={60} fill={P.paper} />
+          <path d={`M 0 -80 L ${Math.cos(t / 10 * spin) * 42} ${-80 + Math.sin(t / 10 * spin) * 42}`} stroke={P.ink} strokeWidth={6} strokeLinecap="round" />
+          <path d={`M 0 -80 L ${Math.cos(t / 120 * spin - 1.2) * 28} ${-80 + Math.sin(t / 120 * spin - 1.2) * 28}`} stroke={P.ink} strokeWidth={8} strokeLinecap="round" />
+          {t < 60 && (
+            <g stroke={P.accent} strokeWidth={7} strokeLinecap="round" opacity={0.5 + 0.5 * Math.sin(t)}>
+              <path d="M -110 -170 l -30 -20 M -118 -120 l -36 0 M 110 -170 l 30 -20 M 118 -120 l 36 0" />
+            </g>
+          )}
+        </g>
+      );
+    }
+    case "web":
+      return (
+        <g stroke="#e8ecf4" strokeWidth={3} fill="none" opacity={0.75}>
+          <path d="M 0 0 L 260 0 M 0 0 L 0 260 M 0 0 L 230 120 M 0 0 L 120 230 M 0 0 L 190 190" />
+          {[60, 120, 180, 240].map((r) => (
+            <path key={r} d={`M ${r} 0 Q ${r * 0.85} ${r * 0.25} ${r * 0.9 * 0.87} ${r * 0.9 * 0.47} Q ${r * 0.6} ${r * 0.55} ${r * 0.7} ${r * 0.7} Q ${r * 0.55} ${r * 0.6} ${r * 0.47} ${r * 0.87 * 0.9} Q ${r * 0.25} ${r * 0.85} 0 ${r}`} />
+          ))}
+          <line x1={150} y1={150} x2={150} y2={150 + 30 + Math.sin(t / 15) * 8} />
+          <circle cx={150} cy={186 + Math.sin(t / 15) * 8} r={10} fill="#1a1d26" stroke="none" />
+        </g>
+      );
+    case "vines": {
+      // grows over ~2 s; drawn around a 600x400 box (top-left at 0,0)
+      const g = Math.min(1, t / 60);
+      const len = 1400;
+      return (
+        <g>
+          {["M -40 420 C 80 300 40 180 160 120 S 360 20 460 90 S 600 160 660 40",
+            "M 600 430 C 520 320 600 240 520 170 S 380 160 330 60",
+            "M -20 60 C 80 100 120 40 220 70 S 300 200 250 300"].map((d, i) => (
+            <path key={i} d={d} stroke="#3f8f4e" strokeWidth={16} fill="none" strokeLinecap="round" strokeDasharray={len} strokeDashoffset={len * (1 - g)} />
+          ))}
+          {[[40, 300], [150, 125], [260, 60], [420, 75], [590, 130], [560, 320], [470, 165], [350, 80], [120, 75], [230, 180], [255, 290]].map(([x, y], i) =>
+            g > (i + 1) / 13 ? (
+              <ellipse key={i} cx={x} cy={y} rx={28} ry={14} fill={i % 2 ? "#5cbf6a" : "#4ea85c"} transform={`rotate(${(i * 47) % 180} ${x} ${y})`} />
+            ) : null,
+          )}
+        </g>
+      );
+    }
+    case "flying-car":
+      return (
+        <g transform={`translate(0 ${Math.sin(t / 9) * 8})`}>
+          <ellipse cx={0} cy={10} rx={130} ry={18} fill="#7fe8ff" opacity={0.35} />
+          <path d="M -150 -20 Q -150 -60 -90 -64 L 80 -64 Q 150 -60 160 -20 Q 160 0 140 0 L -130 0 Q -150 0 -150 -20 Z" fill="#e0473f" />
+          <path d="M -70 -64 Q -50 -110 10 -110 Q 70 -110 90 -64 Z" fill="#9fdcff" opacity={0.9} />
+          <rect x={-120} y={-8} width={40} height={14} rx={6} fill="#7fe8ff" />
+          <rect x={80} y={-8} width={40} height={14} rx={6} fill="#7fe8ff" />
+          <circle cx={150} cy={-30} r={8} fill={P.bulb} />
+        </g>
+      );
+    case "bird":
+      return (
+        <g transform={`translate(0 ${Math.abs(Math.sin(t / 7)) * -10})`}>
+          <ellipse cx={0} cy={-30} rx={34} ry={26} fill="#5b8fd6" />
+          <circle cx={26} cy={-54} r={19} fill="#5b8fd6" />
+          <path d="M 43 -56 l 20 5 l -20 6 Z" fill="#f0a030" />
+          <circle cx={31} cy={-58} r={4} fill="#111" />
+          <path d="M -28 -34 l -24 -14 l 6 22 Z" fill="#3f6fb4" />
+          <path d="M -6 -6 l 0 10 M 8 -6 l 0 10" stroke="#f0a030" strokeWidth={4} />
+        </g>
+      );
     case "lamp":
       return (
         <g>
@@ -34,8 +106,8 @@ const Icon: React.FC<{ type: PropSpec["type"]; t: number }> = ({ type, t }) => {
       return (
         <g>
           <circle cx={0} cy={-80} r={80} fill={P.paper} />
-          <path d={`M 0 -80 L ${Math.cos(t / 10) * 55} ${-80 + Math.sin(t / 10) * 55}`} stroke={P.ink} strokeWidth={8} strokeLinecap="round" />
-          <path d={`M 0 -80 L ${Math.cos(t / 120) * 35} ${-80 + Math.sin(t / 120) * 35}`} stroke={P.ink} strokeWidth={10} strokeLinecap="round" />
+          <path d={`M 0 -80 L ${Math.cos((t / 10) * spin) * 55} ${-80 + Math.sin((t / 10) * spin) * 55}`} stroke={P.ink} strokeWidth={8} strokeLinecap="round" />
+          <path d={`M 0 -80 L ${Math.cos((t / 120) * spin) * 35} ${-80 + Math.sin((t / 120) * spin) * 35}`} stroke={P.ink} strokeWidth={10} strokeLinecap="round" />
         </g>
       );
     case "dog":
@@ -156,10 +228,11 @@ export const PropItem: React.FC<{ spec: PropSpec; appearFrame: number }> = ({ sp
   if (local < 0) return null;
   const s = spring({ frame: local, fps, config: { damping: 12, stiffness: 180 } });
   const scale = (spec.scale ?? 1) * s;
+  const dx = (spec.drift ?? 0) * W * (local / fps);
   return (
-    <g transform={`translate(${spec.x * W} ${spec.y * H}) scale(${scale})`}>
+    <g transform={`translate(${spec.x * W + dx} ${spec.y * H}) scale(${scale * (spec.flip ? -1 : 1)} ${scale})`}>
       {spec.glow && <circle cx={0} cy={-100} r={150} fill={P.lampAmber} opacity={0.18} />}
-      <Icon type={spec.type} t={local} />
+      <Icon type={spec.type} t={local} spin={spec.spin} />
     </g>
   );
 };

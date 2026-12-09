@@ -46,7 +46,12 @@ export type PropType =
   | "web"
   | "vines"
   | "flying-car"
-  | "bird";
+  | "bird"
+  | "chips"
+  | "chips-open"
+  | "jar"
+  | "salsa"
+  | "icecream";
 
 export type CharacterSpec = {
   id: string; // must match a key in castColors (or be any string -> default colors)

@@ -1,0 +1,14 @@
+[
+  { "setting": "kitchen", "time": "night", "text": "*3 AM*\nCHIP\nMISSION", "textPos": "left",
+    "props": [ { "type": "lamp", "x": 0.6, "y": 0.62 } ],
+    "frontProps": [ { "type": "chips", "x": 0.585, "y": 1.0, "scale": 2.0 } ],
+    "characters": [ { "id": "you", "x": 0.79, "y": 1.27, "scale": 2.75, "mood": "scared", "facing": -1 } ] },
+  { "setting": "kitchen", "time": "night", "text": "DON'T\n*CRINKLE*", "textPos": "left",
+    "props": [ { "type": "lamp", "x": 0.6, "y": 0.62 }, { "type": "dog", "x": 0.62, "y": 0.8 } ],
+    "frontProps": [ { "type": "chips", "x": 0.6, "y": 1.02, "scale": 1.9 } ],
+    "characters": [ { "id": "you", "x": 0.8, "y": 1.27, "scale": 2.75, "mood": "shocked", "facing": -1 } ] },
+  { "setting": "kitchen", "time": "night", "text": "90%\n*AIR*", "textPos": "left", "accent": "#ffcf4a",
+    "props": [ { "type": "lamp", "x": 0.6, "y": 0.62 } ],
+    "frontProps": [ { "type": "chips-open", "x": 0.59, "y": 1.0, "scale": 2.0 } ],
+    "characters": [ { "id": "you", "x": 0.79, "y": 1.27, "scale": 2.75, "mood": "sad", "facing": -1 } ] }
+]

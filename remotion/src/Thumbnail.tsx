@@ -129,7 +129,7 @@ export const Thumbnail: React.FC<ThumbSpec> = (spec) => {
         }}
       >
         {spec.burst !== false && (
-          <div style={{ position: "absolute", top: -fontSize * 0.62, [pos]: -fontSize * 0.9 }}>
+          <div style={{ position: "absolute", top: -Math.min(fontSize * 0.62, 95), [pos]: -Math.min(fontSize * 0.9, 75) }}>
             <Burst mirror={pos === "right"} />
           </div>
         )}

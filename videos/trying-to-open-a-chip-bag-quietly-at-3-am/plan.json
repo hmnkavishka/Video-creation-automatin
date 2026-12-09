@@ -1,0 +1,3121 @@
+{
+ "title": "Trying to Open a Chip Bag Quietly at 3 AM",
+ "duration": 171.21,
+ "audio": "",
+ "captions": true,
+ "music": {
+  "src": "sfx/ambient.mp3",
+  "volume": 0.07
+ },
+ "scenes": [
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "clock",
+     "x": 0.3,
+     "y": 0.72,
+     "scale": 1.3
+    }
+   ],
+   "text": [
+    {
+     "text": "3:07 AM",
+     "at": 0.3,
+     "style": "big",
+     "x": 0.66,
+     "y": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.3,
+     "volume": 0.5
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 0.0,
+   "note": "It's three oh seven a.m.",
+   "end": 1.939
+  },
+  {
+   "setting": "livingroom",
+   "time": "night",
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06,
+    "panX": 0.02
+   },
+   "effects": [
+    "dim"
+   ],
+   "start": 1.939,
+   "note": "The house is completely silent.",
+   "end": 4.122
+  },
+  {
+   "setting": "bedroom",
+   "time": "night",
+   "characters": [
+    {
+     "id": "mom",
+     "x": 0.44,
+     "y": 0.6,
+     "action": "lie",
+     "mood": "sleeping"
+    }
+   ],
+   "text": [
+    {
+     "text": "zzz",
+     "at": 4.522,
+     "style": "speech",
+     "x": 0.22,
+     "y": 0.38
+    }
+   ],
+   "sfx": [
+    {
+     "name": "snore",
+     "at": 4.122,
+     "volume": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 4.122,
+   "note": "Everyone is asleep.",
+   "end": 5.433
+  },
+  {
+   "setting": "bedroom",
+   "time": "night",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.44,
+     "y": 0.6,
+     "action": "lie",
+     "mood": "sleepy"
+    }
+   ],
+   "props": [
+    {
+     "type": "lamp",
+     "x": 0.6,
+     "y": 0.66
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.16
+   },
+   "start": 5.433,
+   "note": "Everyone except you.",
+   "end": 6.838
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "sad"
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.08
+   },
+   "start": 6.838,
+   "note": "And your stomach.",
+   "end": 8.092
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "shocked",
+     "action": "shake"
+    }
+   ],
+   "text": [
+    {
+     "text": "GRRRR",
+     "at": 8.092,
+     "style": "title",
+     "x": 0.78,
+     "y": 0.35
+    }
+   ],
+   "effects": [
+    "shake"
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 8.092,
+     "volume": 0.6
+    },
+    {
+     "name": "boom",
+     "at": 8.092,
+     "volume": 0.35
+    }
+   ],
+   "start": 8.092,
+   "note": "It growls.",
+   "end": 9.659
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "LOUDLY.",
+     "at": 9.659,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.45,
+     "color": "#ffcf4a"
+    }
+   ],
+   "effects": [
+    "flash"
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 9.659,
+     "volume": 0.7
+    }
+   ],
+   "start": 9.659,
+   "note": "Loudly.",
+   "end": 10.344
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "scared"
+    }
+   ],
+   "text": [
+    {
+     "text": "a tiny angry bear",
+     "at": 10.635,
+     "style": "speech",
+     "x": 0.5,
+     "y": 0.18
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.05,
+    "zoomTo": 1.12
+   },
+   "start": 10.344,
+   "note": "Like a tiny angry bear.",
+   "end": 12.109
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.32,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    {
+     "type": "question",
+     "x": 0.7,
+     "y": 0.5,
+     "at": 12.909
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 12.909,
+     "volume": 0.3
+    }
+   ],
+   "start": 12.109,
+   "note": "And you know exactly what it wants.",
+   "end": 14.35
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "chips",
+     "x": 0.5,
+     "y": 0.72,
+     "scale": 2.2,
+     "glow": true
+    }
+   ],
+   "text": [
+    {
+     "text": "1 BAG OF CHIPS",
+     "at": 15.302,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.16
+    }
+   ],
+   "sfx": [
+    {
+     "name": "chime",
+     "at": 15.302,
+     "volume": 0.35
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.08
+   },
+   "start": 14.35,
+   "note": "There is one bag of chips in the kitchen.",
+   "end": 16.742
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "chips",
+     "x": 0.3,
+     "y": 0.6,
+     "scale": 0.8
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.4,
+    "zoomTo": 1.5,
+    "panX": -0.1,
+    "panY": -0.08
+   },
+   "text": [
+    {
+     "text": "top shelf",
+     "at": 16.742,
+     "style": "label",
+     "x": 0.3,
+     "y": 0.2
+    }
+   ],
+   "start": 16.742,
+   "note": "Top shelf.",
+   "end": 17.775
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "chips",
+     "x": 0.3,
+     "y": 0.6,
+     "scale": 0.8
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.5,
+    "zoomTo": 1.6,
+    "panX": -0.1,
+    "panY": -0.08
+   },
+   "text": [
+    {
+     "text": "behind the cereal",
+     "at": 17.775,
+     "style": "label",
+     "x": 0.3,
+     "y": 0.2
+    }
+   ],
+   "start": 17.775,
+   "note": "Behind the cereal.",
+   "end": 19.436
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "NOT A SNACK.",
+     "at": 19.436,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.45
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 19.436,
+     "volume": 0.3
+    }
+   ],
+   "start": 19.436,
+   "note": "This is not a snack.",
+   "end": 20.794
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "angry"
+    }
+   ],
+   "text": [
+    {
+     "text": "A MISSION.",
+     "at": 21.235,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.15
+    }
+   ],
+   "effects": [
+    "flash"
+   ],
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 21.235,
+     "volume": 0.4
+    }
+   ],
+   "start": 20.794,
+   "note": "This is a mission.",
+   "end": 22.21
+  },
+  {
+   "setting": "bedroom",
+   "time": "night",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.42,
+     "toX": 0.6,
+     "action": "walk",
+     "mood": "scared"
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "at": 22.21,
+     "volume": 0.25
+    }
+   ],
+   "start": 22.21,
+   "note": "You slide out of bed.",
+   "end": 23.754
+  },
+  {
+   "setting": "bedroom",
+   "time": "night",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.6,
+     "mood": "shocked"
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.5,
+    "zoomTo": 1.6,
+    "panY": 0.18
+   },
+   "text": [
+    {
+     "text": "cold!",
+     "at": 24.741,
+     "style": "speech",
+     "x": 0.5,
+     "y": 0.45
+    }
+   ],
+   "start": 23.754,
+   "note": "Your feet touch the cold floor.",
+   "end": 26.076
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "scared"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 26.076,
+     "volume": 0.5
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.08
+   },
+   "start": 26.076,
+   "note": "You don't breathe.",
+   "end": 27.563
+  },
+  {
+   "setting": "livingroom",
+   "time": "night",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.2,
+     "toX": 0.32,
+     "action": "walk",
+     "mood": "scared"
+    }
+   ],
+   "text": [
+    {
+     "text": "step",
+     "at": 27.563,
+     "style": "speech",
+     "x": 0.26,
+     "y": 0.25
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 27.563,
+     "volume": 0.4
+    }
+   ],
+   "start": 27.563,
+   "note": "Step.",
+   "end": 28.526
+  },
+  {
+   "setting": "livingroom",
+   "time": "night",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.32,
+     "toX": 0.44,
+     "action": "walk",
+     "mood": "scared"
+    }
+   ],
+   "text": [
+    {
+     "text": "step",
+     "at": 28.526,
+     "style": "speech",
+     "x": 0.4,
+     "y": 0.25
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 28.526,
+     "volume": 0.4
+    }
+   ],
+   "start": 28.526,
+   "note": "Step.",
+   "end": 29.78
+  },
+  {
+   "setting": "livingroom",
+   "time": "night",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.44,
+     "mood": "shocked",
+     "action": "shake"
+    }
+   ],
+   "text": [
+    {
+     "text": "CREAK",
+     "at": 30.337,
+     "style": "title",
+     "x": 0.44,
+     "y": 0.18,
+     "color": "#ff4d4d"
+    }
+   ],
+   "effects": [
+    "shake"
+   ],
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 30.337,
+     "volume": 0.7
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.18
+   },
+   "start": 29.78,
+   "note": "The floor creaks.",
+   "end": 30.906
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "scared"
+    }
+   ],
+   "text": [
+    {
+     "text": "FREEZE",
+     "at": 30.906,
+     "style": "big",
+     "x": 0.8,
+     "y": 0.35
+    }
+   ],
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 30.906,
+     "volume": 0.6
+    }
+   ],
+   "start": 30.906,
+   "note": "You freeze.",
+   "end": 32.404
+  },
+  {
+   "setting": "livingroom",
+   "time": "night",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.44,
+     "mood": "scared"
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.03
+   },
+   "effects": [
+    "dim"
+   ],
+   "start": 32.404,
+   "note": "Nothing.",
+   "end": 33.356
+  },
+  {
+   "setting": "bedroom",
+   "time": "night",
+   "characters": [
+    {
+     "id": "dad",
+     "x": 0.44,
+     "y": 0.6,
+     "action": "lie",
+     "mood": "sleeping"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "snore",
+     "at": 33.356,
+     "volume": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 33.356,
+   "note": "The house is still asleep.",
+   "end": 35.191
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.95,
+     "toX": 0.42,
+     "action": "walk",
+     "mood": "scared",
+     "facing": -1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 35.191,
+     "volume": 0.3
+    }
+   ],
+   "start": 35.191,
+   "note": "You tiptoe into the dark kitchen.",
+   "end": 37.629
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "chips",
+     "x": 0.3,
+     "y": 0.6,
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.42,
+     "action": "reach",
+     "mood": "thinking",
+     "facing": -1
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.15,
+    "zoomTo": 1.22,
+    "panX": -0.06
+   },
+   "start": 37.629,
+   "note": "Your hand reaches the shelf.",
+   "end": 39.626
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "chips",
+     "x": 0.3,
+     "y": 0.6,
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.42,
+     "action": "reach",
+     "mood": "happy",
+     "facing": -1
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.4,
+    "zoomTo": 1.5,
+    "panX": -0.1,
+    "panY": -0.06
+   },
+   "start": 39.626,
+   "note": "You touch the bag.",
+   "end": 41.53
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "chips",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.0,
+     "at": 41.53
+    }
+   ],
+   "text": [
+    {
+     "text": "CRINKLE",
+     "at": 41.53,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.3,
+     "color": "#ffcf4a"
+    }
+   ],
+   "effects": [
+    "shake",
+    "flash"
+   ],
+   "sfx": [
+    {
+     "name": "crinkle",
+     "at": 41.53,
+     "volume": 0.9
+    }
+   ],
+   "start": 41.53,
+   "note": "Crinkle.",
+   "end": 42.633
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "shocked",
+     "action": "shake"
+    }
+   ],
+   "effects": [
+    "shake"
+   ],
+   "sfx": [
+    {
+     "name": "boom",
+     "at": 42.633,
+     "volume": 0.35
+    }
+   ],
+   "start": 42.633,
+   "note": "It's the loudest sound you have ever heard.",
+   "end": 45.396
+  },
+  {
+   "setting": "sky",
+   "time": "night",
+   "text": [
+    {
+     "text": "FIREWORKS",
+     "at": 46.116,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "text": "+ THUNDER",
+     "at": 47.218,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.45,
+     "color": "#ff4d4d"
+    }
+   ],
+   "effects": [
+    "flash",
+    "shake"
+   ],
+   "sfx": [
+    {
+     "name": "boom",
+     "at": 46.116,
+     "volume": 0.5
+    },
+    {
+     "name": "boom",
+     "at": 47.218,
+     "volume": 0.6
+    }
+   ],
+   "start": 45.396,
+   "note": "It sounds like fireworks inside a thunderstorm.",
+   "end": 48.438
+  },
+  {
+   "setting": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "dog",
+     "x": 0.5,
+     "y": 0.78,
+     "scale": 1.4
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.2
+   },
+   "text": [
+    {
+     "text": "!",
+     "at": 49.924,
+     "style": "title",
+     "x": 0.6,
+     "y": 0.38
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 49.924,
+     "volume": 0.35
+    }
+   ],
+   "start": 48.438,
+   "note": "Somewhere down the hall, the dog lifts its head.",
+   "end": 51.27
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "chips",
+     "x": 0.3,
+     "y": 0.66,
+     "scale": 0.6
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "mood": "scared",
+     "facing": -1
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.04
+   },
+   "start": 51.27,
+   "note": "You stop.",
+   "end": 52.431
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "chips",
+     "x": 0.3,
+     "y": 0.66,
+     "scale": 0.6
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "mood": "scared",
+     "facing": -1
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.3,
+    "zoomTo": 1.36,
+    "panX": -0.06
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 52.431,
+     "volume": 0.5
+    }
+   ],
+   "start": 52.431,
+   "note": "You wait.",
+   "end": 53.523
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "10 SECONDS",
+     "at": 53.523,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.45
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 53.523,
+     "volume": 0.5
+    }
+   ],
+   "start": 53.523,
+   "note": "Ten seconds.",
+   "end": 54.812
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "20",
+     "at": 54.812,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.45,
+     "color": "#ffcf4a"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 54.812,
+     "volume": 0.5
+    }
+   ],
+   "start": 54.812,
+   "note": "Twenty.",
+   "end": 56.019
+  },
+  {
+   "setting": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "dog",
+     "x": 0.5,
+     "y": 0.78,
+     "scale": 1.4
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.2,
+    "zoomTo": 1.1
+   },
+   "text": [
+    {
+     "text": "zzz",
+     "at": 57.273,
+     "style": "speech",
+     "x": 0.62,
+     "y": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "name": "snore",
+     "at": 56.519,
+     "volume": 0.25
+    }
+   ],
+   "start": 56.019,
+   "note": "The dog puts its head back down.",
+   "end": 58.19
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "thinking"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "click",
+     "at": 58.19,
+     "volume": 0.4
+    }
+   ],
+   "start": 58.19,
+   "note": "Okay.",
+   "end": 59.107
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "NEW PLAN",
+     "at": 59.107,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 59.107,
+     "volume": 0.3
+    }
+   ],
+   "start": 59.107,
+   "note": "New plan.",
+   "end": 60.326
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "SLOW MOTION",
+     "at": 60.326,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.45
+    }
+   ],
+   "effects": [
+    "blur-in"
+   ],
+   "sfx": [
+    {
+     "name": "rewind",
+     "at": 60.326,
+     "volume": 0.3
+    }
+   ],
+   "start": 60.326,
+   "note": "Slow motion.",
+   "end": 61.557
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "chips",
+     "x": 0.56,
+     "y": 0.72,
+     "scale": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.62,
+     "action": "reach",
+     "mood": "scared",
+     "facing": -1
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.15,
+    "zoomTo": 1.25
+   },
+   "text": [
+    {
+     "text": "1 mm",
+     "at": 62.822,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.25
+    }
+   ],
+   "start": 61.557,
+   "note": "You pull the bag open one millimeter at a time.",
+   "end": 64.367
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "chips",
+     "x": 0.5,
+     "y": 0.75,
+     "scale": 1.8,
+     "at": 64.367
+    }
+   ],
+   "text": [
+    {
+     "text": "CRINKLE",
+     "at": 64.367,
+     "style": "title",
+     "x": 0.3,
+     "y": 0.2
+    }
+   ],
+   "effects": [
+    "shake"
+   ],
+   "sfx": [
+    {
+     "name": "crinkle",
+     "at": 64.367,
+     "volume": 0.8
+    }
+   ],
+   "start": 64.367,
+   "note": "Crinkle.",
+   "end": 65.562
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "chips",
+     "x": 0.5,
+     "y": 0.75,
+     "scale": 1.8,
+     "at": 65.562
+    }
+   ],
+   "text": [
+    {
+     "text": "CRACKLE",
+     "at": 65.562,
+     "style": "title",
+     "x": 0.7,
+     "y": 0.25
+    }
+   ],
+   "effects": [
+    "shake"
+   ],
+   "sfx": [
+    {
+     "name": "crinkle",
+     "at": 65.562,
+     "volume": 0.8
+    }
+   ],
+   "start": 65.562,
+   "note": "Crackle.",
+   "end": 66.665
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "chips",
+     "x": 0.5,
+     "y": 0.75,
+     "scale": 1.8,
+     "at": 66.665
+    }
+   ],
+   "text": [
+    {
+     "text": "CRINKLE",
+     "at": 66.665,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.30000000000000004
+    }
+   ],
+   "effects": [
+    "shake"
+   ],
+   "sfx": [
+    {
+     "name": "crinkle",
+     "at": 66.665,
+     "volume": 0.8
+    }
+   ],
+   "start": 66.665,
+   "note": "Crinkle.",
+   "end": 67.814
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "clock",
+     "x": 0.3,
+     "y": 0.72,
+     "scale": 1.2,
+     "spin": 40
+    }
+   ],
+   "text": [
+    {
+     "text": "10 MIN LATER",
+     "at": 67.814,
+     "style": "title",
+     "x": 0.66,
+     "y": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "rewind",
+     "at": 67.814,
+     "volume": 0.3
+    }
+   ],
+   "start": 67.814,
+   "note": "Ten minutes later, the bag is still closed.",
+   "end": 70.694
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "chips",
+     "x": 0.56,
+     "y": 0.72,
+     "scale": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.62,
+     "action": "shake",
+     "mood": "scared",
+     "facing": -1
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.3,
+    "zoomTo": 1.4
+   },
+   "start": 70.694,
+   "note": "Your arms are shaking.",
+   "end": 72.203
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "sad"
+    }
+   ],
+   "text": [
+    {
+     "text": "*sweating*",
+     "at": 72.203,
+     "style": "speech",
+     "x": 0.75,
+     "y": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.05,
+    "zoomTo": 1.12
+   },
+   "start": 72.203,
+   "note": "You are sweating.",
+   "end": 73.759
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "PLAN 2",
+     "at": 73.759,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 73.759,
+     "volume": 0.3
+    }
+   ],
+   "start": 73.759,
+   "note": "Plan two.",
+   "end": 74.85
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "chips",
+     "x": 0.56,
+     "y": 0.72,
+     "scale": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.62,
+     "mood": "happy",
+     "facing": -1
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.16
+   },
+   "text": [
+    {
+     "text": "towel burrito",
+     "at": 76.65,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh",
+     "at": 75.814,
+     "volume": 0.3
+    }
+   ],
+   "start": 74.85,
+   "note": "You wrap the bag in a towel, like a burrito.",
+   "end": 77.753
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "chips",
+     "x": 0.5,
+     "y": 0.75,
+     "scale": 1.8,
+     "at": 77.753
+    }
+   ],
+   "effects": [
+    "shake"
+   ],
+   "sfx": [
+    {
+     "name": "crinkle",
+     "at": 77.753,
+     "volume": 0.8
+    }
+   ],
+   "text": [
+    {
+     "text": "NOPE.",
+     "at": 77.753,
+     "style": "title",
+     "x": 0.8,
+     "y": 0.3,
+     "color": "#ff4d4d"
+    }
+   ],
+   "start": 77.753,
+   "note": "It doesn't help.",
+   "end": 79.065
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "sad"
+    }
+   ],
+   "text": [
+    {
+     "text": "a crinkly burrito",
+     "at": 80.156,
+     "style": "speech",
+     "x": 0.5,
+     "y": 0.18
+    }
+   ],
+   "sfx": [
+    {
+     "name": "crinkle",
+     "at": 80.156,
+     "volume": 0.5
+    }
+   ],
+   "start": 79.065,
+   "note": "Now it just sounds like a crinkly burrito.",
+   "end": 81.967
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "PLAN 3",
+     "at": 81.967,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 81.967,
+     "volume": 0.3
+    }
+   ],
+   "start": 81.967,
+   "note": "Plan three.",
+   "end": 83.233
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "lightbulb",
+     "x": 0.81,
+     "y": 0.6,
+     "scale": 0.01,
+     "glow": true,
+     "at": 83.825
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.66,
+     "mood": "thinking"
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06,
+    "panX": 0.05
+   },
+   "text": [
+    {
+     "text": "hmmmm",
+     "at": 84.649,
+     "style": "speech",
+     "x": 0.82,
+     "y": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "name": "door",
+     "at": 83.825,
+     "volume": 0.5
+    }
+   ],
+   "start": 83.233,
+   "note": "You open the fridge, so the hum will cover the noise.",
+   "end": 86.356
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "lightbulb",
+     "x": 0.81,
+     "y": 0.6,
+     "scale": 0.01,
+     "glow": true
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.7,
+     "mood": "shocked"
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.3,
+    "zoomTo": 1.4,
+    "panX": 0.12
+   },
+   "effects": [
+    "flash"
+   ],
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 87.749,
+     "volume": 0.35
+    }
+   ],
+   "start": 86.356,
+   "note": "The fridge light hits you like a spotlight.",
+   "end": 88.794
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "scared"
+    }
+   ],
+   "props": [
+    {
+     "type": "lightbulb",
+     "x": 0.8,
+     "y": 0.4,
+     "scale": 0.01,
+     "glow": true
+    }
+   ],
+   "text": [
+    {
+     "text": "guilty",
+     "at": 88.794,
+     "style": "label",
+     "x": 0.25,
+     "y": 0.3
+    }
+   ],
+   "start": 88.794,
+   "note": "You look guilty.",
+   "end": 90.013
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "lightbulb",
+     "x": 0.8,
+     "y": 0.4,
+     "scale": 0.01,
+     "glow": true
+    }
+   ],
+   "text": [
+    {
+     "text": "very guilty",
+     "at": 90.013,
+     "style": "label",
+     "x": 0.25,
+     "y": 0.3
+    }
+   ],
+   "start": 90.013,
+   "note": "You feel guilty.",
+   "end": 91.51
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "chips",
+     "x": 0.56,
+     "y": 0.72,
+     "scale": 0.9
+    },
+    {
+     "type": "lightbulb",
+     "x": 0.81,
+     "y": 0.6,
+     "scale": 0.01,
+     "glow": true
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.62,
+     "action": "reach",
+     "mood": "angry",
+     "facing": -1
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.2,
+    "zoomTo": 1.3
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 91.51,
+     "volume": 0.5
+    }
+   ],
+   "start": 91.51,
+   "note": "You grab the top of the bag with both hands.",
+   "end": 93.891
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "scared"
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.04
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 93.891,
+     "volume": 0.5
+    }
+   ],
+   "start": 93.891,
+   "note": "You count.",
+   "end": 94.599
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "1",
+     "at": 94.599,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.45
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 94.599,
+     "volume": 0.6
+    }
+   ],
+   "start": 94.599,
+   "note": "One.",
+   "end": 95.098
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "2",
+     "at": 95.098,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.45
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 95.098,
+     "volume": 0.6
+    }
+   ],
+   "start": 95.098,
+   "note": "Two.",
+   "end": 95.69
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "3",
+     "at": 95.69,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.45,
+     "color": "#ff4d4d"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 95.69,
+     "volume": 0.6
+    }
+   ],
+   "start": 95.69,
+   "note": "Three.",
+   "end": 96.282
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "chips-open",
+     "x": 0.5,
+     "y": 0.75,
+     "scale": 2.0,
+     "at": 96.282
+    }
+   ],
+   "text": [
+    {
+     "text": "RIIIP!",
+     "at": 96.282,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.25,
+     "color": "#ff4d4d"
+    }
+   ],
+   "effects": [
+    "flash",
+    "shake"
+   ],
+   "sfx": [
+    {
+     "name": "rip",
+     "at": 96.282,
+     "volume": 0.9
+    },
+    {
+     "name": "boom",
+     "at": 96.282,
+     "volume": 0.4
+    }
+   ],
+   "start": 96.282,
+   "note": "Rip.",
+   "end": 97.316
+  },
+  {
+   "setting": "street",
+   "time": "night",
+   "props": [
+    {
+     "type": "lamp",
+     "x": 0.7,
+     "y": 0.6,
+     "at": 98.314,
+     "glow": true
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "sfx": [
+    {
+     "name": "click",
+     "at": 98.314,
+     "volume": 0.5
+    }
+   ],
+   "start": 97.316,
+   "note": "Across the street, a light turns on.",
+   "end": 99.591
+  },
+  {
+   "setting": "street",
+   "time": "night",
+   "props": [
+    {
+     "type": "car",
+     "x": 0.5,
+     "y": 0.86,
+     "scale": 1.3
+    }
+   ],
+   "text": [
+    {
+     "text": "WEE-OOO WEE-OOO",
+     "at": 99.591,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.2,
+     "color": "#ff4d4d"
+    }
+   ],
+   "effects": [
+    "red",
+    "shake"
+   ],
+   "sfx": [
+    {
+     "name": "caralarm",
+     "at": 99.591,
+     "volume": 0.45
+    }
+   ],
+   "start": 99.591,
+   "note": "A car alarm starts screaming.",
+   "end": 101.414
+  },
+  {
+   "setting": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "dog",
+     "x": 0.5,
+     "y": 0.78,
+     "scale": 1.4
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.2
+   },
+   "text": [
+    {
+     "text": "!!",
+     "at": 101.414,
+     "style": "title",
+     "x": 0.62,
+     "y": 0.38
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bark",
+     "at": 101.714,
+     "volume": 0.6
+    }
+   ],
+   "start": 101.414,
+   "note": "The dog sits up.",
+   "end": 102.726
+  },
+  {
+   "setting": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "cat",
+     "x": 0.4,
+     "y": 0.78,
+     "scale": 1.3
+    }
+   ],
+   "effects": [
+    "shake"
+   ],
+   "text": [
+    {
+     "text": "THUD",
+     "at": 103.156,
+     "style": "title",
+     "x": 0.55,
+     "y": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 103.156,
+     "volume": 0.7
+    }
+   ],
+   "start": 102.726,
+   "note": "The cat falls off the couch.",
+   "end": 104.409
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "chips-open",
+     "x": 0.53,
+     "y": 0.68,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.45,
+     "mood": "scared",
+     "action": "shake"
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.08
+   },
+   "text": [
+    {
+     "text": "CAUGHT!",
+     "at": 106.592,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.18,
+     "color": "#ff4d4d"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 104.409,
+     "volume": 0.5
+    }
+   ],
+   "start": 104.409,
+   "note": "You stand frozen, holding the bag, like a criminal caught on camera.",
+   "end": 108.38
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "chips-open",
+     "x": 0.53,
+     "y": 0.68,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.45,
+     "mood": "shocked"
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.2,
+    "zoomTo": 1.25
+   },
+   "effects": [
+    "dim"
+   ],
+   "text": [
+    {
+     "text": "click",
+     "at": 109.169,
+     "style": "speech",
+     "x": 0.75,
+     "y": 0.25
+    }
+   ],
+   "sfx": [
+    {
+     "name": "click",
+     "at": 109.169,
+     "volume": 0.7
+    }
+   ],
+   "start": 108.38,
+   "note": "And then, click.",
+   "end": 110.458
+  },
+  {
+   "setting": "kitchen",
+   "time": "day",
+   "props": [
+    {
+     "type": "chips-open",
+     "x": 0.53,
+     "y": 0.68,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.45,
+     "mood": "shocked",
+     "action": "shake"
+    }
+   ],
+   "effects": [
+    "flash"
+   ],
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 110.458,
+     "volume": 0.45
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 110.458,
+   "note": "The kitchen light turns on.",
+   "end": 112.13
+  },
+  {
+   "setting": "kitchen",
+   "time": "day",
+   "characters": [
+    {
+     "id": "mom",
+     "x": 0.78,
+     "mood": "angry",
+     "facing": -1
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "mood": "scared"
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "sfx": [
+    {
+     "name": "boom",
+     "at": 112.13,
+     "volume": 0.35
+    }
+   ],
+   "start": 112.13,
+   "note": "Your mom is standing in the doorway.",
+   "end": 113.941
+  },
+  {
+   "setting": "kitchen",
+   "time": "day",
+   "characters": [
+    {
+     "id": "mom",
+     "x": 0.72,
+     "mood": "angry",
+     "facing": -1
+    },
+    {
+     "id": "dad",
+     "x": 0.86,
+     "mood": "angry",
+     "facing": -1
+    },
+    {
+     "id": "you",
+     "x": 0.3,
+     "mood": "scared"
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.05,
+    "zoomTo": 1.08
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 113.941,
+     "volume": 0.3
+    }
+   ],
+   "start": 113.941,
+   "note": "Your dad is behind her.",
+   "end": 115.299
+  },
+  {
+   "setting": "kitchen",
+   "time": "day",
+   "characters": [
+    {
+     "id": "mom",
+     "x": 0.555,
+     "facing": -1,
+     "mood": "angry"
+    },
+    {
+     "id": "dad",
+     "x": 0.69,
+     "facing": -1,
+     "mood": "angry"
+    },
+    {
+     "id": "sister",
+     "x": 0.82,
+     "facing": -1,
+     "mood": "angry"
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "mood": "scared"
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.08,
+    "zoomTo": 1.1
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 115.299,
+     "volume": 0.3
+    }
+   ],
+   "start": 115.299,
+   "note": "Your sister is behind him.",
+   "end": 117.029
+  },
+  {
+   "setting": "kitchen",
+   "time": "day",
+   "characters": [
+    {
+     "id": "mom",
+     "x": 0.555,
+     "facing": -1,
+     "mood": "neutral"
+    },
+    {
+     "id": "dad",
+     "x": 0.69,
+     "facing": -1,
+     "mood": "neutral"
+    },
+    {
+     "id": "sister",
+     "x": 0.82,
+     "facing": -1,
+     "mood": "neutral"
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "mood": "scared",
+     "action": "shake"
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.04
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 117.029,
+     "volume": 0.5
+    }
+   ],
+   "start": 117.029,
+   "note": "Nobody says anything.",
+   "end": 118.364
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "scared"
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.08
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 118.364,
+     "volume": 0.6
+    }
+   ],
+   "start": 118.364,
+   "note": "You wait for the yelling.",
+   "end": 119.978
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    {
+     "type": "question",
+     "x": 0.75,
+     "y": 0.45,
+     "at": 120.57799999999999
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 120.57799999999999,
+     "volume": 0.3
+    }
+   ],
+   "start": 119.978,
+   "note": "But then you notice something.",
+   "end": 121.743
+  },
+  {
+   "setting": "kitchen",
+   "time": "day",
+   "characters": [
+    {
+     "id": "mom",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "facing": -1,
+     "mood": "shocked"
+    }
+   ],
+   "props": [
+    {
+     "type": "jar",
+     "x": 0.28,
+     "y": 0.8,
+     "scale": 1.5,
+     "at": 122.718
+    }
+   ],
+   "text": [
+    {
+     "text": "COOKIES",
+     "at": 122.718,
+     "style": "title",
+     "x": 0.76,
+     "y": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 122.718,
+     "volume": 0.35
+    }
+   ],
+   "start": 121.743,
+   "note": "Your mom is holding a cookie jar.",
+   "end": 123.647
+  },
+  {
+   "setting": "kitchen",
+   "time": "day",
+   "characters": [
+    {
+     "id": "dad",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "facing": -1,
+     "mood": "shocked"
+    }
+   ],
+   "props": [
+    {
+     "type": "salsa",
+     "x": 0.28,
+     "y": 0.8,
+     "scale": 1.6,
+     "at": 124.704
+    }
+   ],
+   "text": [
+    {
+     "text": "SALSA",
+     "at": 124.704,
+     "style": "title",
+     "x": 0.76,
+     "y": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 124.704,
+     "volume": 0.35
+    }
+   ],
+   "start": 123.647,
+   "note": "Your dad has a jar of salsa.",
+   "end": 125.574
+  },
+  {
+   "setting": "kitchen",
+   "time": "day",
+   "characters": [
+    {
+     "id": "sister",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "facing": -1,
+     "mood": "shocked"
+    }
+   ],
+   "props": [
+    {
+     "type": "icecream",
+     "x": 0.26,
+     "y": 0.8,
+     "scale": 1.4,
+     "at": 127.362
+    }
+   ],
+   "text": [
+    {
+     "text": "ICE CREAM",
+     "at": 127.362,
+     "style": "title",
+     "x": 0.76,
+     "y": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 127.362,
+     "volume": 0.35
+    }
+   ],
+   "start": 125.574,
+   "note": "Your sister has a spoon and a tub of ice cream.",
+   "end": 128.372
+  },
+  {
+   "setting": "kitchen",
+   "time": "day",
+   "characters": [
+    {
+     "id": "mom",
+     "x": 0.555,
+     "facing": -1,
+     "mood": "scared"
+    },
+    {
+     "id": "dad",
+     "x": 0.69,
+     "facing": -1,
+     "mood": "scared"
+    },
+    {
+     "id": "sister",
+     "x": 0.82,
+     "facing": -1,
+     "mood": "scared"
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "mood": "shocked"
+    }
+   ],
+   "props": [
+    {
+     "type": "jar",
+     "x": 0.487,
+     "y": 0.73,
+     "scale": 0.7
+    },
+    {
+     "type": "salsa",
+     "x": 0.622,
+     "y": 0.73,
+     "scale": 0.7
+    },
+    {
+     "type": "icecream",
+     "x": 0.752,
+     "y": 0.73,
+     "scale": 0.6
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 128.372,
+   "note": "They weren't woken up by you.",
+   "end": 130.253
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "THEY WERE SNEAKING TOO",
+     "at": 130.601,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.42
+    }
+   ],
+   "effects": [
+    "flash"
+   ],
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 130.601,
+     "volume": 0.45
+    }
+   ],
+   "start": 130.253,
+   "note": "They were sneaking too.",
+   "end": 132.099
+  },
+  {
+   "setting": "kitchen",
+   "time": "day",
+   "characters": [
+    {
+     "id": "dad",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "facing": -1,
+     "mood": "thinking"
+    }
+   ],
+   "text": [
+    {
+     "text": "*ahem*",
+     "at": 132.69899999999998,
+     "style": "speech",
+     "x": 0.75,
+     "y": 0.25
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 132.099,
+   "note": "Your dad clears his throat.",
+   "end": 133.945
+  },
+  {
+   "setting": "kitchen",
+   "time": "day",
+   "characters": [
+    {
+     "id": "dad",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "facing": -1,
+     "mood": "neutral"
+    }
+   ],
+   "text": [
+    {
+     "text": "So...",
+     "at": 133.945,
+     "style": "speech",
+     "x": 0.75,
+     "y": 0.25
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.06,
+    "zoomTo": 1.1
+   },
+   "start": 133.945,
+   "note": "\"So,\" he whispers.",
+   "end": 135.895
+  },
+  {
+   "setting": "kitchen",
+   "time": "day",
+   "characters": [
+    {
+     "id": "mom",
+     "x": 0.555,
+     "facing": -1,
+     "mood": "happy"
+    },
+    {
+     "id": "dad",
+     "x": 0.69,
+     "facing": -1,
+     "mood": "happy"
+    },
+    {
+     "id": "sister",
+     "x": 0.82,
+     "facing": -1,
+     "mood": "happy"
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "mood": "shocked"
+    }
+   ],
+   "props": [
+    {
+     "type": "jar",
+     "x": 0.487,
+     "y": 0.73,
+     "scale": 0.7
+    },
+    {
+     "type": "salsa",
+     "x": 0.622,
+     "y": 0.73,
+     "scale": 0.7
+    },
+    {
+     "type": "icecream",
+     "x": 0.752,
+     "y": 0.73,
+     "scale": 0.6
+    },
+    {
+     "type": "chips-open",
+     "x": 0.36,
+     "y": 0.68,
+     "scale": 0.5
+    }
+   ],
+   "text": [
+    {
+     "text": "Share those?",
+     "at": 136.19500000000002,
+     "style": "speech",
+     "x": 0.78,
+     "y": 0.18
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 135.895,
+   "note": "\"Are you going to share those or not?\"",
+   "end": 138.995
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "id": "mom",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "id": "dad",
+     "x": 0.6,
+     "mood": "happy",
+     "facing": -1
+    },
+    {
+     "id": "sister",
+     "x": 0.75,
+     "mood": "happy",
+     "facing": -1
+    }
+   ],
+   "props": [
+    {
+     "type": "lamp",
+     "x": 0.12,
+     "y": 0.78,
+     "glow": true
+    }
+   ],
+   "text": [
+    {
+     "text": "5 MIN LATER",
+     "at": 138.995,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.15
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 138.995,
+     "volume": 0.3
+    }
+   ],
+   "start": 138.995,
+   "note": "Five minutes later, the whole family is sitting on the kitchen floor in the dark.",
+   "end": 143.523
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "chips-open",
+     "x": 0.5,
+     "y": 0.78,
+     "scale": 2.2
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.15
+   },
+   "sfx": [
+    {
+     "name": "riser",
+     "at": 143.523,
+     "volume": 0.3
+    }
+   ],
+   "start": 143.523,
+   "note": "You finally look inside the bag.",
+   "end": 145.647
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "90% AIR",
+     "at": 146.147,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh",
+     "at": 145.647,
+     "volume": 0.3
+    }
+   ],
+   "start": 145.647,
+   "note": "It's ninety percent air.",
+   "end": 147.737
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "4 CHIPS",
+     "at": 148.132,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.42,
+     "color": "#ffcf4a"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 148.132,
+     "volume": 0.35
+    }
+   ],
+   "start": 147.737,
+   "note": "There are four chips.",
+   "end": 149.339
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "sad"
+    }
+   ],
+   "text": [
+    {
+     "text": "FOUR.",
+     "at": 149.339,
+     "style": "title",
+     "x": 0.8,
+     "y": 0.35
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 149.339,
+     "volume": 0.3
+    }
+   ],
+   "start": 149.339,
+   "note": "Four.",
+   "end": 150.303
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "id": "mom",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "id": "dad",
+     "x": 0.6,
+     "mood": "happy",
+     "facing": -1
+    },
+    {
+     "id": "sister",
+     "x": 0.75,
+     "mood": "happy",
+     "facing": -1
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.2,
+    "zoomTo": 1.3,
+    "panX": -0.06
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 150.303,
+     "volume": 0.3
+    }
+   ],
+   "start": 150.303,
+   "note": "You pick one up.",
+   "end": 151.893
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "id": "mom",
+     "x": 0.45,
+     "mood": "shocked",
+     "facing": -1
+    },
+    {
+     "id": "dad",
+     "x": 0.6,
+     "mood": "shocked",
+     "facing": -1
+    },
+    {
+     "id": "sister",
+     "x": 0.75,
+     "mood": "shocked",
+     "facing": -1
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.15
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 151.893,
+     "volume": 0.4
+    }
+   ],
+   "start": 151.893,
+   "note": "Everyone stares at it.",
+   "end": 153.669
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "happy"
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.1
+   },
+   "start": 153.669,
+   "note": "You take a bite.",
+   "end": 154.946
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "CRUNCH",
+     "at": 154.946,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.42,
+     "color": "#ffcf4a"
+    }
+   ],
+   "effects": [
+    "flash",
+    "shake"
+   ],
+   "sfx": [
+    {
+     "name": "crunch",
+     "at": 154.946,
+     "volume": 1.0
+    },
+    {
+     "name": "boom",
+     "at": 154.946,
+     "volume": 0.5
+    }
+   ],
+   "start": 154.946,
+   "note": "Crunch.",
+   "end": 156.119
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "shocked"
+    }
+   ],
+   "effects": [
+    "shake"
+   ],
+   "text": [
+    {
+     "text": "LOUDEST",
+     "at": 156.514,
+     "style": "title",
+     "x": 0.8,
+     "y": 0.3,
+     "color": "#ff4d4d"
+    }
+   ],
+   "start": 156.119,
+   "note": "It's the loudest sound of the entire night.",
+   "end": 158.987
+  },
+  {
+   "setting": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "dog",
+     "x": 0.5,
+     "y": 0.78,
+     "scale": 1.4
+    }
+   ],
+   "text": [
+    {
+     "text": "WOOF!",
+     "at": 158.987,
+     "style": "title",
+     "x": 0.62,
+     "y": 0.35
+    }
+   ],
+   "effects": [
+    "shake"
+   ],
+   "sfx": [
+    {
+     "name": "bark",
+     "at": 158.987,
+     "volume": 0.7
+    }
+   ],
+   "start": 158.987,
+   "note": "The dog barks.",
+   "end": 160.496
+  },
+  {
+   "setting": "street",
+   "time": "night",
+   "props": [
+    {
+     "type": "car",
+     "x": 0.5,
+     "y": 0.86,
+     "scale": 1.3
+    }
+   ],
+   "effects": [
+    "red"
+   ],
+   "sfx": [
+    {
+     "name": "caralarm",
+     "at": 161.878,
+     "volume": 0.4
+    }
+   ],
+   "start": 160.496,
+   "note": "Across the street, the car alarm starts again.",
+   "end": 163.584
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "chips-open",
+     "x": 0.5,
+     "y": 0.78,
+     "scale": 1.8
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 163.584,
+   "note": "You look at the empty bag.",
+   "end": 165.105
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "characters": [
+    {
+     "id": "mom",
+     "x": 0.555,
+     "facing": -1,
+     "mood": "happy"
+    },
+    {
+     "id": "dad",
+     "x": 0.69,
+     "facing": -1,
+     "mood": "happy"
+    },
+    {
+     "id": "sister",
+     "x": 0.82,
+     "facing": -1,
+     "mood": "happy"
+    },
+    {
+     "id": "you",
+     "x": 0.28,
+     "mood": "sad"
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 165.105,
+   "note": "You look at your family.",
+   "end": 166.487
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.32,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "thinking"
+    }
+   ],
+   "text": [
+    {
+     "text": "TOMORROW:",
+     "at": 166.68699999999998,
+     "style": "label",
+     "x": 0.72,
+     "y": 0.3
+    },
+    {
+     "text": "CRACKERS.",
+     "at": 167.474,
+     "style": "title",
+     "x": 0.72,
+     "y": 0.45
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 167.474,
+     "volume": 0.35
+    }
+   ],
+   "start": 166.487,
+   "note": "Tomorrow, you're buying crackers.",
+   "end": 168.505
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "THE END?",
+     "at": 168.60500000000002,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.45
+    }
+   ],
+   "sfx": [
+    {
+     "name": "crinkle",
+     "at": 169.205,
+     "volume": 0.5
+    }
+   ],
+   "start": 168.505,
+   "note": "End card",
+   "end": 171.21
+  }
+ ]
+}

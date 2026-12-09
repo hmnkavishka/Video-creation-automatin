@@ -26,6 +26,59 @@ const Icon: React.FC<{ type: PropSpec["type"]; t: number; spin?: number }> = ({ 
         </g>
       );
     }
+    case "chips":
+    case "chips-open": {
+      // crinkly foil snack bag; wobbles when it first appears
+      const wob = t < 24 ? Math.sin(t * 1.6) * 6 * (1 - t / 24) : 0;
+      const open = type === "chips-open";
+      return (
+        <g transform={`rotate(${wob} 0 -80)`}>
+          <path d={open
+            ? "M -70 0 L -78 -150 L -60 -176 L -30 -158 L 0 -180 L 30 -158 L 60 -176 L 78 -150 L 70 0 Z"
+            : "M -70 0 L -80 -160 L -64 -172 L -48 -160 L -32 -172 L -16 -160 L 0 -172 L 16 -160 L 32 -172 L 48 -160 L 64 -172 L 80 -160 L 70 0 Z"}
+            fill="#f2a33a" />
+          <path d="M -72 -20 L 72 -20 L 70 0 L -70 0 Z" fill="#d9822a" />
+          <circle cx={0} cy={-88} r={40} fill="#ffe14d" />
+          <path d="M -28 -88 Q 0 -120 28 -88 Q 0 -60 -28 -88 Z" fill="#e0473f" />
+          <path d="M -60 -140 L -50 -40" stroke="#fff6d6" strokeWidth={8} opacity={0.45} strokeLinecap="round" />
+          {open && (
+            <g fill="#f7d26a">
+              <ellipse cx={-22} cy={-178} rx={20} ry={12} transform="rotate(-20 -22 -178)" />
+              <ellipse cx={18} cy={-184} rx={18} ry={11} transform="rotate(25 18 -184)" />
+            </g>
+          )}
+        </g>
+      );
+    }
+    case "jar":
+      return (
+        <g>
+          <rect x={-60} y={-150} width={120} height={150} rx={26} fill="#bfe3f2" opacity={0.75} />
+          <rect x={-48} y={-176} width={96} height={30} rx={8} fill="#e0473f" />
+          {[[-22, -40], [18, -55], [-10, -95], [26, -110]].map(([x, y], i) => (
+            <g key={i}><circle cx={x} cy={y} r={22} fill="#c98a4a" /><circle cx={x - 6} cy={y - 4} r={4} fill="#5a3418" /><circle cx={x + 7} cy={y + 5} r={4} fill="#5a3418" /></g>
+          ))}
+        </g>
+      );
+    case "salsa":
+      return (
+        <g>
+          <rect x={-50} y={-120} width={100} height={120} rx={14} fill="#d8443a" />
+          <rect x={-44} y={-150} width={88} height={34} rx={6} fill="#e8c34a" />
+          <rect x={-50} y={-90} width={100} height={46} fill="#fff1cc" />
+          <path d="M -30 -66 q 30 -24 60 0" stroke="#3f8f4e" strokeWidth={8} fill="none" strokeLinecap="round" />
+        </g>
+      );
+    case "icecream":
+      return (
+        <g>
+          <path d="M -70 -120 L 70 -120 L 56 0 L -56 0 Z" fill="#f4f0ea" />
+          <ellipse cx={0} cy={-120} rx={70} ry={16} fill="#f2a6c4" />
+          <rect x={-70} y={-88} width={140} height={22} fill="#f2a6c4" />
+          <path d="M 20 -130 L 70 -210" stroke="#d9d9d9" strokeWidth={12} strokeLinecap="round" />
+          <ellipse cx={74} cy={-218} rx={16} ry={24} fill="#d9d9d9" />
+        </g>
+      );
     case "web":
       return (
         <g stroke="#e8ecf4" strokeWidth={3} fill="none" opacity={0.75}>

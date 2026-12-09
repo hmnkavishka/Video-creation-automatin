@@ -56,12 +56,12 @@ Scenes are made contiguous by the validator (each `end` = next `start`), so you 
 | `dim` | true = dark silhouette (someone standing against a light) |
 | `scale` | 1 normal; 1.6–2.2 for close-ups (move y to ~0.95 so the head is in frame) |
 | prop `type` | lamp, tv, phone, clock, dog, cat, heart, question, exclamation, money, door, bed, tree, car, globe, lightbulb, skull, calendar, arrow-up, arrow-down, x-mark, check |
-| more props | alarm (rings + shakes for 2 s), web (corner cobweb with spider; scale 3 for a close-up), vines (grow over 2 s; over the bedroom window use x 0.605, y 0.155, scale 0.72), flying-car, bird |
+| more props | alarm (rings + shakes for 2 s), web (corner cobweb with spider; scale 3 for a close-up), vines (grow over 2 s; over the bedroom window use x 0.605, y 0.155, scale 0.72), flying-car, bird, chips (crinkly snack bag, wobbles in), chips-open, jar (cookie jar), salsa, icecream (tub + spoon) |
 | prop motion | `drift` (fraction of width per second, negative = left; add `flip: true`), `spin` (clock/alarm hand speed, e.g. 60) |
 | prop `glow` | warm halo behind it; lamp/tv/phone/lightbulb also light the room at night |
 | text `style` | speech (handwritten, near a character), title (yellow caps), big (huge center word), label (pill tag), counter (`"text": "$0", "to": 1000000` counts up) |
 | `effects` | shake, flash, dim, red, blur-in, dusty (old dusty room), timelapse (fast day/night flicker for time passing) |
-| sfx `name` | any file in `remotion/public/sfx/` without `.mp3`: alarm, knock, chirp, honk, robot, creak, snore, rewind, whoosh, swoosh, pop, click, tick, ding, chime, boom, thud, riser, heartbeat, sting, glitch, cash, error, door, ambient |
+| sfx `name` | any file in `remotion/public/sfx/` without `.mp3`: alarm, knock, chirp, honk, robot, creak, snore, rewind, crinkle, crunch, rip, bark, caralarm, whoosh, swoosh, pop, click, tick, ding, chime, boom, thud, riser, heartbeat, sting, glitch, cash, error, door, ambient |
 
 ### Shot-design rules
 - New shot on every sentence; text appears on its word (`at` = word start).

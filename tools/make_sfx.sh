@@ -31,6 +31,11 @@ gen robot     "aevalsrc=0.35*sin(2*PI*(660*lt(t\,0.12)+880*gt(t\,0.12)*lt(t\,0.2
 gen creak     "aevalsrc=0.3*sin(2*PI*(180+60*sin(2*PI*3*t))*t)*(0.5+0.5*sin(2*PI*31*t)):d=1.0" "bandpass=f=600:w=500,afade=t=in:d=0.1,afade=t=out:st=0.7:d=0.3"
 gen snore     "anoisesrc=d=1.6:c=brown:a=0.6" "lowpass=f=500,volume='0.2+0.8*abs(sin(PI*t/1.6))':eval=frame,afade=t=out:st=1.3:d=0.3"
 gen rewind    "aevalsrc=0.3*sin(2*PI*(1200-900*t)*t)*(0.6+0.4*sin(2*PI*40*t)):d=0.8"
+gen crinkle   "anoisesrc=d=0.8:c=white:a=0.7" "highpass=f=2500,volume='0.25+0.75*gt(sin(2*PI*23*t)\\,0.3)':eval=frame,afade=t=out:st=0.6:d=0.2"
+gen crunch    "anoisesrc=d=0.4:c=white:a=0.9" "highpass=f=700,lowpass=f=5000,tremolo=f=40:d=0.9,afade=t=out:st=0.05:d=0.35"
+gen rip       "anoisesrc=d=0.5:c=pink:a=1" "highpass=f=1200,tremolo=f=90:d=0.5,afade=t=in:d=0.35,afade=t=out:st=0.42:d=0.08,volume=2.5"
+gen bark      "aevalsrc=0.8*sin(2*PI*(420-260*t)*t)*exp(-9*t)+0.8*gt(t\\,0.3)*sin(2*PI*(420-260*(t-0.3))*(t-0.3))*exp(-9*(t-0.3)):d=0.65" "lowpass=f=1800"
+gen caralarm  "aevalsrc=0.3*sin(2*PI*(900+500*sin(2*PI*2.5*t))*t):d=2.4" "afade=t=out:st=2.1:d=0.3"
 # quiet ambient pad for background music (loops)
 gen ambient   "aevalsrc=0.12*sin(2*PI*110*t)*(0.6+0.4*sin(2*PI*0.07*t))+0.09*sin(2*PI*164.8*t)*(0.6+0.4*sin(2*PI*0.05*t))+0.07*sin(2*PI*220.5*t)*(0.5+0.5*sin(2*PI*0.031*t)):d=60" "lowpass=f=1200,afade=t=in:d=3,afade=t=out:st=57:d=3"
 

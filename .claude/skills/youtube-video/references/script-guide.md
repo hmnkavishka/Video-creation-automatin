@@ -35,6 +35,11 @@ Run `/channel-setup` to replace these with rules learned from a channel you admi
 If you state a real fact (biology, history, numbers), it must be true. Verify or drop it.
 Prefer simple, checkable facts ("A dog's nose has about 300 million scent receptors").
 
+## Hooks and the day arc
+See `idea-playbook.md`: three hook formulas (reality check, time crunch, struggle → payoff)
+and the optional "24 hours" story arc, all adapted to second-person animated stories.
+Every section ends with a hand-off line into the next.
+
 ## Retention tricks
 - Open loops: "But that's not the strangest part." — then pay it off within 60 seconds.
 - Time stamps as structure: "Hour 1." "Day 7."

@@ -47,6 +47,8 @@ what if, what if everyone forgot you, ... (≤ 500 characters total)
 ## Title rules
 - 40–60 characters, the core phrase first ("What If ..."), one curiosity gap.
 - Follow outlier patterns found in brief.md (question form, "Day X", "Every ...", numbers).
+- Also try the idea-playbook patterns: "A Day in the Life of ___", "The Truth About ___",
+  "24 Hours as ___", one CAPS word for emphasis (REALLY).
 - No clickbait the video doesn't pay off within the first minute.
 
 ## Scoring (when vidIQ is not available)

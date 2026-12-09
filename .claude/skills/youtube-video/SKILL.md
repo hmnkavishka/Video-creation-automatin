@@ -43,7 +43,10 @@ Goal: make this title win the click and the first 30 seconds.
   last 6 months) on this topic/format, keyword search volume & competition for the title phrase, and
   the titles/thumbnails of the top 10 outliers.
 - Else use WebSearch for "<topic> youtube" and similar popular videos; note title patterns.
-- Write `brief.md`: the core promise of the title, the viewer's burning question, 3 angles → pick
+- Read `references/idea-playbook.md`: choose ONE hook formula (reality check / time crunch /
+  struggle → payoff) and, if the title is about a role, routine or day, the "24 hours" arc.
+  Adapt them to the channel's format — never change the format itself.
+- Write `brief.md`: the hook formula used, the core promise of the title, the viewer's burning question, 3 angles → pick
   one, the hook (first 2 sentences), the twist and where it lands (~70% through), the ending, and
   any real facts needed (with sources). Keep it under 300 words.
 
@@ -106,7 +109,8 @@ meanwhile. Afterwards confirm with `ffprobe` that duration ≈ voiceover duratio
 
 ## Step 7 — Titles, thumbnails, description (youtube.md + thumbnails.json)
 Read `references/youtube-metadata.md`.
-- 5 titles that follow the outlier patterns from brief.md; score each (vidIQ score if available,
+- 5 titles that follow the outlier patterns from brief.md and the title patterns in
+  `references/idea-playbook.md`; score each (vidIQ score if available,
   else your 0–100 estimate with a one-line reason). Keep the user's title as option 1 unless a
   variant is clearly stronger — recommend one.
 - `thumbnails.json`: 3 different concepts in the **channel thumbnail style** — read the

@@ -6,6 +6,7 @@ import { Room } from "./Room";
 import { Character } from "./Character";
 import { PropItem } from "./Props";
 import { OnScreenText } from "./Texts";
+import { Chart } from "./Chart";
 
 // Where each setting's built-in light sources sit (x, y, radius, color).
 const builtInLights: Record<string, [number, number, number, string][]> = {
@@ -91,6 +92,7 @@ export const SceneView: React.FC<{ scene: Scene; plan: Plan; hideText?: boolean 
               return <circle key={`d${i}`} cx={dx} cy={dy} r={2} fill="#fff6dc" opacity={0.15} />;
             })}
         </svg>
+        {scene.chart && <Chart spec={scene.chart} sceneStart={scene.start} />}
       </AbsoluteFill>
 
       {!hideText && (scene.text ?? []).map((t, i) => (

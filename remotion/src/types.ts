@@ -51,7 +51,9 @@ export type PropType =
   | "chips-open"
   | "jar"
   | "salsa"
-  | "icecream";
+  | "icecream"
+  | "payslip"
+  | "cart";
 
 export type CharacterSpec = {
   id: string; // must match a key in castColors (or be any string -> default colors)
@@ -78,6 +80,31 @@ export type PropSpec = {
   drift?: number; // horizontal movement, fraction of frame width per second (flying cars etc.)
   spin?: number; // clock: hand speed multiplier (e.g. 40 = time flying by)
   flip?: boolean; // mirror horizontally
+  label?: string; // payslip: the amount printed on it (e.g. "+3%")
+};
+
+// Data chart drawn on a glowing screen panel (Blue Hour style). Box = fractions of the frame.
+export type ChartSpec = {
+  type: "bars" | "line" | "formula";
+  at?: number; // when the panel appears (default: scene start)
+  x?: number; y?: number; w?: number; h?: number; // default 0.1, 0.13, 0.8, 0.64
+  title?: string;
+  note?: string; // small source line, bottom right
+  // bars
+  bars?: { label: string; value: number; color?: string; at?: number; display?: string; prefix?: string; suffix?: string; decimals?: number }[];
+  max?: number;
+  // line
+  series?: { label?: string; color?: string; points: [number, number][]; at?: number; drawSec?: number }[];
+  xRange?: [number, number];
+  yRange?: [number, number];
+  yTicks?: number[];
+  yPrefix?: string;
+  ySuffix?: string;
+  xLabels?: { x: number; label: string }[];
+  baseline?: number;
+  marks?: { x: number; y: number; label: string; at?: number; color?: string; below?: boolean; dx?: number; size?: number }[];
+  // formula
+  lines?: { text: string; at?: number; color?: string; size?: number; font?: "display" | "ui" }[];
 };
 
 export type TextSpec = {
@@ -103,6 +130,7 @@ export type Scene = {
   text?: TextSpec[];
   sfx?: SfxSpec[];
   effects?: ("shake" | "flash" | "dim" | "red" | "blur-in" | "dusty" | "timelapse")[];
+  chart?: ChartSpec;
   note?: string; // the sentence this scene illustrates (ignored by renderer, useful for review)
 };
 

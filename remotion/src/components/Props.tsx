@@ -4,8 +4,30 @@ import { PropSpec } from "../types";
 import { H, palette as P, W } from "../style";
 
 // Simple flat icons, each drawn around (0,0) at roughly 160px tall.
-const Icon: React.FC<{ type: PropSpec["type"]; t: number; spin?: number }> = ({ type, t, spin = 1 }) => {
+const Icon: React.FC<{ type: PropSpec["type"]; t: number; spin?: number; label?: string }> = ({ type, t, spin = 1, label }) => {
   switch (type) {
+    case "payslip":
+      return (
+        <g transform="rotate(-4 0 -100)">
+          <rect x={-95} y={-215} width={190} height={215} rx={10} fill={P.paper} />
+          <rect x={-95} y={-215} width={190} height={34} rx={10} fill="#5cbf6a" />
+          {[-160, -136, -112].map((y, i) => <rect key={i} x={-70} y={y} width={i === 1 ? 90 : 130} height={10} rx={5} fill="#c9c2b4" />)}
+          <rect x={-70} y={-86} width={140} height={4} fill="#c9c2b4" />
+          <text x={0} y={-24} textAnchor="middle" fontSize={label && label.length > 5 ? 44 : 56} fontFamily="Anton, Impact" fill="#3f9a4e">{label ?? "$"}</text>
+        </g>
+      );
+    case "cart":
+      return (
+        <g>
+          <path d="M -130 -200 L -95 -200 L -60 -60 L 110 -60 L 135 -165 L -85 -165" stroke="#c9cfdc" strokeWidth={14} fill="none" strokeLinejoin="round" strokeLinecap="round" />
+          <rect x={-70} y={-160} width={195} height={96} rx={8} fill="#c9cfdc" opacity={0.35} />
+          <rect x={-55} y={-215} width={60} height={70} rx={8} fill="#f07a66" />
+          <rect x={10} y={-240} width={50} height={95} rx={8} fill="#ffcf4a" />
+          <circle cx={75} cy={-185} r={38} fill="#5cbf6a" />
+          <circle cx={-40} cy={-22} r={20} fill="#2a2f3d" />
+          <circle cx={90} cy={-22} r={20} fill="#2a2f3d" />
+        </g>
+      );
     case "alarm": {
       const ring = t < 60 ? Math.sin(t * 2.2) * 9 : 0; // rings for ~2 s after it appears
       return (
@@ -285,7 +307,7 @@ export const PropItem: React.FC<{ spec: PropSpec; appearFrame: number }> = ({ sp
   return (
     <g transform={`translate(${spec.x * W + dx} ${spec.y * H}) scale(${scale * (spec.flip ? -1 : 1)} ${scale})`}>
       {spec.glow && <circle cx={0} cy={-100} r={150} fill={P.lampAmber} opacity={0.18} />}
-      <Icon type={spec.type} t={local} spin={spec.spin} />
+      <Icon type={spec.type} t={local} spin={spec.spin} label={spec.label} />
     </g>
   );
 };

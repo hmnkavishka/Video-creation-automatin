@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SETTINGS = {"kitchen", "bedroom", "livingroom", "street", "office", "classroom", "sky", "space", "void", "forest", "future-city"}
 PROPS = {"chips", "chips-open", "jar", "salsa", "icecream", "lamp", "tv", "phone", "clock", "dog", "cat", "heart", "question", "exclamation", "money", "door", "bed",
-         "tree", "car", "globe", "lightbulb", "skull", "calendar", "arrow-up", "arrow-down", "x-mark", "check", "alarm", "web", "vines", "flying-car", "bird"}
+         "tree", "car", "globe", "lightbulb", "skull", "calendar", "arrow-up", "arrow-down", "x-mark", "check", "alarm", "web", "vines", "flying-car", "bird", "payslip", "cart"}
 MOODS = {"neutral", "happy", "sad", "scared", "shocked", "angry", "thinking", "sleeping", "sleepy"}
 ACTIONS = {"idle", "walk", "jump", "shake", "wave", "fall", "turn", "lie", "reach", "snooze"}
 TEXT_STYLES = {"speech", "title", "big", "label", "counter"}
@@ -70,6 +70,12 @@ def main():
                 warns.append(f"{tag}: text 'at' {at} outside scene")
             if t.get("y", 0.3) > 0.8:
                 warns.append(f"{tag}: text y>{0.8} collides with captions")
+        ch = s.get("chart")
+        if ch:
+            if ch.get("type") not in {"bars", "line", "formula"}:
+                errors.append(f"{tag}: unknown chart type {ch.get('type')!r}")
+            if ch.get("y", 0.13) + ch.get("h", 0.64) > 0.82:
+                warns.append(f"{tag}: chart reaches into the caption area (y + h > 0.82)")
         for e in s.get("effects", []):
             if e not in EFFECTS:
                 errors.append(f"{tag}: unknown effect {e!r}")

@@ -1,0 +1,4078 @@
+{
+ "title": "Your Raise Isn't a Raise: The 2026 Real-Wage Math",
+ "duration": 332.37,
+ "audio": "",
+ "captions": true,
+ "music": {
+  "src": "sfx/ambient.mp3",
+  "volume": 0.08
+ },
+ "scenes": [
+  {
+   "setting": "office",
+   "time": "night",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.38,
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "id": "boss",
+     "x": 0.66,
+     "mood": "happy",
+     "facing": -1
+    }
+   ],
+   "props": [
+    {
+     "type": "payslip",
+     "x": 0.5,
+     "y": 0.42,
+     "label": "+3.6%",
+     "at": 0.488,
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.488,
+     "volume": 0.4
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 0.0,
+   "note": "You got a raise this year.",
+   "end": 1.66
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "shocked",
+     "action": "shake"
+    }
+   ],
+   "text": [
+    {
+     "text": "STILL POORER",
+     "at": 2.218,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.17,
+     "color": "#ff4d4d"
+    }
+   ],
+   "effects": [
+    "shake",
+    "red"
+   ],
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 2.218,
+     "volume": 0.45
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.02,
+    "zoomTo": 1.1
+   },
+   "start": 1.66,
+   "note": "You're still poorer.",
+   "end": 3.379
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "clock",
+     "x": 0.3,
+     "y": 0.68,
+     "scale": 1.4,
+     "spin": 30
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.72,
+     "mood": "thinking",
+     "facing": -1
+    }
+   ],
+   "text": [
+    {
+     "text": "60 SECONDS",
+     "at": 3.75,
+     "style": "title",
+     "x": 0.36,
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 3.75,
+     "volume": 0.5
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 3.379,
+   "note": "Give me sixty seconds and I'll show you the math.",
+   "end": 6.676
+  },
+  {
+   "setting": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "lamp",
+     "x": 0.2,
+     "y": 0.66
+    },
+    {
+     "type": "phone",
+     "x": 0.62,
+     "y": 0.5,
+     "glow": true,
+     "at": 7.709
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "mood": "thinking"
+    }
+   ],
+   "text": [
+    {
+     "text": "your number?",
+     "at": 8.162,
+     "style": "speech",
+     "x": 0.72,
+     "y": 0.24
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06,
+    "panX": 0.02
+   },
+   "start": 6.676,
+   "note": "Then I'll show you how to check your own number, because almost nobody does.",
+   "end": 11.215
+  },
+  {
+   "setting": "street",
+   "time": "night",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.15,
+     "toX": 0.38,
+     "action": "walk",
+     "mood": "happy"
+    },
+    {
+     "id": "friend",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "id": "sister",
+     "x": 0.7,
+     "mood": "happy",
+     "facing": -1
+    },
+    {
+     "id": "stranger",
+     "x": 0.86,
+     "mood": "neutral",
+     "facing": -1
+    }
+   ],
+   "props": [
+    {
+     "type": "payslip",
+     "x": 0.55,
+     "y": 0.32,
+     "scale": 0.6,
+     "label": "+3%"
+    },
+    {
+     "type": "payslip",
+     "x": 0.7,
+     "y": 0.3,
+     "scale": 0.6,
+     "label": "+4%"
+    }
+   ],
+   "text": [
+    {
+     "text": "MILLIONS GET A RAISE",
+     "at": 11.958,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.16
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 11.215,
+     "volume": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 11.215,
+   "note": "Every year, millions of people get a pay rise, open their bank app a few months later, and think, \"Why does this feel exactly the same?\"",
+   "end": 13.944
+  },
+  {
+   "setting": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone",
+     "x": 0.5,
+     "y": 0.5,
+     "glow": true,
+     "scale": 1.1
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.36,
+     "mood": "thinking"
+    }
+   ],
+   "text": [
+    {
+     "text": "Why does this feel\nexactly the same?",
+     "at": 16.544,
+     "style": "speech",
+     "x": 0.64,
+     "y": 0.22
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.05,
+    "zoomTo": 1.12
+   },
+   "start": 13.944,
+   "note": "Every year, millions of people get a pay rise, open their bank app a few months later, and think, \"Why does this feel exactly the same?\"",
+   "end": 19.145
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.28,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "sad"
+    }
+   ],
+   "text": [
+    {
+     "text": "NOT IN YOUR HEAD",
+     "at": 19.345,
+     "style": "label",
+     "x": 0.7,
+     "y": 0.4
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 19.145,
+   "note": "It isn't in your head.",
+   "end": 20.642
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "lightbulb",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 1.6,
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 20.942,
+     "volume": 0.35
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "text": [
+    {
+     "text": "1 NUMBER",
+     "at": 21.002,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.17
+    }
+   ],
+   "start": 20.642,
+   "note": "There's a number that explains it.",
+   "end": 22.837
+  },
+  {
+   "setting": "classroom",
+   "time": "night",
+   "characters": [
+    {
+     "id": "dad",
+     "x": 0.3,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "id": "you",
+     "x": 0.72,
+     "mood": "thinking",
+     "facing": -1
+    }
+   ],
+   "text": [
+    {
+     "text": "ECONOMISTS",
+     "at": 22.837,
+     "style": "label",
+     "x": 0.3,
+     "y": 0.2
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 22.837,
+   "note": "Economists use it all the time, but it almost never makes it onto a payslip.",
+   "end": 24.752
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "payslip",
+     "x": 0.5,
+     "y": 0.7,
+     "scale": 2.0,
+     "label": "$$$"
+    },
+    {
+     "type": "x-mark",
+     "x": 0.5,
+     "y": 0.68,
+     "at": 26.296,
+     "scale": 1.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "error",
+     "at": 26.296,
+     "volume": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 24.752,
+   "note": "Economists use it all the time, but it almost never makes it onto a payslip.",
+   "end": 27.388
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "REAL WAGE",
+     "at": 28.188,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.44,
+     "color": "#ffcf4a"
+    }
+   ],
+   "effects": [
+    "flash"
+   ],
+   "sfx": [
+    {
+     "name": "chime",
+     "at": 28.188,
+     "volume": 0.4
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 27.388,
+   "note": "It's called your real wage.",
+   "end": 29.756
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.18,
+     "mood": "happy",
+     "facing": 1
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.04
+   },
+   "text": [
+    {
+     "text": "3 THINGS",
+     "at": 29.956,
+     "style": "title",
+     "x": 0.58,
+     "y": 0.17
+    },
+    {
+     "text": "1. This year",
+     "at": 32.879,
+     "style": "label",
+     "x": 0.58,
+     "y": 0.34
+    },
+    {
+     "text": "2. Twenty years",
+     "at": 35.224,
+     "style": "label",
+     "x": 0.58,
+     "y": 0.47
+    },
+    {
+     "text": "3. Your own number",
+     "at": 37.302,
+     "style": "label",
+     "x": 0.58,
+     "y": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 32.879,
+     "volume": 0.3
+    },
+    {
+     "name": "pop",
+     "at": 35.224,
+     "volume": 0.3
+    },
+    {
+     "name": "pop",
+     "at": 37.302,
+     "volume": 0.3
+    }
+   ],
+   "start": 29.756,
+   "note": "In this video I'll show you three things: what happened to real wages this year, what the last twenty years look like, and a simple formula to check whether your raise was really a raise.",
+   "end": 40.797
+  },
+  {
+   "setting": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "lamp",
+     "x": 0.2,
+     "y": 0.66
+    },
+    {
+     "type": "tv",
+     "x": 0.7,
+     "y": 0.55,
+     "glow": true
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.45,
+     "mood": "happy",
+     "action": "wave"
+    }
+   ],
+   "text": [
+    {
+     "text": "SOURCES IN THE DESCRIPTION",
+     "at": 41.215,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.17
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 40.797,
+   "note": "All the sources are in the description, so you don't have to take my word for any of it.",
+   "end": 45.754
+  },
+  {
+   "setting": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "tv",
+     "x": 0.5,
+     "y": 0.58,
+     "glow": true,
+     "scale": 1.5
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.2,
+     "mood": "neutral",
+     "dim": true
+    }
+   ],
+   "text": [
+    {
+     "text": "THE HEADLINE",
+     "at": 46.567,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.17
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 45.754,
+     "volume": 0.35
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.08
+   },
+   "start": 45.754,
+   "note": "Let's start with the headline.",
+   "end": 47.751
+  },
+  {
+   "setting": "void",
+   "chart": {
+    "type": "bars",
+    "at": 47.751,
+    "title": "US \u00b7 SEP 2025 \u2192 SEP 2026",
+    "max": 4.6,
+    "note": "Source: USAFacts / BLS",
+    "bars": [
+     {
+      "label": "WAGES",
+      "value": 3.6,
+      "color": "warm",
+      "at": 48.951
+     },
+     {
+      "label": "PRICES",
+      "value": 3.7,
+      "color": "cool",
+      "at": 99999
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 54.403,
+     "volume": 0.35
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.04
+   },
+   "start": 47.751,
+   "note": "In the US, from September 2025 to September 2026, average weekly wages grew by 3.6%.",
+   "end": 56.4
+  },
+  {
+   "setting": "void",
+   "chart": {
+    "type": "bars",
+    "at": 47.751,
+    "title": "US \u00b7 SEP 2025 \u2192 SEP 2026",
+    "max": 4.6,
+    "note": "Source: USAFacts / BLS",
+    "bars": [
+     {
+      "label": "WAGES",
+      "value": 3.6,
+      "color": "warm",
+      "at": 47.751
+     },
+     {
+      "label": "PRICES",
+      "value": 3.7,
+      "color": "cool",
+      "at": 58.919
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 58.919,
+     "volume": 0.35
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.03,
+    "zoomTo": 1.07
+   },
+   "start": 56.4,
+   "note": "Over the same twelve months, prices grew by 3.7%.",
+   "end": 60.87
+  },
+  {
+   "setting": "office",
+   "time": "night",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    }
+   ],
+   "props": [
+    {
+     "type": "payslip",
+     "x": 0.62,
+     "y": 0.45,
+     "label": "+3.6%",
+     "glow": true
+    }
+   ],
+   "text": [
+    {
+     "text": "ON PAPER: A RAISE",
+     "at": 61.17,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.17
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 60.87,
+   "note": "So on paper, the typical worker got a raise.",
+   "end": 63.819
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "money",
+     "x": 0.25,
+     "y": 0.7,
+     "scale": 1.2
+    },
+    {
+     "type": "money",
+     "x": 0.75,
+     "y": 0.7,
+     "scale": 1.2
+    }
+   ],
+   "text": [
+    {
+     "text": "$0",
+     "at": 65.967,
+     "style": "counter",
+     "x": 0.5,
+     "y": 0.42,
+     "to": 1300
+    },
+    {
+     "text": "per week",
+     "at": 66.367,
+     "style": "speech",
+     "x": 0.5,
+     "y": 0.62
+    }
+   ],
+   "sfx": [
+    {
+     "name": "cash",
+     "at": 65.967,
+     "volume": 0.45
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 63.819,
+   "note": "The average weekly paycheck is now about $1,300.",
+   "end": 67.453
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "cart",
+     "x": 0.6,
+     "y": 0.78,
+     "scale": 1.3
+    },
+    {
+     "type": "arrow-up",
+     "x": 0.82,
+     "y": 0.55,
+     "at": 68.834
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "mood": "shocked"
+    }
+   ],
+   "text": [
+    {
+     "text": "PRICES RISE FASTER",
+     "at": 67.685,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.17,
+     "color": "#ff4d4d"
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 67.453,
+   "note": "But prices rose a little faster than pay.",
+   "end": 70.262
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "cart",
+     "x": 0.62,
+     "y": 0.78,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.38,
+     "mood": "sad",
+     "action": "reach"
+    }
+   ],
+   "text": [
+    {
+     "text": "same pay, buys less",
+     "at": 71.737,
+     "style": "speech",
+     "x": 0.5,
+     "y": 0.2
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.08,
+    "zoomTo": 1.14,
+    "panX": -0.02
+   },
+   "start": 70.262,
+   "note": "That means the same paycheck buys slightly less than it did a year ago.",
+   "end": 74.72
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "NOMINAL",
+     "at": 75.12,
+     "style": "title",
+     "x": 0.28,
+     "y": 0.4
+    },
+    {
+     "text": "vs",
+     "at": 76.474,
+     "style": "speech",
+     "x": 0.5,
+     "y": 0.41
+    },
+    {
+     "text": "REAL",
+     "at": 76.659,
+     "style": "title",
+     "x": 0.72,
+     "y": 0.4,
+     "color": "#7f9fe0"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 76.659,
+     "volume": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 74.72,
+   "note": "This is the difference between nominal and real.",
+   "end": 77.658
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "payslip",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.2,
+     "label": "$1,300",
+     "glow": true
+    }
+   ],
+   "text": [
+    {
+     "text": "NOMINAL = YOUR PAYSLIP",
+     "at": 77.858,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.17
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 77.658,
+   "note": "Nominal is the number on your payslip.",
+   "end": 80.166
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "cart",
+     "x": 0.62,
+     "y": 0.78,
+     "scale": 1.3,
+     "glow": true
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.34,
+     "mood": "thinking",
+     "action": "reach"
+    }
+   ],
+   "text": [
+    {
+     "text": "REAL = WHAT IT CAN BUY",
+     "at": 80.366,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.17
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06,
+    "panX": 0.02
+   },
+   "start": 80.166,
+   "note": "Real is what that number can actually buy once you take prices into account.",
+   "end": 85.042
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.74,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "thinking",
+     "facing": -1
+    }
+   ],
+   "text": [
+    {
+     "text": "0.1",
+     "at": 85.239,
+     "style": "big",
+     "x": 0.32,
+     "y": 0.42
+    },
+    {
+     "text": "tiny?",
+     "at": 87.062,
+     "style": "speech",
+     "x": 0.32,
+     "y": 0.66
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 85.042,
+   "note": "A 0.1-point gap sounds tiny.",
+   "end": 87.828
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "calendar",
+     "x": 0.3,
+     "y": 0.7
+    },
+    {
+     "type": "calendar",
+     "x": 0.5,
+     "y": 0.7,
+     "at": 88.22800000000001
+    },
+    {
+     "type": "calendar",
+     "x": 0.7,
+     "y": 0.7,
+     "at": 88.628
+    }
+   ],
+   "text": [
+    {
+     "text": "NOT JUST ONE YEAR",
+     "at": 88.028,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 88.228,
+     "volume": 0.4
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 87.828,
+   "note": "But it's not just one bad year.",
+   "end": 90.034
+  },
+  {
+   "setting": "office",
+   "time": "night",
+   "props": [
+    {
+     "type": "tv",
+     "x": 0.5,
+     "y": 0.55,
+     "glow": true,
+     "scale": 1.3
+    }
+   ],
+   "characters": [
+    {
+     "id": "dad",
+     "x": 0.25,
+     "mood": "thinking"
+    },
+    {
+     "id": "stranger",
+     "x": 0.78,
+     "mood": "thinking",
+     "facing": -1
+    }
+   ],
+   "text": [
+    {
+     "text": "RESEARCHERS",
+     "at": 90.234,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.17
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 90.034,
+   "note": "Research groups tracking this say wage growth has been running below inflation since around April 2026.",
+   "end": 91.869
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "arrow-down",
+     "x": 0.3,
+     "y": 0.72,
+     "scale": 1.4
+    },
+    {
+     "type": "calendar",
+     "x": 0.72,
+     "y": 0.72,
+     "scale": 1.2
+    }
+   ],
+   "text": [
+    {
+     "text": "PAY < PRICES",
+     "at": 93.146,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.2,
+     "color": "#ff4d4d"
+    },
+    {
+     "text": "since April 2026",
+     "at": 94.911,
+     "style": "speech",
+     "x": 0.72,
+     "y": 0.36
+    }
+   ],
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 93.146,
+     "volume": 0.45
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 91.869,
+   "note": "Research groups tracking this say wage growth has been running below inflation since around April 2026.",
+   "end": 96.931
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "arrow-down",
+     "x": 0.78,
+     "y": 0.72,
+     "scale": 1.6,
+     "at": 100.425
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.22,
+     "mood": "sad"
+    }
+   ],
+   "text": [
+    {
+     "text": "REAL WAGES \u00b7 Q2 2026",
+     "at": 97.231,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.17
+    },
+    {
+     "text": "\u22120.4%",
+     "at": 100.425,
+     "style": "big",
+     "x": 0.52,
+     "y": 0.45,
+     "color": "#ff4d4d"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 100.425,
+     "volume": 0.4
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 96.931,
+   "note": "And Indeed's Hiring Lab found private-sector real wages fell 0.4% in the second quarter of 2026.",
+   "end": 104.605
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "calendar",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.4
+    }
+   ],
+   "text": [
+    {
+     "text": "FIRST DROP SINCE 2022",
+     "at": 105.092,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.2,
+     "color": "#ff4d4d"
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 104.605,
+   "note": "That's the first real drop since 2022.",
+   "end": 108.041
+  },
+  {
+   "setting": "street",
+   "time": "night",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "toX": 0.55,
+     "action": "walk",
+     "mood": "happy"
+    }
+   ],
+   "text": [
+    {
+     "text": "recovery\u2026",
+     "at": 108.341,
+     "style": "speech",
+     "x": 0.42,
+     "y": 0.22
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.04
+   },
+   "start": 108.041,
+   "note": "So the trend that felt like recovery has started slipping again.",
+   "end": 110.108
+  },
+  {
+   "setting": "street",
+   "time": "night",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.55,
+     "action": "fall",
+     "mood": "shocked"
+    }
+   ],
+   "text": [
+    {
+     "text": "SLIPPING",
+     "at": 110.502,
+     "style": "title",
+     "x": 0.55,
+     "y": 0.2,
+     "color": "#ff4d4d"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 110.802,
+     "volume": 0.5
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.05,
+    "zoomTo": 1.1
+   },
+   "start": 110.108,
+   "note": "So the trend that felt like recovery has started slipping again.",
+   "end": 111.965
+  },
+  {
+   "setting": "space",
+   "props": [
+    {
+     "type": "globe",
+     "x": 0.5,
+     "y": 0.7,
+     "scale": 1.4
+    }
+   ],
+   "text": [
+    {
+     "text": "ZOOM OUT",
+     "at": 112.453,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 112.453,
+     "volume": 0.45
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.25,
+    "zoomTo": 1.0
+   },
+   "start": 111.965,
+   "note": "Now let's zoom out, because one year can lie.",
+   "end": 114.81
+  },
+  {
+   "setting": "void",
+   "chart": {
+    "type": "line",
+    "at": 114.81,
+    "title": "AVERAGE US WEEKLY WAGE",
+    "note": "Endpoints: USAFacts \u00b7 path between them approximate",
+    "xRange": [
+     2006,
+     2026
+    ],
+    "yRange": [
+     450,
+     1450
+    ],
+    "yTicks": [
+     700,
+     1000,
+     1300
+    ],
+    "yPrefix": "$",
+    "xLabels": [
+     {
+      "x": 2006,
+      "label": "2006"
+     },
+     {
+      "x": 2011,
+      "label": "2011"
+     },
+     {
+      "x": 2016,
+      "label": "2016"
+     },
+     {
+      "x": 2021,
+      "label": "2021"
+     },
+     {
+      "x": 2026,
+      "label": "2026"
+     }
+    ],
+    "series": [],
+    "marks": [
+     {
+      "x": 2006,
+      "y": 685,
+      "label": "$685",
+      "at": 118.641,
+      "color": "warm",
+      "dx": 70
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 118.641,
+     "volume": 0.35
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.03
+   },
+   "start": 114.81,
+   "note": "Back in March 2006, the average US weekly wage was about $685.",
+   "end": 120.882
+  },
+  {
+   "setting": "void",
+   "chart": {
+    "type": "line",
+    "at": 114.81,
+    "title": "AVERAGE US WEEKLY WAGE",
+    "note": "Endpoints: USAFacts \u00b7 path between them approximate",
+    "xRange": [
+     2006,
+     2026
+    ],
+    "yRange": [
+     450,
+     1450
+    ],
+    "yTicks": [
+     700,
+     1000,
+     1300
+    ],
+    "yPrefix": "$",
+    "xLabels": [
+     {
+      "x": 2006,
+      "label": "2006"
+     },
+     {
+      "x": 2011,
+      "label": "2011"
+     },
+     {
+      "x": 2016,
+      "label": "2016"
+     },
+     {
+      "x": 2021,
+      "label": "2021"
+     },
+     {
+      "x": 2026,
+      "label": "2026"
+     }
+    ],
+    "series": [
+     {
+      "label": "",
+      "color": "warm",
+      "points": [
+       [
+        2006,
+        685
+       ],
+       [
+        2008,
+        725
+       ],
+       [
+        2010,
+        763
+       ],
+       [
+        2012,
+        800
+       ],
+       [
+        2014,
+        840
+       ],
+       [
+        2016,
+        880
+       ],
+       [
+        2018,
+        935
+       ],
+       [
+        2020,
+        1026
+       ],
+       [
+        2021,
+        1050
+       ],
+       [
+        2022,
+        1117
+       ],
+       [
+        2024,
+        1200
+       ],
+       [
+        2026,
+        1301
+       ]
+      ],
+      "at": 120.882,
+      "drawSec": 1.6
+     }
+    ],
+    "marks": [
+     {
+      "x": 2006,
+      "y": 685,
+      "label": "$685",
+      "at": 114.81,
+      "color": "warm",
+      "dx": 70
+     },
+     {
+      "x": 2026,
+      "y": 1301,
+      "label": "$1,301",
+      "at": 121.718,
+      "color": "warm",
+      "dx": -60
+     }
+    ]
+   },
+   "camera": {
+    "zoomFrom": 1.03,
+    "zoomTo": 1.06
+   },
+   "start": 120.882,
+   "note": "Today it's about $1,301.",
+   "end": 123.587
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "payslip",
+     "x": 0.26,
+     "y": 0.74,
+     "scale": 1.8,
+     "label": "$1,301"
+    }
+   ],
+   "text": [
+    {
+     "text": "+90%",
+     "at": 124.295,
+     "style": "big",
+     "x": 0.64,
+     "y": 0.4,
+     "color": "#ffcf4a"
+    },
+    {
+     "text": "on paper",
+     "at": 125.468,
+     "style": "speech",
+     "x": 0.64,
+     "y": 0.62
+    }
+   ],
+   "sfx": [
+    {
+     "name": "cash",
+     "at": 124.295,
+     "volume": 0.45
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 123.587,
+   "note": "That's almost 90% more on paper.",
+   "end": 126.408
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "happy",
+     "action": "jump"
+    }
+   ],
+   "text": [
+    {
+     "text": "Sounds great!",
+     "at": 126.408,
+     "style": "speech",
+     "x": 0.5,
+     "y": 0.17
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 126.408,
+   "note": "Sounds great.",
+   "end": 127.592
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "cart",
+     "x": 0.62,
+     "y": 0.78,
+     "scale": 1.3
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.34,
+     "mood": "thinking"
+    }
+   ],
+   "text": [
+    {
+     "text": "ADJUST FOR PRICES",
+     "at": 127.692,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.18
+    }
+   ],
+   "sfx": [
+    {
+     "name": "riser",
+     "at": 127.592,
+     "volume": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 127.592,
+   "note": "Now adjust for prices.",
+   "end": 129.194
+  },
+  {
+   "setting": "void",
+   "chart": {
+    "type": "line",
+    "at": 114.81,
+    "title": "AVERAGE US WEEKLY WAGE",
+    "note": "Endpoints: USAFacts \u00b7 path between them approximate",
+    "xRange": [
+     2006,
+     2026
+    ],
+    "yRange": [
+     450,
+     1450
+    ],
+    "yTicks": [
+     700,
+     1000,
+     1300
+    ],
+    "yPrefix": "$",
+    "xLabels": [
+     {
+      "x": 2006,
+      "label": "2006"
+     },
+     {
+      "x": 2011,
+      "label": "2011"
+     },
+     {
+      "x": 2016,
+      "label": "2016"
+     },
+     {
+      "x": 2021,
+      "label": "2021"
+     },
+     {
+      "x": 2026,
+      "label": "2026"
+     }
+    ],
+    "series": [
+     {
+      "label": "",
+      "color": "warm",
+      "points": [
+       [
+        2006,
+        685
+       ],
+       [
+        2008,
+        725
+       ],
+       [
+        2010,
+        763
+       ],
+       [
+        2012,
+        800
+       ],
+       [
+        2014,
+        840
+       ],
+       [
+        2016,
+        880
+       ],
+       [
+        2018,
+        935
+       ],
+       [
+        2020,
+        1026
+       ],
+       [
+        2021,
+        1050
+       ],
+       [
+        2022,
+        1117
+       ],
+       [
+        2024,
+        1200
+       ],
+       [
+        2026,
+        1301
+       ]
+      ],
+      "at": 114.81,
+      "drawSec": 1.6
+     },
+     {
+      "label": "",
+      "color": "cool",
+      "points": [
+       [
+        2006,
+        1156
+       ],
+       [
+        2008,
+        1136
+       ],
+       [
+        2010,
+        1185
+       ],
+       [
+        2012,
+        1174
+       ],
+       [
+        2014,
+        1196
+       ],
+       [
+        2016,
+        1236
+       ],
+       [
+        2018,
+        1255
+       ],
+       [
+        2020,
+        1351
+       ],
+       [
+        2021,
+        1310
+       ],
+       [
+        2022,
+        1272
+       ],
+       [
+        2024,
+        1292
+       ],
+       [
+        2026,
+        1301
+       ]
+      ],
+      "at": 129.194,
+      "drawSec": 1.6
+     }
+    ],
+    "marks": [
+     {
+      "x": 2006,
+      "y": 685,
+      "label": "$685",
+      "at": 114.81,
+      "color": "warm",
+      "dx": 70,
+      "below": true
+     },
+     {
+      "x": 2026,
+      "y": 1301,
+      "label": "$1,301",
+      "at": 114.81,
+      "color": "#ffffff",
+      "dx": -60
+     },
+     {
+      "x": 2006,
+      "y": 1156,
+      "label": "$1,156",
+      "at": 132.585,
+      "color": "cool",
+      "dx": 90
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 132.585,
+     "volume": 0.35
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.04
+   },
+   "start": 129.194,
+   "note": "In today's dollars, that 2006 wage is worth about $1,156.",
+   "end": 134.558
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "x-mark",
+     "x": 0.5,
+     "y": 0.7,
+     "scale": 1.6,
+     "at": 137.417
+    }
+   ],
+   "text": [
+    {
+     "text": "90%",
+     "at": 134.858,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "name": "error",
+     "at": 137.417,
+     "volume": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 134.558,
+   "note": "So the real increase over twenty years isn't 90%.",
+   "end": 138.366
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "12.5%",
+     "at": 138.865,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.42,
+     "color": "#7f9fe0"
+    },
+    {
+     "text": "real, over 20 years",
+     "at": 139.365,
+     "style": "speech",
+     "x": 0.5,
+     "y": 0.66
+    }
+   ],
+   "effects": [
+    "flash"
+   ],
+   "sfx": [
+    {
+     "name": "boom",
+     "at": 138.865,
+     "volume": 0.4
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.08
+   },
+   "start": 138.366,
+   "note": "It's about 12.5%.",
+   "end": 140.525
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "payslip",
+     "x": 0.3,
+     "y": 0.74,
+     "scale": 1.9,
+     "label": "+90%",
+     "glow": true
+    }
+   ],
+   "text": [
+    {
+     "text": "ON PAPER",
+     "at": 140.725,
+     "style": "title",
+     "x": 0.68,
+     "y": 0.4
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 140.525,
+   "note": "Ninety percent on paper.",
+   "end": 142.522
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "cart",
+     "x": 0.3,
+     "y": 0.76,
+     "scale": 1.5
+    }
+   ],
+   "text": [
+    {
+     "text": "IN REAL LIFE",
+     "at": 143.916,
+     "style": "title",
+     "x": 0.68,
+     "y": 0.32,
+     "color": "#7f9fe0"
+    },
+    {
+     "text": "+12.5%",
+     "at": 142.722,
+     "style": "big",
+     "x": 0.68,
+     "y": 0.52,
+     "color": "#7f9fe0"
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 142.522,
+   "note": "Twelve and a half percent in real life.",
+   "end": 145.378
+  },
+  {
+   "setting": "void",
+   "chart": {
+    "type": "line",
+    "at": 84.81,
+    "title": "AVERAGE US WEEKLY WAGE",
+    "note": "Endpoints: USAFacts \u00b7 path between them approximate",
+    "xRange": [
+     2006,
+     2026
+    ],
+    "yRange": [
+     450,
+     1450
+    ],
+    "yTicks": [
+     700,
+     1000,
+     1300
+    ],
+    "yPrefix": "$",
+    "xLabels": [
+     {
+      "x": 2006,
+      "label": "2006"
+     },
+     {
+      "x": 2011,
+      "label": "2011"
+     },
+     {
+      "x": 2016,
+      "label": "2016"
+     },
+     {
+      "x": 2021,
+      "label": "2021"
+     },
+     {
+      "x": 2026,
+      "label": "2026"
+     }
+    ],
+    "series": [
+     {
+      "label": "",
+      "color": "warm",
+      "points": [
+       [
+        2006,
+        685
+       ],
+       [
+        2008,
+        725
+       ],
+       [
+        2010,
+        763
+       ],
+       [
+        2012,
+        800
+       ],
+       [
+        2014,
+        840
+       ],
+       [
+        2016,
+        880
+       ],
+       [
+        2018,
+        935
+       ],
+       [
+        2020,
+        1026
+       ],
+       [
+        2021,
+        1050
+       ],
+       [
+        2022,
+        1117
+       ],
+       [
+        2024,
+        1200
+       ],
+       [
+        2026,
+        1301
+       ]
+      ],
+      "at": 84.81,
+      "drawSec": 1.6
+     },
+     {
+      "label": "",
+      "color": "cool",
+      "points": [
+       [
+        2006,
+        1156
+       ],
+       [
+        2008,
+        1136
+       ],
+       [
+        2010,
+        1185
+       ],
+       [
+        2012,
+        1174
+       ],
+       [
+        2014,
+        1196
+       ],
+       [
+        2016,
+        1236
+       ],
+       [
+        2018,
+        1255
+       ],
+       [
+        2020,
+        1351
+       ],
+       [
+        2021,
+        1310
+       ],
+       [
+        2022,
+        1272
+       ],
+       [
+        2024,
+        1292
+       ],
+       [
+        2026,
+        1301
+       ]
+      ],
+      "at": 84.81,
+      "drawSec": 1.6
+     }
+    ],
+    "marks": [
+     {
+      "x": 2013,
+      "y": 1000,
+      "label": "INFLATION TOOK THIS",
+      "at": 146.261,
+      "color": "danger",
+      "size": 56
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 146.261,
+     "volume": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 145.378,
+   "note": "That gap is what inflation quietly took.",
+   "end": 148.188
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "scared"
+    }
+   ],
+   "text": [
+    {
+     "text": "WORSE",
+     "at": 148.734,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.17,
+     "color": "#ff4d4d"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 148.188,
+     "volume": 0.5
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.02,
+    "zoomTo": 1.1
+   },
+   "start": 148.188,
+   "note": "And it gets worse in shorter windows.",
+   "end": 151.079
+  },
+  {
+   "setting": "void",
+   "chart": {
+    "type": "bars",
+    "at": 151.079,
+    "title": "JUNE 2022 \u00b7 YEAR ON YEAR",
+    "max": 10.5,
+    "note": "Source: USAFacts / BLS",
+    "bars": [
+     {
+      "label": "WAGES",
+      "value": 4.8,
+      "color": "warm",
+      "at": 155.363
+     },
+     {
+      "label": "PRICES",
+      "value": 9.1,
+      "color": "danger",
+      "at": 158.358
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 155.363,
+     "volume": 0.3
+    },
+    {
+     "name": "sting",
+     "at": 158.358,
+     "volume": 0.4
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.04
+   },
+   "start": 151.079,
+   "note": "The worst moment was June 2022, when wages were growing about 4.8% a year but prices were rising 9.1%.",
+   "end": 160.46
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "4+ POINTS",
+     "at": 161.737,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.36,
+     "color": "#ff4d4d"
+    },
+    {
+     "text": "in a single year",
+     "at": 162.654,
+     "style": "speech",
+     "x": 0.5,
+     "y": 0.6
+    }
+   ],
+   "effects": [
+    "shake"
+   ],
+   "sfx": [
+    {
+     "name": "boom",
+     "at": 161.737,
+     "volume": 0.4
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 160.46,
+   "note": "That's a gap of more than four points in a single year.",
+   "end": 163.989
+  },
+  {
+   "setting": "void",
+   "chart": {
+    "type": "line",
+    "at": 163.989,
+    "title": "REAL WAGES \u00b7 JAN 2021 = 100",
+    "note": "Statista \u00b7 shape approximate",
+    "xRange": [
+     0,
+     64
+    ],
+    "yRange": [
+     95.5,
+     101
+    ],
+    "yTicks": [
+     96,
+     98,
+     100
+    ],
+    "baseline": 100,
+    "xLabels": [
+     {
+      "x": 0,
+      "label": "Jan 2021"
+     },
+     {
+      "x": 24,
+      "label": "2023"
+     },
+     {
+      "x": 48,
+      "label": "2025"
+     },
+     {
+      "x": 64,
+      "label": "May 2026"
+     }
+    ],
+    "series": [
+     {
+      "color": "cool",
+      "points": [
+       [
+        0,
+        100
+       ],
+       [
+        3,
+        99.2
+       ],
+       [
+        6,
+        98.6
+       ],
+       [
+        9,
+        98.0
+       ],
+       [
+        12,
+        97.6
+       ],
+       [
+        15,
+        97.0
+       ],
+       [
+        17,
+        96.6
+       ],
+       [
+        20,
+        96.9
+       ],
+       [
+        24,
+        97.4
+       ],
+       [
+        28,
+        97.9
+       ],
+       [
+        32,
+        98.3
+       ],
+       [
+        36,
+        98.6
+       ],
+       [
+        40,
+        98.9
+       ],
+       [
+        44,
+        99.0
+       ],
+       [
+        48,
+        99.1
+       ],
+       [
+        52,
+        99.2
+       ],
+       [
+        56,
+        99.0
+       ],
+       [
+        60,
+        98.8
+       ],
+       [
+        64,
+        98.6
+       ]
+      ],
+      "at": 165.173,
+      "drawSec": 2.5
+     }
+    ],
+    "marks": [
+     {
+      "x": 64,
+      "y": 98.6,
+      "label": "\u22121.4%",
+      "at": 169.887,
+      "color": "danger",
+      "below": true,
+      "dx": -40
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 164.72,
+     "volume": 0.4
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.04
+   },
+   "start": 163.989,
+   "note": "If you start the clock in January 2021, real wages in May 2026 were still about 1.4% lower.",
+   "end": 172.116
+  },
+  {
+   "setting": "office",
+   "time": "night",
+   "props": [
+    {
+     "type": "calendar",
+     "x": 0.72,
+     "y": 0.42
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "mood": "sad"
+    }
+   ],
+   "text": [
+    {
+     "text": "LESS THAN 5 YEARS AGO",
+     "at": 174.925,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.17
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 172.116,
+   "note": "Adjusted for prices, the typical worker was earning less than five years earlier.",
+   "end": 177.073
+  },
+  {
+   "setting": "classroom",
+   "time": "night",
+   "characters": [
+    {
+     "id": "dad",
+     "x": 0.35,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    {
+     "type": "question",
+     "x": 0.62,
+     "y": 0.4,
+     "at": 180.161
+    }
+   ],
+   "text": [
+    {
+     "text": "ONE HONEST CAVEAT",
+     "at": 177.273,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.17
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 177.073,
+   "note": "One honest caveat: economists measure this in different ways, and different measures can tell slightly different stories.",
+   "end": 184.701
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "check",
+     "x": 0.32,
+     "y": 0.66,
+     "at": 186.256,
+     "scale": 1.3
+    },
+    {
+     "type": "x-mark",
+     "x": 0.68,
+     "y": 0.66,
+     "at": 187.847,
+     "scale": 1.1
+    }
+   ],
+   "text": [
+    {
+     "text": "caught up",
+     "at": 186.256,
+     "style": "speech",
+     "x": 0.32,
+     "y": 0.3
+    },
+    {
+     "text": "not yet",
+     "at": 187.847,
+     "style": "speech",
+     "x": 0.68,
+     "y": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 186.256,
+     "volume": 0.3
+    },
+    {
+     "name": "error",
+     "at": 187.847,
+     "volume": 0.25
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 184.701,
+   "note": "Some show workers just about caught up, others show they haven't.",
+   "end": 188.764
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "mood": "happy",
+     "action": "wave"
+    }
+   ],
+   "props": [
+    {
+     "type": "globe",
+     "x": 0.7,
+     "y": 0.68,
+     "scale": 1.1
+    }
+   ],
+   "text": [
+    {
+     "text": "THE BIG PICTURE",
+     "at": 190.575,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.17
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.04
+   },
+   "start": 188.764,
+   "note": "But almost every measure agrees on the big picture: the price surge left a hole, and pay has struggled to climb out of it.",
+   "end": 192.12
+  },
+  {
+   "setting": "street",
+   "time": "night",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "mood": "scared",
+     "action": "jump"
+    }
+   ],
+   "props": [
+    {
+     "type": "arrow-down",
+     "x": 0.78,
+     "y": 0.6,
+     "scale": 1.2
+    }
+   ],
+   "text": [
+    {
+     "text": "a hole pay can't climb out of",
+     "at": 193.165,
+     "style": "speech",
+     "x": 0.5,
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 193.165,
+     "volume": 0.4
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.05,
+    "zoomTo": 1.1
+   },
+   "start": 192.12,
+   "note": "But almost every measure agrees on the big picture: the price surge left a hole, and pay has struggled to climb out of it.",
+   "end": 196.322
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "neutral"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh",
+     "at": 196.322,
+     "volume": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.03
+   },
+   "start": 196.322,
+   "note": "Okay.",
+   "end": 197.274
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "globe",
+     "x": 0.5,
+     "y": 0.7,
+     "scale": 1.4
+    },
+    {
+     "type": "x-mark",
+     "x": 0.5,
+     "y": 0.68,
+     "at": 198.11,
+     "scale": 1.3
+    }
+   ],
+   "text": [
+    {
+     "text": "NATIONAL AVERAGES",
+     "at": 197.274,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.17
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 197.274,
+   "note": "Enough national averages.",
+   "end": 199.028
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.74,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "happy",
+     "facing": -1
+    }
+   ],
+   "text": [
+    {
+     "text": "YOU \u2260",
+     "at": 199.364,
+     "style": "big",
+     "x": 0.3,
+     "y": 0.36
+    },
+    {
+     "text": "AVERAGE",
+     "at": 199.678,
+     "style": "title",
+     "x": 0.3,
+     "y": 0.56
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 199.028,
+   "note": "You are not an average.",
+   "end": 200.421
+  },
+  {
+   "setting": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "lamp",
+     "x": 0.62,
+     "y": 0.66
+    },
+    {
+     "type": "phone",
+     "x": 0.46,
+     "y": 0.45,
+     "glow": true
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "mood": "thinking"
+    }
+   ],
+   "text": [
+    {
+     "text": "YOUR NUMBER",
+     "at": 200.827,
+     "style": "title",
+     "x": 0.58,
+     "y": 0.18
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 200.421,
+     "volume": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 200.421,
+   "note": "Let's do your number.",
+   "end": 201.686
+  },
+  {
+   "setting": "void",
+   "chart": {
+    "type": "formula",
+    "at": 201.686,
+    "lines": [],
+    "title": "THE FORMULA"
+   },
+   "sfx": [
+    {
+     "name": "chime",
+     "at": 201.686,
+     "volume": 0.35
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.03
+   },
+   "start": 201.686,
+   "note": "Here's the formula.",
+   "end": 203.114
+  },
+  {
+   "setting": "void",
+   "chart": {
+    "type": "formula",
+    "at": 201.686,
+    "lines": [
+     {
+      "text": "REAL RAISE =",
+      "at": 203.114,
+      "size": 120,
+      "font": "display",
+      "color": "accent"
+     },
+     {
+      "text": "(1 + raise) \u00f7 (1 + inflation)",
+      "at": 205.495,
+      "size": 76,
+      "font": "ui"
+     },
+     {
+      "text": "\u2212 1",
+      "at": 207.538,
+      "size": 96,
+      "font": "ui"
+     }
+    ],
+    "title": "THE FORMULA"
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 203.114,
+     "volume": 0.3
+    },
+    {
+     "name": "pop",
+     "at": 205.495,
+     "volume": 0.3
+    },
+    {
+     "name": "pop",
+     "at": 207.538,
+     "volume": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.03,
+    "zoomTo": 1.07
+   },
+   "start": 203.114,
+   "note": "Real raise equals one plus your raise, divided by one plus inflation, minus one.",
+   "end": 208.85
+  },
+  {
+   "setting": "office",
+   "time": "night",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.4,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    {
+     "type": "lightbulb",
+     "x": 0.62,
+     "y": 0.38,
+     "glow": true
+    }
+   ],
+   "text": [
+    {
+     "text": "EXAMPLE",
+     "at": 209.05,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.17
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 208.85,
+   "note": "Let's do an example.",
+   "end": 210.325
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "payslip",
+     "x": 0.68,
+     "y": 0.74,
+     "scale": 1.9,
+     "label": "+3%",
+     "at": 212.565,
+     "glow": true
+    }
+   ],
+   "text": [
+    {
+     "text": "$50,000",
+     "at": 210.893,
+     "style": "big",
+     "x": 0.32,
+     "y": 0.42
+    },
+    {
+     "text": "salary",
+     "at": 211.293,
+     "style": "speech",
+     "x": 0.32,
+     "y": 0.64
+    }
+   ],
+   "sfx": [
+    {
+     "name": "cash",
+     "at": 210.893,
+     "volume": 0.35
+    },
+    {
+     "name": "pop",
+     "at": 212.565,
+     "volume": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 210.325,
+   "note": "Say you earn $50,000 and you get a 3% raise.",
+   "end": 214.028
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "cart",
+     "x": 0.3,
+     "y": 0.78,
+     "scale": 1.3
+    },
+    {
+     "type": "arrow-up",
+     "x": 0.5,
+     "y": 0.62
+    }
+   ],
+   "text": [
+    {
+     "text": "INFLATION",
+     "at": 214.128,
+     "style": "title",
+     "x": 0.3,
+     "y": 0.2,
+     "color": "#ff4d4d"
+    },
+    {
+     "text": "3.7%",
+     "at": 214.771,
+     "style": "big",
+     "x": 0.72,
+     "y": 0.4,
+     "color": "#ff4d4d"
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 214.028,
+   "note": "Inflation is 3.7%.",
+   "end": 216.64
+  },
+  {
+   "setting": "void",
+   "chart": {
+    "type": "formula",
+    "at": 216.64,
+    "lines": [
+     {
+      "text": "1.03 \u00f7 1.037",
+      "at": 216.64,
+      "size": 100,
+      "font": "ui"
+     },
+     {
+      "text": "\u2248 0.993",
+      "at": 220.193,
+      "size": 100,
+      "font": "ui",
+      "color": "accent"
+     }
+    ],
+    "title": "3% RAISE \u00b7 3.7% INFLATION"
+   },
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.04
+   },
+   "start": 216.64,
+   "note": "1.03 divided by 1.037 is about 0.993.",
+   "end": 222.225
+  },
+  {
+   "setting": "void",
+   "chart": {
+    "type": "formula",
+    "at": 216.64,
+    "lines": [
+     {
+      "text": "1.03 \u00f7 1.037",
+      "at": 216.64,
+      "size": 100,
+      "font": "ui"
+     },
+     {
+      "text": "\u2248 0.993",
+      "at": 216.64,
+      "size": 100,
+      "font": "ui",
+      "color": "accent"
+     },
+     {
+      "text": "\u2212 1 = \u22120.7%",
+      "at": 223.897,
+      "size": 100,
+      "font": "ui",
+      "color": "danger"
+     }
+    ],
+    "title": "3% RAISE \u00b7 3.7% INFLATION"
+   },
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 223.897,
+     "volume": 0.4
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.03,
+    "zoomTo": 1.07
+   },
+   "start": 222.225,
+   "note": "Take away 1 and you get minus 0.7%.",
+   "end": 226.66
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "payslip",
+     "x": 0.26,
+     "y": 0.74,
+     "scale": 1.8,
+     "label": "$51,500",
+     "glow": true
+    }
+   ],
+   "text": [
+    {
+     "text": "$50,000",
+     "at": 228.692,
+     "style": "counter",
+     "x": 0.64,
+     "y": 0.42,
+     "to": 51500
+    },
+    {
+     "text": "new salary",
+     "at": 228.111,
+     "style": "speech",
+     "x": 0.64,
+     "y": 0.64
+    }
+   ],
+   "sfx": [
+    {
+     "name": "cash",
+     "at": 228.692,
+     "volume": 0.4
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 226.66,
+   "note": "In plain money: your new salary is $51,500.",
+   "end": 230.898
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "cart",
+     "x": 0.26,
+     "y": 0.76,
+     "scale": 1.4
+    }
+   ],
+   "text": [
+    {
+     "text": "$51,500",
+     "at": 233.568,
+     "style": "counter",
+     "x": 0.64,
+     "y": 0.42,
+     "to": 49660,
+     "color": "#ff4d4d"
+    },
+    {
+     "text": "in last year's prices",
+     "at": 231.246,
+     "style": "speech",
+     "x": 0.64,
+     "y": 0.64
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 230.898,
+   "note": "But in last year's prices, that's only worth about $49,660.",
+   "end": 236.087
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.74,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "shocked",
+     "action": "shake",
+     "facing": -1
+    }
+   ],
+   "text": [
+    {
+     "text": "\u2212$340",
+     "at": 236.692,
+     "style": "big",
+     "x": 0.3,
+     "y": 0.38,
+     "color": "#ff4d4d"
+    },
+    {
+     "text": "after a raise",
+     "at": 238.642,
+     "style": "speech",
+     "x": 0.3,
+     "y": 0.62
+    }
+   ],
+   "effects": [
+    "flash",
+    "shake",
+    "red"
+   ],
+   "sfx": [
+    {
+     "name": "boom",
+     "at": 236.692,
+     "volume": 0.5
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.1
+   },
+   "start": 236.087,
+   "note": "You're roughly $340 worse off, after a raise.",
+   "end": 239.919
+  },
+  {
+   "setting": "office",
+   "time": "night",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.38,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "payslip",
+     "x": 0.62,
+     "y": 0.45,
+     "label": "+5%",
+     "glow": true,
+     "at": 240.523
+    }
+   ],
+   "text": [
+    {
+     "text": "TRY 5%",
+     "at": 240.523,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.17
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 240.523,
+     "volume": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 239.919,
+   "note": "Now try a 5% raise with the same inflation.",
+   "end": 243.216
+  },
+  {
+   "setting": "void",
+   "chart": {
+    "type": "formula",
+    "at": 243.216,
+    "lines": [
+     {
+      "text": "1.05 \u00f7 1.037",
+      "at": 243.216,
+      "size": 100,
+      "font": "ui"
+     },
+     {
+      "text": "\u2248 1.0125",
+      "at": 246.781,
+      "size": 100,
+      "font": "ui",
+      "color": "accent"
+     }
+    ],
+    "title": "5% RAISE \u00b7 3.7% INFLATION"
+   },
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.04
+   },
+   "start": 243.216,
+   "note": "1.05 divided by 1.037 is about 1.0125.",
+   "end": 248.58
+  },
+  {
+   "setting": "void",
+   "chart": {
+    "type": "formula",
+    "at": 243.216,
+    "lines": [
+     {
+      "text": "1.05 \u00f7 1.037",
+      "at": 243.216,
+      "size": 100,
+      "font": "ui"
+     },
+     {
+      "text": "\u2248 1.0125",
+      "at": 243.216,
+      "size": 100,
+      "font": "ui",
+      "color": "accent"
+     },
+     {
+      "text": "= +1.25% real",
+      "at": 248.94,
+      "size": 100,
+      "font": "ui",
+      "color": "green"
+     }
+    ],
+    "title": "5% RAISE \u00b7 3.7% INFLATION"
+   },
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 249.915,
+     "volume": 0.4
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.03,
+    "zoomTo": 1.07
+   },
+   "start": 248.58,
+   "note": "That's a real raise of about 1.25%.",
+   "end": 251.982
+  },
+  {
+   "setting": "street",
+   "time": "night",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.45,
+     "mood": "happy",
+     "action": "jump"
+    }
+   ],
+   "props": [
+    {
+     "type": "arrow-up",
+     "x": 0.72,
+     "y": 0.55,
+     "scale": 1.2
+    }
+   ],
+   "text": [
+    {
+     "text": "AHEAD!",
+     "at": 252.736,
+     "style": "title",
+     "x": 0.45,
+     "y": 0.18,
+     "color": "#5cbf6a"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "chime",
+     "at": 252.736,
+     "volume": 0.4
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 251.982,
+   "note": "Now you're actually ahead.",
+   "end": 253.362
+  },
+  {
+   "setting": "void",
+   "chart": {
+    "type": "formula",
+    "at": 253.362,
+    "lines": [
+     {
+      "text": "your raise \u2212 inflation",
+      "at": 257.019,
+      "size": 96,
+      "font": "ui"
+     },
+     {
+      "text": "\u2248 your real raise",
+      "at": 259.074,
+      "size": 96,
+      "font": "ui",
+      "color": "accent"
+     }
+    ],
+    "title": "THE SHORTCUT"
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 255.707,
+     "volume": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 253.362,
+   "note": "If you don't want to divide anything, here's the shortcut: your raise minus inflation gets you very close.",
+   "end": 260.073
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "payslip",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.9,
+     "label": "+2%"
+    },
+    {
+     "type": "x-mark",
+     "x": 0.5,
+     "y": 0.7,
+     "scale": 1.3,
+     "at": 262.406
+    }
+   ],
+   "text": [
+    {
+     "text": "NOT A RAISE",
+     "at": 262.406,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.17,
+     "color": "#ff4d4d"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "error",
+     "at": 262.406,
+     "volume": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 260.073,
+   "note": "If your raise is smaller than inflation, it wasn't a raise.",
+   "end": 263.788
+  },
+  {
+   "setting": "void",
+   "chart": {
+    "type": "formula",
+    "at": 263.788,
+    "lines": [
+     {
+      "text": "BREAK-EVEN RAISE",
+      "at": 264.088,
+      "size": 120,
+      "font": "display"
+     },
+     {
+      "text": "= the inflation rate",
+      "at": 269.361,
+      "size": 100,
+      "font": "ui",
+      "color": "accent"
+     }
+    ],
+    "title": "FOR YOUR NEXT PAY TALK"
+   },
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 269.361,
+     "volume": 0.35
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 263.788,
+   "note": "Which also tells you the most useful number for your next pay talk: your break-even raise is the inflation rate.",
+   "end": 270.742
+  },
+  {
+   "setting": "office",
+   "time": "night",
+   "characters": [
+    {
+     "id": "boss",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "id": "you",
+     "x": 0.68,
+     "mood": "angry",
+     "facing": -1
+    }
+   ],
+   "props": [
+    {
+     "type": "payslip",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.8,
+     "label": "+2%"
+    }
+   ],
+   "text": [
+    {
+     "text": "a pay cut in a nice suit",
+     "at": 272.054,
+     "style": "speech",
+     "x": 0.5,
+     "y": 0.17
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 270.742,
+   "note": "Anything below that is a pay cut wearing a nice suit.",
+   "end": 274.736
+  },
+  {
+   "setting": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone",
+     "x": 0.5,
+     "y": 0.48,
+     "glow": true,
+     "scale": 1.1
+    },
+    {
+     "type": "lamp",
+     "x": 0.62,
+     "y": 0.66
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.34,
+     "mood": "thinking"
+    }
+   ],
+   "text": [
+    {
+     "text": "search: statistics office + CPI",
+     "at": 276.814,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.17
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 274.736,
+   "note": "To find your country's inflation rate, search for your national statistics office and \"CPI\".",
+   "end": 280.692
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "BLS \u00b7 ONS \u00b7 Statistics Bureau \u00b7 DCS",
+     "at": 281.18,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.32
+    },
+    {
+     "text": "in the description",
+     "at": 281.923,
+     "style": "speech",
+     "x": 0.5,
+     "y": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 281.18,
+     "volume": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.04
+   },
+   "start": 280.692,
+   "note": "I've put the main ones in the description.",
+   "end": 283.026
+  },
+  {
+   "setting": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "lamp",
+     "x": 0.2,
+     "y": 0.66
+    },
+    {
+     "type": "heart",
+     "x": 0.7,
+     "y": 0.38,
+     "at": 285.336
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.45,
+     "mood": "sad"
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 283.026,
+   "note": "This isn't about making you feel bad about your raise.",
+   "end": 286.219
+  },
+  {
+   "setting": "office",
+   "time": "night",
+   "characters": [
+    {
+     "id": "boss",
+     "x": 0.34,
+     "mood": "happy"
+    },
+    {
+     "id": "you",
+     "x": 0.68,
+     "mood": "thinking",
+     "facing": -1
+    }
+   ],
+   "props": [
+    {
+     "type": "lightbulb",
+     "x": 0.68,
+     "y": 0.3,
+     "glow": true,
+     "at": 286.706,
+     "scale": 0.7
+    }
+   ],
+   "text": [
+    {
+     "text": "What's the real offer?",
+     "at": 287.368,
+     "style": "speech",
+     "x": 0.5,
+     "y": 0.17
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 286.219,
+   "note": "It's about knowing what you're actually being offered.",
+   "end": 289.423
+  },
+  {
+   "setting": "void",
+   "text": [
+    {
+     "text": "3 THINGS CHANGE",
+     "at": 291.072,
+     "style": "big",
+     "x": 0.5,
+     "y": 0.42,
+     "color": "#ffcf4a"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 289.423,
+     "volume": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 289.423,
+   "note": "When you know your real number, three things change.",
+   "end": 292.906
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "check",
+     "x": 0.7,
+     "y": 0.6,
+     "at": 293.106
+    }
+   ],
+   "text": [
+    {
+     "text": "1. No more mystery",
+     "at": 293.106,
+     "style": "label",
+     "x": 0.62,
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 293.106,
+     "volume": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 292.906,
+   "note": "You stop wondering why a raise didn't feel like one.",
+   "end": 296.203
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "payslip",
+     "x": 0.38,
+     "y": 0.72,
+     "scale": 1.4,
+     "label": "+4%"
+    },
+    {
+     "type": "payslip",
+     "x": 0.62,
+     "y": 0.72,
+     "scale": 1.4,
+     "label": "+6%"
+    },
+    {
+     "type": "question",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 0.8
+    }
+   ],
+   "text": [
+    {
+     "text": "2. Compare offers",
+     "at": 296.303,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.2
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 296.203,
+   "note": "You can compare offers properly.",
+   "end": 298.189
+  },
+  {
+   "setting": "office",
+   "time": "night",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.36,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "id": "boss",
+     "x": 0.68,
+     "mood": "thinking",
+     "facing": -1
+    }
+   ],
+   "text": [
+    {
+     "text": "3. Data, not vibes",
+     "at": 301.207,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.17
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 301.207,
+     "volume": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 298.189,
+   "note": "And when you sit down to talk about pay, you're working from data, not vibes.",
+   "end": 303.251
+  },
+  {
+   "setting": "street",
+   "time": "night",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.3,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    {
+     "type": "question",
+     "x": 0.72,
+     "y": 0.5
+    }
+   ],
+   "text": [
+    {
+     "text": "A TWIST",
+     "at": 303.68,
+     "style": "title",
+     "x": 0.5,
+     "y": 0.17
+    },
+    {
+     "text": "\u2026in a later video",
+     "at": 304.632,
+     "style": "speech",
+     "x": 0.5,
+     "y": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "riser",
+     "at": 303.68,
+     "volume": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 303.251,
+   "note": "And there's a twist I'll cover in a later video: the data shows the people who did best over the last few years often weren't the ones who stayed loyal.",
+   "end": 306.014
+  },
+  {
+   "setting": "office",
+   "time": "night",
+   "characters": [
+    {
+     "id": "friend",
+     "x": 0.3,
+     "toX": 0.15,
+     "action": "walk",
+     "mood": "happy",
+     "facing": -1
+    },
+    {
+     "id": "you",
+     "x": 0.62,
+     "mood": "shocked"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "x": 0.1,
+     "y": 0.78,
+     "scale": 0.9
+    }
+   ],
+   "text": [
+    {
+     "text": "the loyal ones didn't win?",
+     "at": 310.267,
+     "style": "speech",
+     "x": 0.5,
+     "y": 0.17
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 306.014,
+   "note": "And there's a twist I'll cover in a later video: the data shows the people who did best over the last few years often weren't the ones who stayed loyal.",
+   "end": 312.167
+  },
+  {
+   "setting": "void",
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.5,
+     "y": 0.98,
+     "scale": 1.8,
+     "mood": "happy",
+     "action": "wave"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh",
+     "at": 312.167,
+     "volume": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 312.167,
+   "note": "Here's what I want you to do.",
+   "end": 314.28
+  },
+  {
+   "setting": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone",
+     "x": 0.5,
+     "y": 0.48,
+     "glow": true,
+     "scale": 1.1
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.34,
+     "mood": "happy"
+    }
+   ],
+   "text": [
+    {
+     "text": "COMMENT: your raise + country",
+     "at": 314.791,
+     "style": "label",
+     "x": 0.5,
+     "y": 0.17
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 316.126,
+     "volume": 0.35
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 314.28,
+   "note": "Drop your raise and your country in the comments.",
+   "end": 317.31
+  },
+  {
+   "setting": "void",
+   "chart": {
+    "type": "formula",
+    "at": 317.31,
+    "lines": [
+     {
+      "text": "your raise + your country",
+      "at": 317.51,
+      "size": 84,
+      "font": "ui"
+     },
+     {
+      "text": "\u2192 your real raise \u2713",
+      "at": 318.936,
+      "size": 90,
+      "font": "ui",
+      "color": "green"
+     }
+    ],
+    "title": "I'LL DO THE MATH"
+   },
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.04
+   },
+   "start": 317.31,
+   "note": "I'll work out your real raise and reply.",
+   "end": 319.911
+  },
+  {
+   "setting": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "cart",
+     "x": 0.66,
+     "y": 0.78,
+     "scale": 1.3
+    },
+    {
+     "type": "arrow-up",
+     "x": 0.86,
+     "y": 0.5
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.34,
+     "mood": "shocked"
+    }
+   ],
+   "text": [
+    {
+     "text": "Why is everything\nstill so expensive?",
+     "at": 321.235,
+     "style": "speech",
+     "x": 0.5,
+     "y": 0.25
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   },
+   "start": 319.911,
+   "note": "And if you've ever thought, \"Inflation's down, so why is everything still so expensive?\", Saturday's video is for you.",
+   "end": 327.144
+  },
+  {
+   "setting": "void",
+   "props": [
+    {
+     "type": "cart",
+     "x": 0.28,
+     "y": 0.76,
+     "scale": 1.4
+    },
+    {
+     "type": "arrow-up",
+     "x": 0.42,
+     "y": 0.5,
+     "scale": 0.8
+    }
+   ],
+   "text": [
+    {
+     "text": "SATURDAY",
+     "at": 327.144,
+     "style": "title",
+     "x": 0.64,
+     "y": 0.32
+    },
+    {
+     "text": "why prices never come back down",
+     "at": 328.038,
+     "style": "speech",
+     "x": 0.64,
+     "y": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 327.144,
+     "volume": 0.3
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 327.144,
+   "note": "It explains why prices almost never come back down.",
+   "end": 330.674
+  },
+  {
+   "setting": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "lamp",
+     "x": 0.2,
+     "y": 0.66
+    },
+    {
+     "type": "tv",
+     "x": 0.72,
+     "y": 0.55,
+     "glow": true
+    }
+   ],
+   "characters": [
+    {
+     "id": "you",
+     "x": 0.45,
+     "mood": "happy",
+     "action": "wave"
+    }
+   ],
+   "text": [
+    {
+     "text": "See you there!",
+     "at": 330.674,
+     "style": "speech",
+     "x": 0.5,
+     "y": 0.2
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   },
+   "start": 330.674,
+   "note": "See you there.",
+   "end": 332.37
+  }
+ ]
+}
